@@ -56,4 +56,4 @@ assessment_basis: "rule-based-v1; manual review required before implementation"
 
 # 実装上の前提
 
-- [エンジンビルド](./engine-building.md) の後に実装する。
+- [競り](./auction.md) の後に実装する。

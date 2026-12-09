@@ -56,4 +56,4 @@ BoardGameGeek の Worker Placement。1つの場所に置ける数が限られ、
 
 # 実装上の前提
 
-- [離散的な行動選択](./action-selection.md) の後に実装する。
+- [対局セッションと保存](./match-session.md) の後に実装する。

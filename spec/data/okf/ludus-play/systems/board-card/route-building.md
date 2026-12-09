@@ -56,4 +56,4 @@ BoardGameGeek では Network and Route と呼ぶ。タイルの辺を合わせ�
 
 # 実装上の前提
 
-- [経済循環](./economic-circulation.md) の後に実装する。
+- [プッシュユアラック](./push-your-luck.md) の後に実装する。

@@ -5477,6 +5477,186 @@
       "steam_app_id": 4032350,
       "market_rank": 10,
       "market_captured_at": "2026-07-15T05:37:38.191Z"
+    },
+    {
+      "id": "system:board-card:action-selection",
+      "type": "Ludus Gameplay System",
+      "title": "離散的な行動選択",
+      "path": "systems/board-card/action-selection.md"
+    },
+    {
+      "id": "ux:5c8ee91cc2ae11c8",
+      "type": "Ludus UX Outcome",
+      "title": "決断の区切り",
+      "path": "ux/5c8ee91cc2ae11c8.md"
+    },
+    {
+      "id": "system:board-card:worker-placement",
+      "type": "Ludus Gameplay System",
+      "title": "ワーカープレイスメント",
+      "path": "systems/board-card/worker-placement.md"
+    },
+    {
+      "id": "ux:8bdd462cc645af8b",
+      "type": "Ludus UX Outcome",
+      "title": "効果の取り合い",
+      "path": "ux/8bdd462cc645af8b.md"
+    },
+    {
+      "id": "system:board-card:area-majority",
+      "type": "Ludus Gameplay System",
+      "title": "エリアマジョリティ",
+      "path": "systems/board-card/area-majority.md"
+    },
+    {
+      "id": "ux:6ba32876b2de7925",
+      "type": "Ludus UX Outcome",
+      "title": "区域の多数",
+      "path": "ux/6ba32876b2de7925.md"
+    },
+    {
+      "id": "system:board-card:open-drafting",
+      "type": "Ludus Gameplay System",
+      "title": "オープンドラフト",
+      "path": "systems/board-card/open-drafting.md"
+    },
+    {
+      "id": "ux:2ab4633d32be4d42",
+      "type": "Ludus UX Outcome",
+      "title": "選択の順番",
+      "path": "ux/2ab4633d32be4d42.md"
+    },
+    {
+      "id": "system:board-card:tile-placement",
+      "type": "Ludus Gameplay System",
+      "title": "タイル配置",
+      "path": "systems/board-card/tile-placement.md"
+    },
+    {
+      "id": "ux:09757f50169d8b8a",
+      "type": "Ludus UX Outcome",
+      "title": "盤の成長",
+      "path": "ux/09757f50169d8b8a.md"
+    },
+    {
+      "id": "system:board-card:set-collection",
+      "type": "Ludus Gameplay System",
+      "title": "セットコレクション",
+      "path": "systems/board-card/set-collection.md"
+    },
+    {
+      "id": "ux:a69d467878e2ef3a",
+      "type": "Ludus UX Outcome",
+      "title": "揃える喜び",
+      "path": "ux/a69d467878e2ef3a.md"
+    },
+    {
+      "id": "system:board-card:push-your-luck",
+      "type": "Ludus Gameplay System",
+      "title": "プッシュユアラック",
+      "path": "systems/board-card/push-your-luck.md"
+    },
+    {
+      "id": "ux:b1f899c85f1241c9",
+      "type": "Ludus UX Outcome",
+      "title": "欲張りの緊張",
+      "path": "ux/b1f899c85f1241c9.md"
+    },
+    {
+      "id": "system:board-card:play-forms",
+      "type": "Ludus Gameplay System",
+      "title": "遊びの型",
+      "path": "systems/board-card/play-forms.md"
+    },
+    {
+      "id": "ux:0c44824d1b4ddcc1",
+      "type": "Ludus UX Outcome",
+      "title": "遊びの言語",
+      "path": "ux/0c44824d1b4ddcc1.md"
+    },
+    {
+      "id": "system:board-card:economic-circulation",
+      "type": "Ludus Gameplay System",
+      "title": "経済循環",
+      "path": "systems/board-card/economic-circulation.md"
+    },
+    {
+      "id": "ux:b13985bb6712539a",
+      "type": "Ludus UX Outcome",
+      "title": "出入りの見通し",
+      "path": "ux/b13985bb6712539a.md"
+    },
+    {
+      "id": "system:board-card:route-building",
+      "type": "Ludus Gameplay System",
+      "title": "路線構築",
+      "path": "systems/board-card/route-building.md"
+    },
+    {
+      "id": "ux:19acf14c7c8f4541",
+      "type": "Ludus UX Outcome",
+      "title": "路線の読み",
+      "path": "ux/19acf14c7c8f4541.md"
+    },
+    {
+      "id": "system:board-card:auction",
+      "type": "Ludus Gameplay System",
+      "title": "競り",
+      "path": "systems/board-card/auction.md"
+    },
+    {
+      "id": "ux:2e565b0a51d29e10",
+      "type": "Ludus UX Outcome",
+      "title": "額の読み合い",
+      "path": "ux/2e565b0a51d29e10.md"
+    },
+    {
+      "id": "system:board-card:engine-building",
+      "type": "Ludus Gameplay System",
+      "title": "エンジンビルド",
+      "path": "systems/board-card/engine-building.md"
+    },
+    {
+      "id": "ux:840e7f832f5d5c53",
+      "type": "Ludus UX Outcome",
+      "title": "手番が太る",
+      "path": "ux/840e7f832f5d5c53.md"
+    },
+    {
+      "id": "system:board-card:hand-management",
+      "type": "Ludus Gameplay System",
+      "title": "手札の取捨",
+      "path": "systems/board-card/hand-management.md"
+    },
+    {
+      "id": "ux:9679dab0732e939e",
+      "type": "Ludus UX Outcome",
+      "title": "手放す決断",
+      "path": "ux/9679dab0732e939e.md"
+    },
+    {
+      "id": "system:board-card:result-return",
+      "type": "Ludus Gameplay System",
+      "title": "結果の返り",
+      "path": "systems/board-card/result-return.md"
+    },
+    {
+      "id": "ux:d50b8dabf1177b41",
+      "type": "Ludus UX Outcome",
+      "title": "次への返り",
+      "path": "ux/d50b8dabf1177b41.md"
+    },
+    {
+      "id": "system:board-card:outcome-determinacy",
+      "type": "Ludus Gameplay System",
+      "title": "決定可能性",
+      "path": "systems/board-card/outcome-determinacy.md"
+    },
+    {
+      "id": "ux:ca1a050c6d1a046c",
+      "type": "Ludus UX Outcome",
+      "title": "決まりの見通し",
+      "path": "ux/ca1a050c6d1a046c.md"
     }
   ],
   "edges": [
@@ -20359,6 +20539,336 @@
       "from": "case:college-football-27",
       "to": "implementation:pictor:animation-presentation",
       "assessment": "case-study"
+    },
+    {
+      "type": "HAS_SYSTEM",
+      "from": "genre:board-card",
+      "to": "system:board-card:action-selection",
+      "order": 7
+    },
+    {
+      "type": "DELIVERS_UX",
+      "from": "system:board-card:action-selection",
+      "to": "ux:5c8ee91cc2ae11c8"
+    },
+    {
+      "type": "USES_DOMAIN_ELEMENT",
+      "from": "system:board-card:action-selection",
+      "to": "domain:rules-and-state"
+    },
+    {
+      "type": "PRECEDES",
+      "from": "system:board-card:match-session",
+      "to": "system:board-card:action-selection"
+    },
+    {
+      "type": "HAS_SYSTEM",
+      "from": "genre:board-card",
+      "to": "system:board-card:worker-placement",
+      "order": 8
+    },
+    {
+      "type": "DELIVERS_UX",
+      "from": "system:board-card:worker-placement",
+      "to": "ux:8bdd462cc645af8b"
+    },
+    {
+      "type": "USES_DOMAIN_ELEMENT",
+      "from": "system:board-card:worker-placement",
+      "to": "domain:rules-and-state"
+    },
+    {
+      "type": "PRECEDES",
+      "from": "system:board-card:action-selection",
+      "to": "system:board-card:worker-placement"
+    },
+    {
+      "type": "HAS_SYSTEM",
+      "from": "genre:board-card",
+      "to": "system:board-card:area-majority",
+      "order": 9
+    },
+    {
+      "type": "DELIVERS_UX",
+      "from": "system:board-card:area-majority",
+      "to": "ux:6ba32876b2de7925"
+    },
+    {
+      "type": "USES_DOMAIN_ELEMENT",
+      "from": "system:board-card:area-majority",
+      "to": "domain:rules-and-state"
+    },
+    {
+      "type": "PRECEDES",
+      "from": "system:board-card:worker-placement",
+      "to": "system:board-card:area-majority"
+    },
+    {
+      "type": "HAS_SYSTEM",
+      "from": "genre:board-card",
+      "to": "system:board-card:open-drafting",
+      "order": 10
+    },
+    {
+      "type": "DELIVERS_UX",
+      "from": "system:board-card:open-drafting",
+      "to": "ux:2ab4633d32be4d42"
+    },
+    {
+      "type": "USES_DOMAIN_ELEMENT",
+      "from": "system:board-card:open-drafting",
+      "to": "domain:rules-and-state"
+    },
+    {
+      "type": "PRECEDES",
+      "from": "system:board-card:area-majority",
+      "to": "system:board-card:open-drafting"
+    },
+    {
+      "type": "HAS_SYSTEM",
+      "from": "genre:board-card",
+      "to": "system:board-card:tile-placement",
+      "order": 11
+    },
+    {
+      "type": "DELIVERS_UX",
+      "from": "system:board-card:tile-placement",
+      "to": "ux:09757f50169d8b8a"
+    },
+    {
+      "type": "USES_DOMAIN_ELEMENT",
+      "from": "system:board-card:tile-placement",
+      "to": "domain:rules-and-state"
+    },
+    {
+      "type": "PRECEDES",
+      "from": "system:board-card:open-drafting",
+      "to": "system:board-card:tile-placement"
+    },
+    {
+      "type": "HAS_SYSTEM",
+      "from": "genre:board-card",
+      "to": "system:board-card:set-collection",
+      "order": 12
+    },
+    {
+      "type": "DELIVERS_UX",
+      "from": "system:board-card:set-collection",
+      "to": "ux:a69d467878e2ef3a"
+    },
+    {
+      "type": "USES_DOMAIN_ELEMENT",
+      "from": "system:board-card:set-collection",
+      "to": "domain:rules-and-state"
+    },
+    {
+      "type": "PRECEDES",
+      "from": "system:board-card:tile-placement",
+      "to": "system:board-card:set-collection"
+    },
+    {
+      "type": "HAS_SYSTEM",
+      "from": "genre:board-card",
+      "to": "system:board-card:push-your-luck",
+      "order": 13
+    },
+    {
+      "type": "DELIVERS_UX",
+      "from": "system:board-card:push-your-luck",
+      "to": "ux:b1f899c85f1241c9"
+    },
+    {
+      "type": "USES_DOMAIN_ELEMENT",
+      "from": "system:board-card:push-your-luck",
+      "to": "domain:rules-and-state"
+    },
+    {
+      "type": "PRECEDES",
+      "from": "system:board-card:set-collection",
+      "to": "system:board-card:push-your-luck"
+    },
+    {
+      "type": "HAS_SYSTEM",
+      "from": "genre:board-card",
+      "to": "system:board-card:play-forms",
+      "order": 14
+    },
+    {
+      "type": "DELIVERS_UX",
+      "from": "system:board-card:play-forms",
+      "to": "ux:0c44824d1b4ddcc1"
+    },
+    {
+      "type": "USES_DOMAIN_ELEMENT",
+      "from": "system:board-card:play-forms",
+      "to": "domain:actors"
+    },
+    {
+      "type": "USES_DOMAIN_ELEMENT",
+      "from": "system:board-card:play-forms",
+      "to": "domain:rules-and-state"
+    },
+    {
+      "type": "PRECEDES",
+      "from": "system:board-card:push-your-luck",
+      "to": "system:board-card:play-forms"
+    },
+    {
+      "type": "HAS_SYSTEM",
+      "from": "genre:board-card",
+      "to": "system:board-card:economic-circulation",
+      "order": 15
+    },
+    {
+      "type": "DELIVERS_UX",
+      "from": "system:board-card:economic-circulation",
+      "to": "ux:b13985bb6712539a"
+    },
+    {
+      "type": "USES_DOMAIN_ELEMENT",
+      "from": "system:board-card:economic-circulation",
+      "to": "domain:rules-and-state"
+    },
+    {
+      "type": "USES_DOMAIN_ELEMENT",
+      "from": "system:board-card:economic-circulation",
+      "to": "domain:resources-and-economy"
+    },
+    {
+      "type": "PRECEDES",
+      "from": "system:board-card:play-forms",
+      "to": "system:board-card:economic-circulation"
+    },
+    {
+      "type": "HAS_SYSTEM",
+      "from": "genre:board-card",
+      "to": "system:board-card:route-building",
+      "order": 16
+    },
+    {
+      "type": "DELIVERS_UX",
+      "from": "system:board-card:route-building",
+      "to": "ux:19acf14c7c8f4541"
+    },
+    {
+      "type": "USES_DOMAIN_ELEMENT",
+      "from": "system:board-card:route-building",
+      "to": "domain:rules-and-state"
+    },
+    {
+      "type": "PRECEDES",
+      "from": "system:board-card:economic-circulation",
+      "to": "system:board-card:route-building"
+    },
+    {
+      "type": "HAS_SYSTEM",
+      "from": "genre:board-card",
+      "to": "system:board-card:auction",
+      "order": 17
+    },
+    {
+      "type": "DELIVERS_UX",
+      "from": "system:board-card:auction",
+      "to": "ux:2e565b0a51d29e10"
+    },
+    {
+      "type": "USES_DOMAIN_ELEMENT",
+      "from": "system:board-card:auction",
+      "to": "domain:rules-and-state"
+    },
+    {
+      "type": "USES_DOMAIN_ELEMENT",
+      "from": "system:board-card:auction",
+      "to": "domain:resources-and-economy"
+    },
+    {
+      "type": "PRECEDES",
+      "from": "system:board-card:route-building",
+      "to": "system:board-card:auction"
+    },
+    {
+      "type": "HAS_SYSTEM",
+      "from": "genre:board-card",
+      "to": "system:board-card:engine-building",
+      "order": 18
+    },
+    {
+      "type": "DELIVERS_UX",
+      "from": "system:board-card:engine-building",
+      "to": "ux:840e7f832f5d5c53"
+    },
+    {
+      "type": "USES_DOMAIN_ELEMENT",
+      "from": "system:board-card:engine-building",
+      "to": "domain:rules-and-state"
+    },
+    {
+      "type": "PRECEDES",
+      "from": "system:board-card:auction",
+      "to": "system:board-card:engine-building"
+    },
+    {
+      "type": "HAS_SYSTEM",
+      "from": "genre:board-card",
+      "to": "system:board-card:hand-management",
+      "order": 19
+    },
+    {
+      "type": "DELIVERS_UX",
+      "from": "system:board-card:hand-management",
+      "to": "ux:9679dab0732e939e"
+    },
+    {
+      "type": "USES_DOMAIN_ELEMENT",
+      "from": "system:board-card:hand-management",
+      "to": "domain:rules-and-state"
+    },
+    {
+      "type": "PRECEDES",
+      "from": "system:board-card:engine-building",
+      "to": "system:board-card:hand-management"
+    },
+    {
+      "type": "HAS_SYSTEM",
+      "from": "genre:board-card",
+      "to": "system:board-card:result-return",
+      "order": 20
+    },
+    {
+      "type": "DELIVERS_UX",
+      "from": "system:board-card:result-return",
+      "to": "ux:d50b8dabf1177b41"
+    },
+    {
+      "type": "USES_DOMAIN_ELEMENT",
+      "from": "system:board-card:result-return",
+      "to": "domain:rules-and-state"
+    },
+    {
+      "type": "PRECEDES",
+      "from": "system:board-card:hand-management",
+      "to": "system:board-card:result-return"
+    },
+    {
+      "type": "HAS_SYSTEM",
+      "from": "genre:board-card",
+      "to": "system:board-card:outcome-determinacy",
+      "order": 21
+    },
+    {
+      "type": "DELIVERS_UX",
+      "from": "system:board-card:outcome-determinacy",
+      "to": "ux:ca1a050c6d1a046c"
+    },
+    {
+      "type": "USES_DOMAIN_ELEMENT",
+      "from": "system:board-card:outcome-determinacy",
+      "to": "domain:rules-and-state"
+    },
+    {
+      "type": "PRECEDES",
+      "from": "system:board-card:result-return",
+      "to": "system:board-card:outcome-determinacy"
     }
   ]
 }

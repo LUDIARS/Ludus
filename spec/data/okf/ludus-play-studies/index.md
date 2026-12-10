@@ -1,0 +1,2262 @@
+# 遊びの学術資料
+
+書誌は [records.json](records.json) の転記。論文の元資料は PMID の PubMed ページ。
+
+## 論文
+- PMID 13297882. Bateson G. A theory of play and fantasy; a report on theoretical aspects of the project of study of the role of the paradoxes of abstraction in communication. Psychiatric research reports. 1955 Dec;(2):39-51.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/13297882/
+- PMID 13258762. Gump P, Sutton-Smith B. Therapeutic play techniques; symposium, 1954. 7. Activity-setting and social interaction: a field study. The American journal of orthopsychiatry. 1955 Oct;25(4):755-60.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/13258762/
+  - DOI: https://doi.org/10.1111/j.1939-0025.1955.tb02045.x
+- PMID 14438932. Rosenberg BG, Sutton-Smith B. A revised conception of masculine-feminine differences in play activities. The Journal of genetic psychology. 1960 Mar;96:165-70.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/14438932/
+  - DOI: https://doi.org/10.1080/00221325.1960.10534287
+- PMID 13979434. Sutton-Smith B, Rosenberg BG, Morgan EF Jr. Development of sex differences in play choices during preadolescence. Child development. 1963 Mar;34:119-26.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/13979434/
+  - DOI: https://doi.org/10.1111/j.1467-8624.1963.tb06014.x
+- PMID 14289576. Sutton-Smith B. Play preference and play behavior: a validity study. Psychological reports. 1965 Feb;16:65-6.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/14289576/
+  - DOI: https://doi.org/10.2466/pr0.1965.16.1.65
+- PMID 5906212. Sutton-Smith B. Piaget on play: a critique. Psychological review. 1966 Jan;73(1):104-10.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/5906212/
+  - DOI: https://doi.org/10.1037/h0022601
+- PMID 3239640. Sutton-Smith B. Creativity and the vicissitudes of play. Adolescent psychiatry. 1988;15:307-18.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/3239640/
+- PMID 1447411. Pellegrini AD. Preference for outdoor play during early adolescence. Journal of adolescence. 1992 Sep;15(3):241-54.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/1447411/
+  - DOI: https://doi.org/10.1016/0140-1971(92)90028-4
+- PMID 9632489. Pellegrini AD, Horvat M, Huberty P. The relative cost of children's physical play. Animal behaviour. 1998 Apr;55(4):1053-61.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/9632489/
+  - DOI: https://doi.org/10.1006/anbe.1997.0658
+- PMID 9680672. Pellegrini AD, Smith PK. Physical activity play: the nature and function of a neglected aspect of playing. Child development. 1998 Jun;69(3):577-98.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/9680672/
+- PMID 14552411. Pellegrini AD. Perceptions and functions of play and real fighting in early adolescence. Child development. 2003 Sep-Oct;74(5):1522-33.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/14552411/
+  - DOI: https://doi.org/10.1111/1467-8624.00620
+- PMID 26190292. Pellegrini AD, Bjorklund DF. The ontogeny and phylogeny of children's object and fantasy play. Human nature (Hawthorne, N.Y.). 2004 Mar;15(1):23-43.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/26190292/
+  - DOI: https://doi.org/10.1007/s12110-004-1002-z
+- PMID 20811433. Pellegrini AD. Games and play mean different things in an educational context. Nature. 2010 Sep 2;467(7311):27.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/20811433/
+  - DOI: https://doi.org/10.1038/467027c
+- PMID 21243962. Graham KL, Burghardt GM. Current perspectives on the biological study of play: signs of progress. The Quarterly review of biology. 2010 Dec;85(4):393-418.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/21243962/
+  - DOI: https://doi.org/10.1086/656903
+- PMID 23985067. Burghardt GM. Play, animals, resources: the need for a rich (and challenging) comparative environment. The Behavioral and brain sciences. 2013 Oct;36(5):484-5; discussion 503-21.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/23985067/
+  - DOI: https://doi.org/10.1017/S0140525X1300006X
+- PMID 25562306. Burghardt GM. Play in fishes, frogs and reptiles. Current biology. 2015 Jan 5;25(1):R9-10.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/25562306/
+  - DOI: https://doi.org/10.1016/j.cub.2014.10.027
+- PMID 25619897. Palagi E, Burghardt GM, Smuts B, Cordoni G, Dall'Olio S, Fouts HN, Řeháková-Petrů M, Siviy SM, Pellis SM. Rough-and-tumble play as a window on animal communication. Biological reviews of the Cambridge Philosophical Society. 2016 May;91(2):311-27.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/25619897/
+  - DOI: https://doi.org/10.1111/brv.12172
+- PMID 27176563. Burleson CA, Pedersen RW, Seddighi S, DeBusk LE, Burghardt GM, Cooper MA. Social play in juvenile hamsters alters dendritic morphology in the medial prefrontal cortex and attenuates effects of social stress in adulthood. Behavioral neuroscience. 2016 Aug;130(4):437-47.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/27176563/
+  - DOI: https://doi.org/10.1037/bne0000148
+  - PMC: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4961604/
+- PMID 30087629. Schank JC, Burghardt GM, Pellis SM. Toward a Theory of the Evolution of Fair Play. Frontiers in psychology. 2018 Jul 24;9:1167.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/30087629/
+  - DOI: https://doi.org/10.3389/fpsyg.2018.01167
+  - PMC: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6066575/
+- PMID 30768930. Kyle SC, Burghardt GM, Cooper MA. Development of social play in hamsters: Sex differences and their possible functions. Brain research. 2019 Jun 1;1712:217-223.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/30768930/
+  - DOI: https://doi.org/10.1016/j.brainres.2019.02.012
+  - PMC: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6461509/
+- PMID 36804399. Cooper MA, Grizzell JA, Whitten CJ, Burghardt GM. Comparing the ontogeny, neurobiology, and function of social play in hamsters and rats. Neuroscience and biobehavioral reviews. 2023 Apr;147:105102.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/36804399/
+  - DOI: https://doi.org/10.1016/j.neubiorev.2023.105102
+  - PMC: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10023430/
+- PMID 37106934. Davis KM, Partin AM, Burghardt GM, Springer CM, Albright JD. A Descriptive Methodology for Studying the Ontogeny of Object Play and Breed Differences in Dogs (Canis lupus familiaris). Animals. 2023 Apr 17;13(8).
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/37106934/
+  - DOI: https://doi.org/10.3390/ani13081371
+  - PMC: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10135149/
+- PMID 37182799. Brooks HJB, Burghardt GM. A review of interspecific social play among nonhuman animals. Neuroscience and biobehavioral reviews. 2023 Aug;151:105232.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/37182799/
+  - DOI: https://doi.org/10.1016/j.neubiorev.2023.105232
+- PMID 38458553. Burghardt GM, Pellis SM, Schank JC, Smaldino PE, Vanderschuren LJMJ, Palagi E. Animal play and evolution: Seven timely research issues about enigmatic phenomena. Neuroscience and biobehavioral reviews. 2024 May;160:105617.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/38458553/
+  - DOI: https://doi.org/10.1016/j.neubiorev.2024.105617
+- PMID 39878574. Whitten CJ, Kelly JR, Gillespie AL, Brooks HJB, Hooker MK, Temple AR, Hennon LM, Kilgore BJ, Singamaneni YB, Schulz KM, Burghardt GM, Cooper MA. From Play Date to Stress Fate: Juvenile Social Play Rescues Stress-Induced Changes in Adult Social Behavior. Developmental psychobiology. 2025 Jan;67(1):e70020.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/39878574/
+  - DOI: https://doi.org/10.1002/dev.70020
+- PMID 40058418. Schank JC, Burghardt GM, Palagi E, Pellis SM. Understanding play from neurobiological, evolutionary, and comparative perspectives. Neuroscience and biobehavioral reviews. 2025 May;172:106100.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/40058418/
+  - DOI: https://doi.org/10.1016/j.neubiorev.2025.106100
+- PMID 40312591. Burghardt GM. Play in fowl and flies: The renaissance continues. Learning & behavior. 2026 Mar;54(1):3-4.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/40312591/
+  - DOI: https://doi.org/10.3758/s13420-025-00675-2
+- PMID 41298091. Palagi E, Caruana F, Burghardt G. Play and laughter: overlooked pillars of social cohesion. Commentary proposal for structural and cognitive mechanisms of group cohesion in primates. The Behavioral and brain sciences. 2025 Nov 27;48:e178.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/41298091/
+  - DOI: https://doi.org/10.1017/S0140525X25100393
+- PMID 42050929. Francesconi M, Gamba M, Burghardt GM, Pellis SM, Palagi E. Despotism trumps phylogeny in explaining suppression of play among adults in non-human primates. Biology letters. 2026 Apr 29;22(4).
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/42050929/
+  - DOI: https://doi.org/10.1098/rsbl.2025.0597
+- PMID 564149. Hill HL, Bekoff M. The variability of some motor components of social play and agonistic behaviour in infant eastern coyotes, Canis latrans var. Animal behaviour. 1977 Nov;25(4):907-9.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/564149/
+  - DOI: https://doi.org/10.1016/0003-3472(77)90040-9
+- PMID 7358223. Bekoff M, Byers JA, Bekoff A. Prenatal motility and postnatal play: functional continuity? Developmental psychobiology. 1980 Mar;13(2):225-8.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/7358223/
+  - DOI: https://doi.org/10.1002/dev.420130212
+- PMID 7447871. Panksepp J, Beatty WW. Social deprivation and play in rats. Behavioral and neural biology. 1980 Oct;30(2):197-206.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/7447871/
+  - DOI: https://doi.org/10.1016/s0163-1047(80)91077-8
+- PMID 7250521. Panksepp J. The ontogeny of play in rats. Developmental psychobiology. 1981 Jul;14(4):327-32.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/7250521/
+  - DOI: https://doi.org/10.1002/dev.420140405
+- PMID 6123118. Beatty WW, Dodge AM, Dodge LJ, White K, Panksepp J. Psychomotor stimulants, social deprivation and play in juvenile rats. Pharmacology, biochemistry, and behavior. 1982 Mar;16(3):417-22.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/6123118/
+  - DOI: https://doi.org/10.1016/0091-3057(82)90445-2
+- PMID 6392950. Panksepp J, Siviy S, Normansell L. The psychobiology of play: theoretical and methodological perspectives. Neuroscience and biobehavioral reviews. 1984 Winter;8(4):465-92.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/6392950/
+  - DOI: https://doi.org/10.1016/0149-7634(84)90005-8
+- PMID 2989950. Normansell L, Panksepp J. Effects of quipazine and methysergide on play in juvenile rats. Pharmacology, biochemistry, and behavior. 1985 May;22(5):885-7.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/2989950/
+  - DOI: https://doi.org/10.1016/0091-3057(85)90541-6
+- PMID 4011641. Normansell L, Panksepp J. Effects of clonidine and yohimbine on the social play of juvenile rats. Pharmacology, biochemistry, and behavior. 1985 May;22(5):881-3.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/4011641/
+  - DOI: https://doi.org/10.1016/0091-3057(85)90540-4
+- PMID 3843721. Panksepp J, Jalowiec J, DeEskinazi FG, Bishop P. Opiates and play dominance in juvenile rats. Behavioral neuroscience. 1985 Jun;99(3):441-53.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/3843721/
+  - DOI: https://doi.org/10.1037//0735-7044.99.3.441
+- PMID 2999842. Siviy SM, Panksepp J. Energy balance and play in juvenile rats. Physiology & behavior. 1985 Sep;35(3):435-41.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/2999842/
+  - DOI: https://doi.org/10.1016/0031-9384(85)90320-8
+- PMID 4084192. Siegel MA, Jensen RA, Panksepp J. The prolonged effects of naloxone on play behavior and feeding in the rat. Behavioral and neural biology. 1985 Nov;44(3):509-14.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/4084192/
+  - DOI: https://doi.org/10.1016/s0163-1047(85)91024-6
+- PMID 3038140. Siviy SM, Panksepp J. Dorsomedial diencephalic involvement in the juvenile play of rats. Behavioral neuroscience. 1985 Dec;99(6):1103-13.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/3038140/
+  - DOI: https://doi.org/10.1037//0735-7044.99.6.1103
+- PMID 3556783. Siviy SM, Panksepp J. Sensory modulation of juvenile play in rats. Developmental psychobiology. 1987 Jan;20(1):39-55.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/3556783/
+  - DOI: https://doi.org/10.1002/dev.420200108
+- PMID 3685158. Siviy SM, Panksepp J. Juvenile play in the rat: thalamic and brain stem involvement. Physiology & behavior. 1987;41(2):103-14.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/3685158/
+  - DOI: https://doi.org/10.1016/0031-9384(87)90138-7
+- PMID 2160387. Normansell L, Panksepp J. Effects of morphine and naloxone on play-rewarded spatial discrimination in juvenile rats. Developmental psychobiology. 1990 Jan;23(1):75-83.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/2160387/
+  - DOI: https://doi.org/10.1002/dev.420230108
+- PMID 1624056. Ikemoto S, Panksepp J. The effects of early social isolation on the motivation for social play in juvenile rats. Developmental psychobiology. 1992 May;25(4):261-74.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/1624056/
+  - DOI: https://doi.org/10.1002/dev.420250404
+- PMID 7972392. Panksepp J, Normansell L, Cox JF, Siviy SM. Effects of neonatal decortication on the social play of juvenile rats. Physiology & behavior. 1994 Sep;56(3):429-43.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/7972392/
+  - DOI: https://doi.org/10.1016/0031-9384(94)90285-2
+- PMID 7868641. Jarrold C, Boucher J, Smith PK. Executive function deficits and the pretend play of children with autism: a research note. Journal of child psychology and psychiatry, and allied disciplines. 1994 Nov;35(8):1473-82.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/7868641/
+  - DOI: https://doi.org/10.1111/j.1469-7610.1994.tb01288.x
+- PMID 9071373. Knutson B, Panksepp J. Effects of serotonin depletion on the play of juvenile rats. Annals of the New York Academy of Sciences. 1997 Jan 15;807:475-7.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/9071373/
+  - DOI: https://doi.org/10.1111/j.1749-6632.1997.tb51942.x
+- PMID 9528115. Knutson B, Burgdorf J, Panksepp J. Anticipation of play elicits high-frequency ultrasonic vocalizations in young rats. Journal of comparative psychology (Washington, D.C. : 1983). 1998 Mar;112(1):65-73.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/9528115/
+  - DOI: https://doi.org/10.1037/0735-7036.112.1.65
+- PMID 11409050. Spinka M, Newberry RC, Bekoff M. Mammalian play: training for the unexpected. The Quarterly review of biology. 2001 Jun;76(2):141-68.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/11409050/
+  - DOI: https://doi.org/10.1086/393866
+- PMID 11927369. Gordon NS, Kollack-Walker S, Akil H, Panksepp J. Expression of c-fos gene activation during rough and tumble play in juvenile rats. Brain research bulletin. 2002 Mar 15;57(5):651-9.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/11927369/
+  - DOI: https://doi.org/10.1016/s0361-9230(01)00762-6
+- PMID 12325135. Arnold JL, Siviy SM. Effects of neonatal handling and maternal separation on rough-and-tumble play in the rat. Developmental psychobiology. 2002 Nov;41(3):205-15.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/12325135/
+  - DOI: https://doi.org/10.1002/dev.10069
+- PMID 12505174. Dugatkin LA, Bekoff M. Play and the evolution of fairness: a game theory model. Behavioural processes. 2003 Jan 31;60(3):209-214.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/12505174/
+  - DOI: https://doi.org/10.1016/s0376-6357(02)00120-1
+- PMID 12676333. Gordon NS, Burke S, Akil H, Watson SJ, Panksepp J. Socially-induced brain 'fertilization': play promotes brain derived neurotrophic factor transcription in the amygdala and dorsolateral frontal cortex in juvenile rats. Neuroscience letters. 2003 Apr 24;341(1):17-20.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/12676333/
+  - DOI: https://doi.org/10.1016/s0304-3940(03)00158-7
+- PMID 12812809. Panksepp J, Burgdorf J, Turner C, Gordon N. Modeling ADHD-type arousal with unilateral frontal cortex damage in rats and beneficial effects of play therapy. Brain and cognition. 2003 Jun;52(1):97-105.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/12812809/
+  - DOI: https://doi.org/10.1016/s0278-2626(03)00013-7
+- PMID 16143427. Burgdorf J, Panksepp J, Beinfeld MC, Kroes RA, Moskal JR. Regional brain cholecystokinin changes as a function of rough-and-tumble play behavior in adolescent rats. Peptides. 2006 Jan;27(1):172-7.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/16143427/
+  - DOI: https://doi.org/10.1016/j.peptides.2005.07.005
+- PMID 16239018. Deak T, Panksepp J. Play behavior in rats pretreated with scopolamine: increased play solicitation by the non-injected partner. Physiology & behavior. 2006 Jan 30;87(1):120-5.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/16239018/
+  - DOI: https://doi.org/10.1016/j.physbeh.2005.09.009
+- PMID 18392153. Panksepp J. Can PLAY diminish ADHD and facilitate the construction of the social brain? Journal of the Canadian Academy of Child and Adolescent Psychiatry = Journal de l'Academie canadienne de psychiatrie de l'enfant et de l'adolescent. 2007 May;16(2):57-66.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/18392153/
+  - PMC: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2242642/
+- PMID 19014259. Burgdorf J, Kroes RA, Moskal JR, Pfaus JG, Brudzynski SM, Panksepp J. Ultrasonic vocalizations of rats (Rattus norvegicus) during mating, play, and aggression: Behavioral concomitants, relationship to reward, and self-administration of playback. Journal of comparative psychology (Washington, D.C. : 1983). 2008 Nov;122(4):357-67.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/19014259/
+  - DOI: https://doi.org/10.1037/a0012889
+- PMID 19431190. Flanders JL, Leo V, Paquette D, Pihl RO, Séguin JR. Rough-and-tumble play and the regulation of aggression: an observational study of father-child play dyads. Aggressive behavior. 2009 Jul-Aug;35(4):285-95.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/19431190/
+  - DOI: https://doi.org/10.1002/ab.20309
+  - PMC: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3283567/
+- PMID 20350589. Burgdorf J, Kroes RA, Beinfeld MC, Panksepp J, Moskal JR. Uncovering the molecular basis of positive affect using rough-and-tumble play in rats: a role for insulin-like growth factor I. Neuroscience. 2010 Jul 14;168(3):769-77.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/20350589/
+  - DOI: https://doi.org/10.1016/j.neuroscience.2010.03.045
+- PMID 21477615. Colonnello V, Iacobucci P, Fuchs T, Newberry RC, Panksepp J. Octodon degus. A useful animal model for social-affective neuroscience research: basic description of separation distress, social attachments and play. Neuroscience and biobehavioral reviews. 2011 Oct;35(9):1854-63.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/21477615/
+  - DOI: https://doi.org/10.1016/j.neubiorev.2011.03.014
+- PMID 22266925. Webber ES, Harmon KM, Beckwith TJ, Peña S, Burgdorf J, Panksepp J, Cromwell HC. Selective breeding for 50 kHz ultrasonic vocalization emission produces alterations in the ontogeny and regulation of rough-and-tumble play. Behavioural brain research. 2012 Apr 1;229(1):138-44.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/22266925/
+  - DOI: https://doi.org/10.1016/j.bbr.2012.01.012
+- PMID 23623884. Burgdorf J, Moskal JR, Brudzynski SM, Panksepp J. Rats selectively bred for low levels of play-induced 50 kHz vocalizations as a model for autism spectrum disorders: a role for NMDA receptors. Behavioural brain research. 2013 Aug 15;251:18-24.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/23623884/
+  - DOI: https://doi.org/10.1016/j.bbr.2013.04.022
+  - PMC: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4721229/
+- PMID 24103016. van Kerkhof LW, Damsteegt R, Trezza V, Voorn P, Vanderschuren LJ. Functional integrity of the habenula is necessary for social play behaviour in rats. The European journal of neuroscience. 2013 Nov;38(10):3465-75.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/24103016/
+  - DOI: https://doi.org/10.1111/ejn.12353
+  - PMC: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3836018/
+- PMID 24338663. Vanderschuren LJ, Trezza V. What the laboratory rat has taught us about social play behavior: role in behavioral development and neural mechanisms. Current topics in behavioral neurosciences. 2014;16:189-212.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/24338663/
+  - DOI: https://doi.org/10.1007/7854_2013_268
+- PMID 25341411. Panksepp J, Yovell Y. Preclinical modeling of primal emotional affects (Seeking, Panic and Play): gateways to the development of new treatments for depression. Psychopathology. 2014;47(6):383-93.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/25341411/
+  - DOI: https://doi.org/10.1159/000366208
+- PMID 24221828. Manduca A, Campolongo P, Palmery M, Vanderschuren LJ, Cuomo V, Trezza V. Social play behavior, ultrasonic vocalizations and their modulation by morphine and amphetamine in Wistar and Sprague-Dawley rats. Psychopharmacology. 2014 Apr;231(8):1661-73.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/24221828/
+  - DOI: https://doi.org/10.1007/s00213-013-3337-9
+- PMID 24923239. Barrett CE, Modi ME, Zhang BC, Walum H, Inoue K, Young LJ. Neonatal melanocortin receptor agonist treatment reduces play fighting and promotes adult attachment in prairie voles in a sex-dependent manner. Neuropharmacology. 2014 Oct;85:357-66.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/24923239/
+  - DOI: https://doi.org/10.1016/j.neuropharm.2014.05.041
+  - PMC: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4158739/
+- PMID 25299437. Carraro A, Gobbi E, Moè A. Brief report: Play fighting to curb self-reported aggression in young adolescents. Journal of adolescence. 2014 Dec;37(8):1303-7.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/25299437/
+  - DOI: https://doi.org/10.1016/j.adolescence.2014.09.009
+- PMID 25568111. Achterberg EJ, van Kerkhof LW, Damsteegt R, Trezza V, Vanderschuren LJ. Methylphenidate and atomoxetine inhibit social play behavior through prefrontal and subcortical limbic mechanisms in rats. The Journal of neuroscience : the official journal of the Society for Neuroscience. 2015 Jan 7;35(1):161-9.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/25568111/
+  - DOI: https://doi.org/10.1523/JNEUROSCI.2945-14.2015
+  - PMC: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4287139/
+- PMID 25600754. Gannon MA, Brown CJ, Stevens RM, Griffith MS, Marczinski CA, Bardgett ME. Early-life risperidone administration alters maternal-offspring interactions and juvenile play fighting. Pharmacology, biochemistry, and behavior. 2015 Mar;130:90-6.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/25600754/
+  - DOI: https://doi.org/10.1016/j.pbb.2015.01.007
+  - PMC: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4357390/
+- PMID 26174597. Achterberg EJ, van Kerkhof LW, Servadio M, van Swieten MM, Houwing DJ, Aalderink M, Driel NV, Trezza V, Vanderschuren LJ. Contrasting Roles of Dopamine and Noradrenaline in the Motivational Properties of Social Play Behavior in Rats. Neuropsychopharmacology : official publication of the American College of Neuropsychopharmacology. 2016 Feb;41(3):858-68.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/26174597/
+  - DOI: https://doi.org/10.1038/npp.2015.212
+  - PMC: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4707831/
+- PMID 26860202. Manduca A, Servadio M, Damsteegt R, Campolongo P, Vanderschuren LJ, Trezza V. Dopaminergic Neurotransmission in the Nucleus Accumbens Modulates Social Play Behavior in Rats. Neuropsychopharmacology : official publication of the American College of Neuropsychopharmacology. 2016 Aug;41(9):2215-23.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/26860202/
+  - DOI: https://doi.org/10.1038/npp.2016.22
+  - PMC: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4946055/
+- PMID 27154553. Achterberg EJM, van Swieten MMH, Driel NV, Trezza V, Vanderschuren LJMJ. Dissociating the role of endocannabinoids in the pleasurable and motivational properties of social play behaviour in rats. Pharmacological research. 2016 Aug;110:151-158.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/27154553/
+  - DOI: https://doi.org/10.1016/j.phrs.2016.04.031
+  - PMC: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4914428/
+- PMID 27587003. Vanderschuren LJ, Achterberg EJ, Trezza V. The neurobiology of social play and its rewarding value in rats. Neuroscience and biobehavioral reviews. 2016 Nov;70:86-105.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/27587003/
+  - DOI: https://doi.org/10.1016/j.neubiorev.2016.07.025
+  - PMC: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5074863/
+- PMID 27899885. Manduca A, Lassalle O, Sepers M, Campolongo P, Cuomo V, Marsicano G, Kieffer B, Vanderschuren LJ, Trezza V, Manzoni OJ. Interacting Cannabinoid and Opioid Receptors in the Nucleus Accumbens Core Control Adolescent Social Play. Frontiers in behavioral neuroscience. 2016;10:211.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/27899885/
+  - DOI: https://doi.org/10.3389/fnbeh.2016.00211
+  - PMC: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5110529/
+- PMID 30695554. Konoshenko MY, Pluisnina IZ. [Play Fighting in Rats, Selected for the Elimination and the Enhancement of Aggressiveness Towards Human]. Zhurnal vysshei nervnoi deiatelnosti imeni I P Pavlova. 2017 Jan;67(1):93-105.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/30695554/
+- PMID 38475613. Eig AM. Rough and Tumble Play in the Adult Group. International journal of group psychotherapy. 2017 Jul;67(3):410-432.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/38475613/
+  - DOI: https://doi.org/10.1080/00207284.2017.1307077
+- PMID 29069537. Anderson S, Qiu W, Wheeler SJ. THE QUALITY OF FATHER-CHILD ROUGH-AND-TUMBLE PLAY AND TODDLERS' AGGRESSIVE BEHAVIOR IN CHINA. Infant mental health journal. 2017 Nov;38(6):726-742.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/29069537/
+  - DOI: https://doi.org/10.1002/imhj.21675
+- PMID 29088498. Stgeorge J, Freeman E. MEASUREMENT OF FATHER-CHILD ROUGH-AND-TUMBLE PLAY AND ITS RELATIONS TO CHILD BEHAVIOR. Infant mental health journal. 2017 Nov;38(6):709-725.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/29088498/
+  - DOI: https://doi.org/10.1002/imhj.21676
+- PMID 28374262. Pellis SM, Pellis VC. What is play fighting and what is it good for? Learning & behavior. 2017 Dec;45(4):355-366.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/28374262/
+  - DOI: https://doi.org/10.3758/s13420-017-0264-3
+- PMID 28957945. Burgdorf J, Kroes RA, Moskal JR. Rough-and-tumble play induces resilience to stress in rats. Neuroreport. 2017 Dec 6;28(17):1122-1126.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/28957945/
+  - DOI: https://doi.org/10.1097/WNR.0000000000000864
+- PMID 28857605. Pellis SM, Pellis VC. "I am going to groom you": Multiple forms of play fighting in gray mouse lemurs (Microcebus murinus). Journal of comparative psychology (Washington, D.C. : 1983). 2018 Feb;132(1):6-15.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/28857605/
+  - DOI: https://doi.org/10.1037/com0000082
+- PMID 29446973. Fragaszy DM. A new look at play fighting. Journal of comparative psychology (Washington, D.C. : 1983). 2018 Feb;132(1):4-5.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/29446973/
+  - DOI: https://doi.org/10.1037/com0000107
+- PMID 29526788. Achterberg EJM, Damsteegt R, Vanderschuren LJMJ. On the central noradrenergic mechanism underlying the social play-suppressant effect of methylphenidate in rats. Behavioural brain research. 2018 Jul 16;347:158-166.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/29526788/
+  - DOI: https://doi.org/10.1016/j.bbr.2018.03.004
+- PMID 30111823. Papilloud A, Guillot de Suduiraut I, Zanoletti O, Grosse J, Sandi C. Peripubertal stress increases play fighting at adolescence and modulates nucleus accumbens CB1 receptor expression and mitochondrial function in the amygdala. Translational psychiatry. 2018 Aug 15;8(1):156.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/30111823/
+  - DOI: https://doi.org/10.1038/s41398-018-0215-6
+  - PMC: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6093900/
+- PMID 29959606. Scalise Sugiyama M, Mendoza M, White F, Sugiyama L. Coalitional Play Fighting and the Evolution of Coalitional Intergroup Aggression. Human nature (Hawthorne, N.Y.). 2018 Sep;29(3):219-244.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/29959606/
+  - DOI: https://doi.org/10.1007/s12110-018-9319-1
+- PMID 30273634. Nijhof SL, Vinkers CH, van Geelen SM, Duijff SN, Achterberg EJM, van der Net J, Veltkamp RC, Grootenhuis MA, van de Putte EM, Hillegers MHJ, van der Brug AW, Wierenga CJ, Benders MJNL, Engels RCME, van der Ent CK, Vanderschuren LJMJ, Lesscher HMB. Healthy play, better coping: The importance of play for the development of children in health and disease. Neuroscience and biobehavioral reviews. 2018 Dec;95:421-429.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/30273634/
+  - DOI: https://doi.org/10.1016/j.neubiorev.2018.09.024
+- PMID 30903212. Schiavi S, Manduca A, Segatto M, Campolongo P, Pallottini V, Vanderschuren LJMJ, Trezza V. Unidirectional opioid-cannabinoid cross-tolerance in the modulation of social play behavior in rats. Psychopharmacology. 2019 Sep;236(9):2557-2568.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/30903212/
+  - DOI: https://doi.org/10.1007/s00213-019-05226-y
+- PMID 30218673. Achterberg EJM, van Swieten MMH, Houwing DJ, Trezza V, Vanderschuren LJMJ. Opioid modulation of social play reward in juvenile rats. Neuropharmacology. 2019 Nov 15;159:107332.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/30218673/
+  - DOI: https://doi.org/10.1016/j.neuropharm.2018.09.007
+- PMID 31556138. Garcia M, Aubron V, Salla J, Hanne-Poujade S, Teymoori A, Michel G. Association between adolescent rough-and-tumble play and conduct problems, substance use, and risk-taking behaviors: Findings from a school-based sample. Aggressive behavior. 2020 Jan;46(1):37-48.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/31556138/
+  - DOI: https://doi.org/10.1002/ab.21866
+- PMID 33654714. VanRyzin JW, Marquardt AE, McCarthy MM. Assessing Rough-and-tumble Play Behavior in Juvenile Rats. Bio-protocol. 2020 Jan 5;10(1):e3481.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/33654714/
+  - DOI: https://doi.org/10.21769/BioProtoc.3481
+  - PMC: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7842561/
+- PMID 31980694. Weller JE, Turner SP, Farish M, Camerlink I, Arnott G. The Association Between Play Fighting and Information Gathering during Subsequent Contests. Scientific reports. 2020 Jan 24;10(1):1133.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/31980694/
+  - DOI: https://doi.org/10.1038/s41598-020-58063-x
+  - PMC: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6981131/
+- PMID 32294486. Shahrier MA, Wada H. Effects of prenatal ethanol exposure on acoustic characteristics of play fighting-induced ultrasonic vocalizations in juvenile rats. Neurotoxicology. 2020 Jul;79:25-39.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/32294486/
+  - DOI: https://doi.org/10.1016/j.neuro.2020.03.016
+- PMID 32968159. Turner SP, Weller JE, Camerlink I, Arnott G, Choi T, Doeschl-Wilson A, Farish M, Foister S. Play fighting social networks do not predict injuries from later aggression. Scientific reports. 2020 Sep 23;10(1):15486.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/32968159/
+  - DOI: https://doi.org/10.1038/s41598-020-72477-7
+  - PMC: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7511329/
+- PMID 32506112. Schiavi S, Melancia F, Carbone E, Buzzelli V, Manduca A, Peinado PJ, Zwergel C, Mai A, Campolongo P, Vanderschuren LJMJ, Trezza V. Detrimental effects of the 'bath salt' methylenedioxypyrovalerone on social play behavior in male rats. Neuropsychopharmacology : official publication of the American College of Neuropsychopharmacology. 2020 Nov;45(12):2012-2019.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/32506112/
+  - DOI: https://doi.org/10.1038/s41386-020-0729-5
+  - PMC: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7547114/
+- PMID 33870438. Whishaw IQ, Burke CJ, Pellis SM. Does play shape hand use skill in rats? Experimental brain research. 2021 Jun;239(6):1895-1909.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/33870438/
+  - DOI: https://doi.org/10.1007/s00221-021-06097-6
+- PMID 34553980. Cenni C, Pellis SM, Wandia IN, Leca JB. Stone affordances as potential for action expression in object play in long-tailed macaques (Macaca fascicularis). Journal of comparative psychology (Washington, D.C. : 1983). 2021 Aug;135(3):430-438.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/34553980/
+  - DOI: https://doi.org/10.1037/com0000283
+- PMID 34176666. Cenni C, Casarrubea M, Gunst N, Vasey PL, Pellis SM, Wandia IN, Leca JB. Corrigendum to 'Inferring functional patterns of tool use behavior from the temporal structure of object play sequences in a non-human primate species': [Physiology & Behavior 222 (2020) 112938]. Physiology & behavior. 2021 Sep 1;238:113498.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/34176666/
+  - DOI: https://doi.org/10.1016/j.physbeh.2021.113498
+- PMID 34659040. Blomqvist Mickelsson T, Stylin P. Integrating Rough-and-Tumble Play in Martial Arts: A Practitioner's Model. Frontiers in psychology. 2021;12:731000.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/34659040/
+  - DOI: https://doi.org/10.3389/fpsyg.2021.731000
+  - PMC: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8514835/
+- PMID 34639773. Storli R. Children's Rough-and-Tumble Play in a Supportive Early Childhood Education and Care Environment. International journal of environmental research and public health. 2021 Oct 5;18(19).
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/34639773/
+  - DOI: https://doi.org/10.3390/ijerph181910469
+  - PMC: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8507902/
+- PMID 34338827. Lesscher HMB, Achterberg EJM, Siviy SM, Vanderschuren LJMJ. Individual differences in social play behaviour predict alcohol intake and control over alcohol seeking in rats. Psychopharmacology. 2021 Nov;238(11):3119-3130.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/34338827/
+  - DOI: https://doi.org/10.1007/s00213-021-05929-1
+  - PMC: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8605978/
+- PMID 35030300. Pellis SM, Pellis VC, Burke CJ, Stark RA, Ham JR, Euston DR, Achterberg EJM. Measuring Play Fighting in Rats: A Multilayered Approach. Current protocols. 2022 Jan;2(1):e337.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/35030300/
+  - DOI: https://doi.org/10.1002/cpz1.337
+- PMID 35378342. Swirbul MS, Herzberg O, Tamis-LeMonda CS. Object play in the everyday home environment generates rich opportunities for infant learning. Infant behavior & development. 2022 May;67:101712.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/35378342/
+  - DOI: https://doi.org/10.1016/j.infbeh.2022.101712
+- PMID 35452536. Dawson LC, Meagher R, Ahloy-Dallaire J, Mason G. Practice does not make perfect: Juvenile object play does not improve the predation skills of adult mink in "simulated prey" tests. Developmental psychobiology. 2022 May;64(4):e22268.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/35452536/
+  - DOI: https://doi.org/10.1002/dev.22268
+- PMID 35645867. Lew-Levy S, Andersen MM, Lavi N, Riede F. Hunter-Gatherer Children's Object Play and Tool Use: An Ethnohistorical Analysis. Frontiers in psychology. 2022;13:824983.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/35645867/
+  - DOI: https://doi.org/10.3389/fpsyg.2022.824983
+  - PMC: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9132165/
+- PMID 35883947. Freeman EE, Robinson EL. The Relationship between Father-Child Rough-and-Tumble Play and Children's Working Memory. Children (Basel, Switzerland). 2022 Jun 27;9(7).
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/35883947/
+  - DOI: https://doi.org/10.3390/children9070962
+  - PMC: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9315721/
+- PMID 36330048. Pellis SM, Pellis VC, Ham JR, Achterberg EJM. The rough-and-tumble play of rats as a natural behavior suitable for studying the social brain. Frontiers in behavioral neuroscience. 2022;16:1033999.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/36330048/
+  - DOI: https://doi.org/10.3389/fnbeh.2022.1033999
+  - PMC: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9623181/
+- PMID 36257353. Sciaky L, Gunst N, Wandia IN, Leca JB. Dyadic response facilitation of object play in Balinese long-tailed macaques. Behavioural processes. 2022 Nov;203:104765.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/36257353/
+  - DOI: https://doi.org/10.1016/j.beproc.2022.104765
+- PMID 36328275. Albanese V, Berardi R, Llorente M, Huffman MA, Leca JB. Mechanisms of expression of object play: A comparative study of stone handling in two captive groups of long-tailed macaques (Macaca fascicularis fascicularis). Behavioural processes. 2022 Nov;203:104774.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/36328275/
+  - DOI: https://doi.org/10.1016/j.beproc.2022.104774
+- PMID 36375710. Cordoni G, Collarini E, Gioia M, Norscia I. Play fighting versus real fighting in piglets (Sus scrofa): Similar patterns, different structure. Behavioural processes. 2022 Nov;203:104778.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/36375710/
+  - DOI: https://doi.org/10.1016/j.beproc.2022.104778
+- PMID 36126668. Burke CJ, Pellis SM, Achterberg EJM. Who's laughing? Play, tickling and ultrasonic vocalizations in rats. Philosophical transactions of the Royal Society of London. Series B, Biological sciences. 2022 Nov 7;377(1863):20210184.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/36126668/
+  - DOI: https://doi.org/10.1098/rstb.2021.0184
+  - PMC: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9489288/
+- PMID 36253083. Bijlsma A, Omrani A, Spoelder M, Verharen JPH, Bauer L, Cornelis C, de Zwart B, van Dorland R, Vanderschuren LJMJ, Wierenga CJ. Social Play Behavior Is Critical for the Development of Prefrontal Inhibitory Synapses and Cognitive Flexibility in Rats. The Journal of neuroscience : the official journal of the Society for Neuroscience. 2022 Nov 16;42(46):8716-8728.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/36253083/
+  - DOI: https://doi.org/10.1523/JNEUROSCI.0524-22.2022
+  - PMC: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9671579/
+- PMID 36621585. Pellis SM, Pellis VC, Ham JR, Stark RA. Play fighting and the development of the social brain: The rat's tale. Neuroscience and biobehavioral reviews. 2023 Feb;145:105037.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/36621585/
+  - DOI: https://doi.org/10.1016/j.neubiorev.2023.105037
+- PMID 36427590. Stark RA, Brinkman B, Gibb RL, Iwaniuk AN, Pellis SM. Atypical play experiences in the juvenile period has an impact on the development of the medial prefrontal cortex in both male and female rats. Behavioural brain research. 2023 Feb 15;439:114222.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/36427590/
+  - DOI: https://doi.org/10.1016/j.bbr.2022.114222
+- PMID 35584243. Schneider JL, Roemer EJ, Northrup JB, Iverson JM. Dynamics of the dyad: How mothers and infants co-construct interaction spaces during object play. Developmental science. 2023 Mar;26(2):e13281.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/35584243/
+  - DOI: https://doi.org/10.1111/desc.13281
+  - PMC: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9840819/
+- PMID 36306040. Gunst N, Pellis SM, Wandia IN, Leca JB. A tool to act blind? Object-assisted eye-covering as a self-handicapping behavior and social play signal in Balinese long-tailed macaques. Animal cognition. 2023 Mar;26(2):639-654.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/36306040/
+  - DOI: https://doi.org/10.1007/s10071-022-01707-4
+- PMID 38425887. Kawa R. The relationship between object play, language, and visual and motor skills in children at risk of developmental disorders between 12 and 37 months. Health psychology report. 2024;12(1):87-95.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/38425887/
+  - DOI: https://doi.org/10.5114/hpr/161656
+  - PMC: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10900973/
+- PMID 37004893. Paquette D, StGeorge JM. Proximate and ultimate mechanisms of human father-child rough-and-tumble play. Neuroscience and biobehavioral reviews. 2023 Jun;149:105151.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/37004893/
+  - DOI: https://doi.org/10.1016/j.neubiorev.2023.105151
+- PMID 37371226. Kawa R. Object Play and Autism Spectrum Disorders Symptoms in Toddlers Aged 12-37 Month at Risk of Developmental Disorders. Children (Basel, Switzerland). 2023 Jun 1;10(6).
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/37371226/
+  - DOI: https://doi.org/10.3390/children10060995
+  - PMC: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10297633/
+- PMID 37416080. Andrási K, Király I. "The Red Spots Are Now Lava, We Shouldn't Step on Them"-The Joint Creation of Novel Arbitrary Social Contexts in Pretend Play. Open mind : discoveries in cognitive science. 2023;7:283-293.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/37416080/
+  - DOI: https://doi.org/10.1162/opmi_a_00082
+  - PMC: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10320815/
+- PMID 37317037. Bijlsma A, Vanderschuren LJMJ, Wierenga CJ. Social play behavior shapes the development of prefrontal inhibition in a region-specific manner. Cerebral cortex (New York, N.Y. : 1991). 2023 Jul 24;33(15):9399-9408.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/37317037/
+  - DOI: https://doi.org/10.1093/cercor/bhad212
+  - PMC: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10393492/
+- PMID 37343361. Richard S, Clerc-Georgy A, Gentaz E. Pretend play-based training improves some socio-emotional competences in 5-6-year-old children: A large-scale study assessing implementation. Acta psychologica. 2023 Aug;238:103961.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/37343361/
+  - DOI: https://doi.org/10.1016/j.actpsy.2023.103961
+- PMID 37348665. Leca JB. Towards a three-level neo-Tinbergenian approach to object play: Structure, causes and consequences of a behavioral puzzle. Neuroscience and biobehavioral reviews. 2023 Sep;152:105290.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/37348665/
+  - DOI: https://doi.org/10.1016/j.neubiorev.2023.105290
+- PMID 37454882. Achterberg EJM, Vanderschuren LJMJ. The neurobiology of social play behaviour: Past, present and future. Neuroscience and biobehavioral reviews. 2023 Sep;152:105319.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/37454882/
+  - DOI: https://doi.org/10.1016/j.neubiorev.2023.105319
+- PMID 37035921. Stuart AC, Roos CO, Smith-Nielsen J, Egmose I, Vaever MS. Four-year-old children's pretend play complexity during free play and story stem play and associations with maternal sensitivity. Scandinavian journal of psychology. 2023 Oct;64(5):644-651.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/37035921/
+  - DOI: https://doi.org/10.1111/sjop.12920
+- PMID 37643663. Achterberg EJM, Burke CJ, Pellis SM. When the individual comes into play: The role of self and the partner in the dyadic play fighting of rats. Behavioural processes. 2023 Oct;212:104933.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/37643663/
+  - DOI: https://doi.org/10.1016/j.beproc.2023.104933
+- PMID 37844456. Stuart AC, Gufler SR, Tharner A, Væver MS. Story stems in early mother-infant interaction promote pretend play at 30 months. Infant behavior & development. 2023 Nov;73:101893.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/37844456/
+  - DOI: https://doi.org/10.1016/j.infbeh.2023.101893
+- PMID 38179498. Bredikyte M, Brandisauskiene A. Pretend play as the space for development of self-regulation: cultural-historical perspective. Frontiers in psychology. 2023;14:1186512.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/38179498/
+  - DOI: https://doi.org/10.3389/fpsyg.2023.1186512
+  - PMC: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10766374/
+- PMID 38200809. Lima AF, Lima SGC, Nogueira-Filho SLG, Held SDE, Mendl M, Nogueira SSC. Object Play as a Positive Emotional State Indicator for Farmed Spotted Paca (Cuniculus paca). Animals : an open access journal from MDPI. 2023 Dec 25;14(1).
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/38200809/
+  - DOI: https://doi.org/10.3390/ani14010078
+  - PMC: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10778172/
+- PMID 38616957. Jelinek J, Johne M, Alam M, Krauss JK, Kral A, Schwabe K. Hearing loss in juvenile rats leads to excessive play fighting and hyperactivity, mild cognitive deficits and altered neuronal activity in the prefrontal cortex. Current research in neurobiology. 2024;6:100124.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/38616957/
+  - DOI: https://doi.org/10.1016/j.crneur.2024.100124
+  - PMC: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11015060/
+- PMID 38295066. Smith-Nielsen J, Stuart AC, Wendelboe KI, Egmose I, Roos CO, Væver MS. The significance of parental mentalizing for four-year-old children's solitary pretend play. PloS one. 2024;19(1):e0297671.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/38295066/
+  - DOI: https://doi.org/10.1371/journal.pone.0297671
+  - PMC: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10830029/
+- PMID 38388195. Ham JR, Szabo M, Annor-Bediako J, Stark RA, Iwaniuk AN, Pellis SM. Quality not quantity: Deficient juvenile play experiences lead to altered medial prefrontal cortex neurons and sociocognitive skill deficits. Developmental psychobiology. 2024 Feb;66(2):e22456.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/38388195/
+  - DOI: https://doi.org/10.1002/dev.22456
+- PMID 38597659. Oliveira GF, Nguyen AT, Carreras-Simons L, Niepsuj T, Gadelhak SH, Johnson AK, Abdalla A, Lev E, Torres Román SG, Fuchs SN, Jorgensen JS, Farhat WA, Auger AP. Puberty Blocker, Leuprolide, Reduces Sex Differences in Rough-and-Tumble Play and Anxiety-like Behavior in Juvenile Rats. Endocrinology. 2024 Mar 29;165(5).
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/38597659/
+  - DOI: https://doi.org/10.1210/endocr/bqae046
+  - PMC: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11033216/
+- PMID 38354448. Fast AA, Riggs AE. Preschoolers negatively evaluate conventional norm violations in pretend play. Journal of experimental child psychology. 2024 May;241:105861.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/38354448/
+  - DOI: https://doi.org/10.1016/j.jecp.2024.105861
+- PMID 38511534. Bijlsma A, Birza EE, Pimentel TC, Maranus JPM, van Gaans MJJM, Lozeman-van T Klooster JG, Baars AJM, Achterberg EJM, Lesscher HMB, Wierenga CJ, Vanderschuren LJMJ. Opportunities for risk-taking during play alters cognitive performance and prefrontal inhibitory signalling in rats of both sexes. The European journal of neuroscience. 2024 May;59(10):2748-2765.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/38511534/
+  - DOI: https://doi.org/10.1111/ejn.16313
+- PMID 38808945. Liu Q, Radchenko M, Špinka M. Disentangling developmental effects of play aspects in rat rough-and-tumble play. Biology letters. 2024 May;20(5):20240037.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/38808945/
+  - DOI: https://doi.org/10.1098/rsbl.2024.0037
+  - PMC: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11285777/
+- PMID 39118999. Fantasia V, Moncalli F, Bello A. Shared Construction of Social Pretend Play Sequences at the Kindergarten. Europe's journal of psychology. 2024 May;20(2):116-128.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/39118999/
+  - DOI: https://doi.org/10.5964/ejop.12443
+  - PMC: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11304371/
+- PMID 38918693. Krzysztofik K. Does a high threshold of sensory responsiveness affect the development of pretend play in children on the autism spectrum? Journal of neurodevelopmental disorders. 2024 Jun 25;16(1):34.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/38918693/
+  - DOI: https://doi.org/10.1186/s11689-024-09551-y
+  - PMC: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11197220/
+- PMID 38992171. Ham JR, Pellis SM. Play partner preferences among groups of unfamiliar juvenile male rats. Scientific reports. 2024 Jul 11;14(1):16056.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/38992171/
+  - DOI: https://doi.org/10.1038/s41598-024-66988-w
+  - PMC: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11239858/
+- PMID 38805863. Rat-Fischer L, Plunkett K, von Bayern AMP, Kacelnik A. Object play and problem solving in infancy: Insights into tool use. Journal of experimental child psychology. 2024 Aug;244:105957.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/38805863/
+  - DOI: https://doi.org/10.1016/j.jecp.2024.105957
+- PMID 39163841. Pellis SM, Ham JR. Play behavior: Why do adults play less than juveniles? Current biology : CB. 2024 Aug 19;34(16):R784-R786.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/39163841/
+  - DOI: https://doi.org/10.1016/j.cub.2024.06.054
+- PMID 38977115. Bjorklund DF. The evolution of pretend play and an extended juvenile period and their implications for early education. Neuroscience and biobehavioral reviews. 2024 Sep;164:105805.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/38977115/
+  - DOI: https://doi.org/10.1016/j.neubiorev.2024.105805
+- PMID 39222777. Smith PK. Commentary on adult and juvenile play in humans and other social primates. Neuroscience and biobehavioral reviews. 2024 Nov;166:105871.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/39222777/
+  - DOI: https://doi.org/10.1016/j.neubiorev.2024.105871
+- PMID 39367701. Altman KB, Plate SN, Britsch ER, Iverson JM. Cultivating the imagination: Caregiver input during pretend play with toddlers at elevated likelihood for autism. Autism research : official journal of the International Society for Autism Research. 2024 Dec;17(12):2588-2601.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/39367701/
+  - DOI: https://doi.org/10.1002/aur.3244
+  - PMC: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11645203/
+- PMID 39340802. Karasik LB, Schneider JL, Kuchirko YA, Dodojonova R. Object play in Tajikistan: Infants engage with objects despite bounds on play. Infancy : the official journal of the International Society on Infant Studies. 2025 Jan-Feb;30(1):e12627.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/39340802/
+  - DOI: https://doi.org/10.1111/infa.12627
+- PMID 39747186. Bapat A, Kempf AE, Friry S, Boucherie PH, Bugnyar T. Patterns of object play behaviour and its functional implications in free-flying common ravens. Scientific reports. 2025 Jan 2;15(1):137.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/39747186/
+  - DOI: https://doi.org/10.1038/s41598-024-83856-9
+  - PMC: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11697026/
+- PMID 40007060. Malone CL, González-Martínez LF, Gray GEJ, Moran KM, Taravosh-Lahn K, Delville Y. The Serotonergic Control of Play Fighting in Male Juvenile Hamsters: Opposite Effects of 5-HT(1A) and 5-HT(3) Receptor Manipulations. Developmental psychobiology. 2025 Mar;67(2):e70030.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/40007060/
+  - DOI: https://doi.org/10.1002/dev.70030
+- PMID 40342873. Dabiri Golchin M, Stagnitti K, Ansarinia R, Dehghan Manshadi MA, Nobahar Ahari M. Parent assessment of their child's play: A psychometric study on the Pretend Play Enjoyment Developmental Checklist. The British journal of occupational therapy. 2025 Apr;88(4):237-247.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/40342873/
+  - DOI: https://doi.org/10.1177/03080226241296363
+  - PMC: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12033589/
+- PMID 40370393. Federici S, Bardin A, Borsini C, Delvecchio E, Lepri A, Morelli F, Scognamillo I, Cocchi E, Santini L, Signorini S. Pretend play in children with a congenital visual impairment. Frontiers in psychology. 2025;16:1535086.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/40370393/
+  - DOI: https://doi.org/10.3389/fpsyg.2025.1535086
+  - PMC: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12075109/
+- PMID 40487429. Ham JR, Pellis SM. Groups of familiar male rats form unstable partner preferences when play fighting during the juvenile period. iScience. 2025 Jun 20;28(6):112562.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/40487429/
+  - DOI: https://doi.org/10.1016/j.isci.2025.112562
+  - PMC: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12144427/
+- PMID 40493445. Agana TRT, Sidener TM, Rodriguez NM, Reeve SA, Pane HM. An analysis of the generalization of pretend play from real objects to toys. Journal of applied behavior analysis. 2025 Jul;58(3):478-489.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/40493445/
+  - DOI: https://doi.org/10.1002/jaba.70017
+  - PMC: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12302316/
+- PMID 39480303. Schneider JL, Pugeda LR, Iverson JM. Moment-to-moment cascades: Infants' real-time locomotor posture structures opportunities for joint object play with caregivers. Developmental psychology. 2025 Aug;61(8):1555-1564.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/39480303/
+  - DOI: https://doi.org/10.1037/dev0001870
+  - PMC: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12041309/
+- PMID 40975937. Brandisauskiene A, Daugirdiene A, Cesnaviciene J, Jarasiunaite-Fedosejeva G. Improving young children's self-regulation skills in pretend play in the digital age. Acta psychologica. 2025 Oct;260:105605.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/40975937/
+  - DOI: https://doi.org/10.1016/j.actpsy.2025.105605
+- PMID 41306120. Moser A, Gurven MD, Kaplan H, Trumble B, Stieglitz J, Hooper P, Cummings D, Jaeggi A, Koops K. Object play in Tsimane children: implications for sex-specific division of labour. Evolutionary human sciences. 2025;7:e37.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/41306120/
+  - DOI: https://doi.org/10.1017/ehs.2025.10022
+  - PMC: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12645321/
+- PMID 41086755. Huang YS, Rachlin TF, Bian L. Pretend play of scientists boosts young children's, especially girls', persistence in science. Journal of experimental child psychology. 2026 Feb;262:106368.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/41086755/
+  - DOI: https://doi.org/10.1016/j.jecp.2025.106368
+- PMID 41668504. Ham JR, Pellis SM, McDonald RJ. Partner Choice and Context-Dependent Sex Differences in Rat Rough-and-Tumble Play. The European journal of neuroscience. 2026 Feb;63(3):e70426.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/41668504/
+  - DOI: https://doi.org/10.1111/ejn.70426
+  - PMC: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12892013/
+- PMID 41667816. Graham F. Daily briefing: Bonobo's tea party is first demonstration of pretend play in a non-human. Nature. 2026 Feb 6.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/41667816/
+  - DOI: https://doi.org/10.1038/d41586-026-00417-y
+- PMID 41815249. Meurs P, Schäfer D, Hesemans S, Çınar D, Rickmeyer CC, Hug F, Fischmann T, Meyer T, Lebiger-Vogel J. Rethinking the role of the pretend play mode in mentalisation-focused psychoanalytic child therapy for adopted and foster children with attachment trauma: from a pre-mentalising mode to a developmental achievement and a milestone on the trajectory towards mentalisation. Frontiers in psychology. 2026;17:1695144.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/41815249/
+  - DOI: https://doi.org/10.3389/fpsyg.2026.1695144
+  - PMC: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12971431/
+- PMID 41289933. Wijeakumar S, Davidson C, Theyer A. Caregiver-infant behaviours during multi-component object play are associated with infant visual working memory. Infant behavior & development. 2026 Mar;82:102164.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/41289933/
+  - DOI: https://doi.org/10.1016/j.infbeh.2025.102164
+- PMID 41243716. Moerman F, Warreyn P, Boterberg S, de Vries L, Erdogan M, Madarevic M, Noens I, Schaubroeck S, Steyaert J, van Esch L, TIARA‐team, Roeyers H. The emergence of object play in young children at elevated likelihood for autism. The British journal of developmental psychology. 2026 Jun;44(2):397-416.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/41243716/
+  - DOI: https://doi.org/10.1111/bjdp.70026
+- PMID 42333500. Hocking M, Brown T, Yu ML, Reese K. An Exploratory Study Examining the Association Between School-Aged Children's Pretend Play Skills and Their Executive Functioning. Physical & occupational therapy in pediatrics. 2026 Jun 23:1-24.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/42333500/
+  - DOI: https://doi.org/10.1080/01942638.2026.2689071
+- PMID 41967589. Ham JR, Iwaniuk AN, Pellis SM. Juvenile social play and the development of socio-cognitive skills in male rats: Does everyone benefit? Behavioural brain research. 2026 Jun 25;508:116198.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/41967589/
+  - DOI: https://doi.org/10.1016/j.bbr.2026.116198
+- PMID 42436324. Boucherie PH, Comin V, Bugnyar T. Subtle differences in family size mediate object play in young ravens (Corvus corax). Communications biology. 2026 Jul 11;9(1).
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/42436324/
+  - DOI: https://doi.org/10.1038/s42003-026-10290-0
+  - PMC: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13737195/
+- PMID 42323137. Ham JR, Pellis SM, Pellis VC, Achterberg EJM. Evaluating the play fighting of rats: A sociological perspective. Journal of neuroscience methods. 2026 Oct;434:110836.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/42323137/
+  - DOI: https://doi.org/10.1016/j.jneumeth.2026.110836
+- PMID 42700658. Brandisauskiene A, Lazauninkiene S, Cesnaviciene J, Daugirdiene A. Young children's pretend play as a space for inclusion and the development of self-regulation skills. Acta psychologica. 2026 Oct;270:107766.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/42700658/
+  - DOI: https://doi.org/10.1016/j.actpsy.2026.107766
+- PMID 42955138. Adams AH, Themelin M, Manitzas Hill H, Yeater DB, Walker RT, Hirons AC, Dudzinski KM. Fluency and elaboration in dolphin object play: evidence for creativity in behavioral exchanges? Animal cognition. 2026 Oct 12;29(1).
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/42955138/
+  - DOI: https://doi.org/10.1007/s10071-026-02117-6
+  - PMC: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13719832/
+- PMID 518465. Bateson P, Young M. The influence of male kittens on the object play of their female siblings. Behavioral and neural biology. 1979 Nov;27(3):374-8.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/518465/
+  - DOI: https://doi.org/10.1016/s0163-1047(79)92468-3
+- PMID 7387584. Caro TM. Effects of the mother, object play, and adult experience on predation in cats. Behavioral and neural biology. 1980 May;29(1):29-51.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/7387584/
+  - DOI: https://doi.org/10.1016/s0163-1047(80)92456-5
+- PMID 2581930. Wulff SB. The symbolic and object play of children with autism: a review. Journal of autism and developmental disorders. 1985 Jun;15(2):139-48.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/2581930/
+  - DOI: https://doi.org/10.1007/BF01531600
+- PMID 4070403. Martin PH, Unwin DM. An automatic contact-counter for recording object play. Physiology & behavior. 1985 Aug;35(2):317-8.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/4070403/
+  - DOI: https://doi.org/10.1016/0031-9384(85)90356-7
+- PMID 3627077. Holloway WR Jr, Thor DH. Low level lead exposure during lactation increases rough and tumble play fighting of juvenile rats. Neurotoxicology and teratology. 1987 Jan-Feb;9(1):51-7.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/3627077/
+  - DOI: https://doi.org/10.1016/0892-0362(87)90070-5
+- PMID 2296619. Siviy SM, Atrens DM, Menendez JA. Idazoxan increases rough-and-tumble play, activity and exploration in juvenile rats. Psychopharmacology. 1990;100(1):119-23.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/2296619/
+  - DOI: https://doi.org/10.1007/BF02245801
+- PMID 2349347. Royalty J. Effects of prenatal ethanol exposure on juvenile play-fighting and postpubertal aggression in rats. Psychological reports. 1990 Apr;66(2):551-60.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/2349347/
+  - DOI: https://doi.org/10.2466/pr0.1990.66.2.551
+- PMID 2379760. Pellis SM, Pellis VC. Differential rates of attack, defense, and counterattack during the developmental decrease in play fighting by male and female rats. Developmental psychobiology. 1990 Apr;23(3):215-31.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/2379760/
+  - DOI: https://doi.org/10.1002/dev.420230303
+- PMID 1498649. Pellis SM, Pellis VC, Whishaw IQ. The role of the cortex in play fighting by rats: developmental and evolutionary implications. Brain, behavior and evolution. 1992;39(5):270-84.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/1498649/
+  - DOI: https://doi.org/10.1159/000114124
+- PMID 1577204. Siviy SM, Atrens DM. The energetic costs of rough-and-tumble play in the juvenile rat. Developmental psychobiology. 1992 Mar;25(2):137-48.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/1577204/
+  - DOI: https://doi.org/10.1002/dev.420250206
+- PMID 1386741. Gowen JW, Johnson-Martin N, Goldman BD, Hussey B. Object play and exploration in children with and without disabilities: a longitudinal study. American journal of mental retardation : AJMR. 1992 Jul;97(1):21-38.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/1386741/
+- PMID 1528992. Guerra RF, Vieira ML, Takase E, Gasparetto S. Sex differences in the play fighting activity of golden hamster infants. Physiology & behavior. 1992 Jul;52(1):1-5.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/1528992/
+  - DOI: https://doi.org/10.1016/0031-9384(92)90424-z
+- PMID 1449641. Pellis SM, McKenna MM. Intrinsic and extrinsic influences on play fighting in rats: effects of dominance, partner's playfulness, temperament and neonatal exposure to testosterone propionate. Behavioural brain research. 1992 Sep 28;50(1-2):135-45.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/1449641/
+  - DOI: https://doi.org/10.1016/s0166-4328(05)80295-5
+- PMID 8233066. Pellis SM, Castañeda E, McKenna MM, Tran-Nguyen LT, Whishaw IQ. The role of the striatum in organizing sequences of play fighting in neonatally dopamine-depleted rats. Neuroscience letters. 1993 Aug 6;158(1):13-5.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/8233066/
+  - DOI: https://doi.org/10.1016/0304-3940(93)90600-p
+- PMID 7862865. Siviy SM, Fleischhauer AE, Kuhlman SJ, Atrens DM. Effects of alpha-2 adrenoceptor antagonists on rough-and-tumble play in juvenile rats: evidence for a site of action independent of non-adrenoceptor imidazoline binding sites. Psychopharmacology. 1994 Jan;113(3-4):493-9.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/7862865/
+  - DOI: https://doi.org/10.1007/BF02245229
+- PMID 8174346. Pellis SM, Pellis VC, McKenna MM. Feminine dimension in the play fighting of rats (Rattus norvegicus) and its defeminization neonatally by androgens. Journal of comparative psychology (Washington, D.C. : 1983). 1994 Mar;108(1):68-73.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/8174346/
+  - DOI: https://doi.org/10.1037/0735-7036.108.1.68
+- PMID 7938245. Field EF, Pellis SM. Differential effects of amphetamine on the attack and defense components of play fighting in rats. Physiology & behavior. 1994 Aug;56(2):325-30.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/7938245/
+  - DOI: https://doi.org/10.1016/0031-9384(94)90202-x
+- PMID 7956464. Hines M, Kaufman FR. Androgen and the development of human sex-typical behavior: rough-and-tumble play and sex of preferred playmates in children with congenital adrenal hyperplasia (CAH). Child development. 1994 Aug;65(4):1042-53.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/7956464/
+- PMID 7753971. Vanderschuren LJ, Niesink RJ, Spruijt BM, Van Ree JM. Effects of morphine on different aspects of social play in juvenile rats. Psychopharmacology. 1995 Jan;117(2):225-31.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/7753971/
+  - DOI: https://doi.org/10.1007/BF02245191
+- PMID 7619307. Pellis SM, McKenna M. What do rats find rewarding in play fighting?--an analysis using drug-induced non-playful partners. Behavioural brain research. 1995 Apr;68(1):65-73.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/7619307/
+  - DOI: https://doi.org/10.1016/0166-4328(94)00161-8
+- PMID 7601211. Vanderschuren LJ, Niesink RJ, Spruijt BM, Van Ree JM. Mu- and kappa-opioid receptor-mediated opioid effects on social play in juvenile rats. European journal of pharmacology. 1995 Apr 4;276(3):257-66.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/7601211/
+  - DOI: https://doi.org/10.1016/0014-2999(95)00040-r
+- PMID 7610133. Siviy SM, Line BS, Darcy EA. Effects of MK-801 on rough-and-tumble play in juvenile rats. Physiology & behavior. 1995 May;57(5):843-7.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/7610133/
+  - DOI: https://doi.org/10.1016/0031-9384(94)00361-8
+- PMID 7663971. Vanderschuren LJ, Stein EA, Wiegant VM, Van Ree JM. Social play alters regional brain opioid receptor binding in juvenile rats. Brain research. 1995 May 22;680(1-2):148-56.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/7663971/
+  - DOI: https://doi.org/10.1016/0006-8993(95)00256-p
+- PMID 7667408. Vanderschuren LJ, Niesink RJ, Spruijt BM, Van Ree JM. Influence of environmental factors on social play behavior of juvenile rats. Physiology & behavior. 1995 Jul;58(1):119-23.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/7667408/
+  - DOI: https://doi.org/10.1016/0031-9384(94)00385-i
+- PMID 8788861. Vanderschuren LJ, Spruijt BM, Hol T, Niesink RJ, Van Ree JM. Sequential analysis of social play behavior in juvenile rats: effects of morphine. Behavioural brain research. 1995 Dec 14;72(1-2):89-95.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/8788861/
+  - DOI: https://doi.org/10.1016/0166-4328(96)00060-5
+- PMID 8778885. Pellis SM, McKenna MM, Field EF, Pellis VC, Prusky GT, Whishaw IQ. Uses of vision by rats in play fighting and other close-quarter social interactions. Physiology & behavior. 1996 Apr-May;59(4-5):905-13.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/8778885/
+  - DOI: https://doi.org/10.1016/0031-9384(95)02162-0
+- PMID 29220242. Hanlon RT. Evolutionary Games That Squids Play: Fighting, Courting, Sneaking, and Mating Behaviors Used for Sexual Selection in Loligo pealei. The Biological bulletin. 1996 Oct;191(2):309-310.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/29220242/
+  - DOI: https://doi.org/10.1086/BBLv191n2p309
+- PMID 8919019. Siviy SM, Fleischhauer AE, Kerrigan LA, Kuhlman SJ. D2 dopamine receptor involvement in the rough-and-tumble play behavior of juvenile rats. Behavioral neuroscience. 1996 Oct;110(5):1168-76.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/8919019/
+  - DOI: https://doi.org/10.1037//0735-7044.110.5.1168
+- PMID 9198792. Niesink RJ, Vanderschuren LJ, van Ree JM. Social play in juvenile rats after in utero exposure to morphine. Neurotoxicology. 1996 Fall-Winter;17(3-4):905-12.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/9198792/
+- PMID 8994213. Pellis SM, Field EF, Smith LK, Pellis VC. Multiple differences in the play fighting of male and female rats. Implications for the causes and functions of play. Neuroscience and biobehavioral reviews. 1997 Jan;21(1):105-20.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/8994213/
+  - DOI: https://doi.org/10.1016/0149-7634(95)00060-7
+- PMID 9108580. Siviy SM, Baliko CN, Bowers KS. Rough-and-tumble play behavior in Fischer-344 and buffalo rats: effects of social isolation. Physiology & behavior. 1997 Apr;61(4):597-602.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/9108580/
+  - DOI: https://doi.org/10.1016/s0031-9384(96)00509-4
+- PMID 9168267. Vanderschuren LJ, Niesink RJ, Van Ree JM. The neurobiology of social play behavior in rats. Neuroscience and biobehavioral reviews. 1997 May;21(3):309-26.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/9168267/
+  - DOI: https://doi.org/10.1016/s0149-7634(96)00020-6
+- PMID 9386921. Pellis SM, Pellis VC. The prejuvenile onset of play fighting in laboratory rats (Rattus norvegicus). Developmental psychobiology. 1997 Nov;31(3):193-205.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/9386921/
+- PMID 9861614. Pellis SM, Pellis VC. Play fighting of rats in comparative perspective: a schema for neurobehavioral analyses. Neuroscience and biobehavioral reviews. 1998;23(1):87-101.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/9861614/
+  - DOI: https://doi.org/10.1016/s0149-7634(97)00071-7
+- PMID 24896494. Vieira ML, Otta E. Play fighting in juvenile golden hamsters (Mesocricetus auratus): Effects of litter size and analysis of social interaction among males. Behavioural processes. 1998 Jun;43(3):265-73.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/24896494/
+  - DOI: https://doi.org/10.1016/s0376-6357(98)00020-5
+- PMID 10204093. Pellis SM, Pasztor TJ. The developmental onset of a rudimentary form of play fighting in C57 mice. Developmental psychobiology. 1999 Apr;34(3):175-82.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/10204093/
+- PMID 10458888. Pellis SM, Iwaniuk AN. The roles of phylogeny and sociality in the evolution of social play in muroid rodents. Animal behaviour. 1999 Aug;58(2):361-373.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/10458888/
+  - DOI: https://doi.org/10.1006/anbe.1999.1141
+- PMID 24897309. Guerra RF, Takase E, de O Nunes CR. Play fighting of juvenile golden hamsters (Mesocricetus auratus): effects of two types of social deprivation and days of testing. Behavioural processes. 1999 Oct;47(3):139-51.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/24897309/
+  - DOI: https://doi.org/10.1016/s0376-6357(99)00058-3
+- PMID 10689284. Pellis SM, Iwaniuk AN. Comparative analyses of the role of postnatal development on the expression of play fighting. Developmental psychobiology. 2000 Mar;36(2):136-47.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/10689284/
+- PMID 10937658. Siviy SM, Baliko CN. A further characterization of alpha-2 adrenoceptor involvement in the rough-and-tumble play of juvenile rats. Developmental psychobiology. 2000 Jul;37(1):25-34.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/10937658/
+  - DOI: https://doi.org/10.1002/1098-2302(200007)37:1<25::aid-dev4>3.0.co;2-c
+- PMID 11334216. Iwaniuk AN, Nelson JE, Pellis SM. Do big-brained animals play more? Comparative analyses of play and relative brain size in mammals. Journal of comparative psychology (Washington, D.C. : 1983). 2001 Mar;115(1):29-41.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/11334216/
+  - DOI: https://doi.org/10.1037/0735-7036.115.1.29
+- PMID 11910788. Pellis SM. Sex differences in play fighting revisited: traditional and nontraditional mechanisms of sexual differentiation in rats. Archives of sexual behavior. 2002 Feb;31(1):17-26.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/11910788/
+  - DOI: https://doi.org/10.1023/a:1014070916047
+- PMID 12191789. Pellis SM, Iwaniuk AN. Brain system size and adult-adult play in primates: a comparative analysis of the roles of the non-visual neocortex and the amygdala. Behavioural brain research. 2002 Aug 21;134(1-2):31-9.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/12191789/
+  - DOI: https://doi.org/10.1016/s0166-4328(01)00455-7
+- PMID 12471634. Foroud A, Pellis SM. The development of "roughness" in the play fighting of rats: a Laban Movement Analysis perspective. Developmental psychobiology. 2003 Jan;42(1):35-43.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/12471634/
+  - DOI: https://doi.org/10.1002/dev.10088
+- PMID 14739011. Foroud A, Whishaw IQ, Pellis SM. Experience and cortical control over the pubertal transition to rougher play fighting in rats. Behavioural brain research. 2004 Feb 4;149(1):69-76.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/14739011/
+  - DOI: https://doi.org/10.1016/s0166-4328(03)00230-4
+- PMID 15340977. Reinhart CJ, Pellis SM, McIntyre DC. Development of play fighting in kindling-prone (FAST) and kindling-resistant (SLOW) rats: how does the retention of phenotypic juvenility affect the complexity of play? Developmental psychobiology. 2004 Sep;45(2):83-92.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/15340977/
+  - DOI: https://doi.org/10.1002/dev.20016
+- PMID 15707120. Baranek GT, Barnett CR, Adams EM, Wolcott NA, Watson LR, Crais ER. Object play in infants with autism: methodological issues in retrospective video analysis. The American journal of occupational therapy : official publication of the American Occupational Therapy Association. 2005 Jan-Feb;59(1):20-30.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/15707120/
+  - DOI: https://doi.org/10.5014/ajot.59.1.20
+- PMID 16284966. Vieira ML, Garcia MP, Rau DD, Prado AB. Effects of different opportunities for social interaction on the play fighting behavior in male and female golden hamsters (Mesocricetus auratus). Developmental psychobiology. 2005 Dec;47(4):345-53.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/16284966/
+  - DOI: https://doi.org/10.1002/dev.20101
+- PMID 16551161. Reinhart CJ, McIntyre DC, Metz GA, Pellis SM. Play fighting between kindling-prone (FAST) and kindling-resistant (SLOW) rats. Journal of comparative psychology (Washington, D.C. : 1983). 2006 Feb;120(1):19-30.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/16551161/
+  - DOI: https://doi.org/10.1037/0735-7036.120.1.19
+- PMID 16489596. Field EF, Whishaw IQ, Pellis SM, Watson NV. Play fighting in androgen-insensitive tfm rats: evidence that androgen receptors are necessary for the development of adult playful attack and defense. Developmental psychobiology. 2006 Mar;48(2):111-20.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/16489596/
+  - DOI: https://doi.org/10.1002/dev.20121
+- PMID 16893255. Kuba MJ, Byrne RA, Meisel DV, Mather JA. When do octopuses play? Effects of repeated testing, object type, age, and food deprivation on object play in Octopus vulgaris. Journal of comparative psychology (Washington, D.C. : 1983). 2006 Aug;120(3):184-90.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/16893255/
+  - DOI: https://doi.org/10.1037/0735-7036.120.3.184
+- PMID 16625308. Shimada M. Social object play among young Japanese macaques (Macaca fuscata) in Arashiyama, Japan. Primates; journal of primatology. 2006 Oct;47(4):342-9.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/16625308/
+  - DOI: https://doi.org/10.1007/s10329-006-0187-7
+- PMID 17186520. Cervantes MC, Taravosh-Lahn K, Wommack JC, Delville Y. Characterization of offensive responses during the maturation of play-fighting into aggression in male golden hamsters. Developmental psychobiology. 2007 Jan;49(1):87-97.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/17186520/
+  - DOI: https://doi.org/10.1002/dev.20183
+- PMID 17324061. Kamitakahara H, Monfils MH, Forgie ML, Kolb B, Pellis SM. The modulation of play fighting in rats: role of the motor cortex. Behavioral neuroscience. 2007 Feb;121(1):164-76.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/17324061/
+  - DOI: https://doi.org/10.1037/0735-7044.121.1.164
+- PMID 17146799. Nahallage CA, Huffman MA. Age-specific functions of stone handling, a solitary-object play behavior, in Japanese macaques (Macaca fuscata). American journal of primatology. 2007 Mar;69(3):267-81.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/17146799/
+  - DOI: https://doi.org/10.1002/ajp.20348
+- PMID 17455225. Shimozuru M, Kodama Y, Iwasa T, Kikusui T, Takeuchi Y, Mori Y. Early weaning decreases play-fighting behavior during the postweaning developmental period of Wistar rats. Developmental psychobiology. 2007 May;49(4):343-50.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/17455225/
+  - DOI: https://doi.org/10.1002/dev.20202
+- PMID 18217482. Rho JR, Srygley RB, Choe JC. Sex preferences in Jeju pony foals (Equus caballus) for mutual grooming and play-fighting behaviors. Zoological science. 2007 Aug;24(8):769-73.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/18217482/
+  - DOI: https://doi.org/10.2108/zsj.24.769
+- PMID 17661017. Homberg JR, Schiepers OJ, Schoffelmeer AN, Cuppen E, Vanderschuren LJ. Acute and constitutive increases in central serotonin levels reduce social play behaviour in peri-adolescent rats. Psychopharmacology. 2007 Dec;195(2):175-82.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/17661017/
+  - DOI: https://doi.org/10.1007/s00213-007-0895-8
+  - PMC: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2048539/
+- PMID 18298275. Siviy SM, Harrison KA. Effects of neonatal handling on play behavior and fear towards a predator odor in juvenile rats (Rattus norvegicus). Journal of comparative psychology (Washington, D.C. : 1983). 2008 Feb;122(1):1-8.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/18298275/
+  - DOI: https://doi.org/10.1037/0735-7036.122.1.1
+- PMID 18434104. Trezza V, Vanderschuren LJ. Cannabinoid and opioid modulation of social play behavior in adolescent rats: differential behavioral mechanisms. European neuropsychopharmacology : the journal of the European College of Neuropsychopharmacology. 2008 Jul;18(7):519-30.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/18434104/
+  - DOI: https://doi.org/10.1016/j.euroneuro.2008.03.001
+  - PMC: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2490798/
+- PMID 18725269. Cheng SY, Taravosh-Lahn K, Delville Y. Neural circuitry of play fighting in golden hamsters. Neuroscience. 2008 Oct 2;156(2):247-56.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/18725269/
+  - DOI: https://doi.org/10.1016/j.neuroscience.2008.07.048
+- PMID 18305462. Vanderschuren LJ, Trezza V, Griffioen-Roose S, Schiepers OJ, Van Leeuwen N, De Vries TJ, Schoffelmeer AN. Methylphenidate disrupts social play behavior in adolescent rats. Neuropsychopharmacology : official publication of the American College of Neuropsychopharmacology. 2008 Nov;33(12):2946-56.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/18305462/
+  - DOI: https://doi.org/10.1038/npp.2008.10
+  - PMC: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2580804/
+- PMID 18846499. Parent CI, Meaney MJ. The influence of natural variations in maternal care on play fighting in the rat. Developmental psychobiology. 2008 Dec;50(8):767-76.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/18846499/
+  - DOI: https://doi.org/10.1002/dev.20342
+- PMID 18948500. Trezza V, Vanderschuren LJ. Divergent effects of anandamide transporter inhibitors with different target selectivity on social play behavior in adolescent rats. The Journal of pharmacology and experimental therapeutics. 2009 Jan;328(1):343-50.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/18948500/
+  - DOI: https://doi.org/10.1124/jpet.108.141069
+  - PMC: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2605777/
+- PMID 19236139. Palagi E. Adult play fighting and potential role of tail signals in ringtailed lemurs (Lemur catta). Journal of comparative psychology (Washington, D.C. : 1983). 2009 Feb;123(1):1-9.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/19236139/
+  - DOI: https://doi.org/10.1037/0735-7036.123.1.1
+- PMID 19056182. Veenema AH, Neumann ID. Maternal separation enhances offensive play-fighting, basal corticosterone and hypothalamic vasopressin mRNA expression in juvenile male rats. Psychoneuroendocrinology. 2009 Apr;34(3):463-7.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/19056182/
+  - DOI: https://doi.org/10.1016/j.psyneuen.2008.10.017
+- PMID 19998537. Wyman E, Rakoczy H, Tomasello M. Young children understand multiple pretend identities in their object play. The British journal of developmental psychology. 2009 Jun;27(Pt 2):385-404.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/19998537/
+  - DOI: https://doi.org/10.1348/026151008x322893
+- PMID 19414025. Cheng SY, Delville Y. Vasopressin facilitates play fighting in juvenile golden hamsters. Physiology & behavior. 2009 Aug 4;98(1-2):242-6.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/19414025/
+  - DOI: https://doi.org/10.1016/j.physbeh.2009.04.019
+- PMID 19427175. Trezza V, Damsteegt R, Vanderschuren LJ. Conditioned place preference induced by social play behavior: parametrics, extinction, reinstatement and disruption by methylphenidate. European neuropsychopharmacology : the journal of the European College of Neuropsychopharmacology. 2009 Sep;19(9):659-69.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/19427175/
+  - DOI: https://doi.org/10.1016/j.euroneuro.2009.03.006
+  - PMC: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2716414/
+- PMID 20001100. Bell HC, McCaffrey DR, Forgie ML, Kolb B, Pellis SM. The role of the medial prefrontal cortex in the play fighting of rats. Behavioral neuroscience. 2009 Dec;123(6):1158-68.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/20001100/
+  - DOI: https://doi.org/10.1037/a0017617
+- PMID 19786051. Bell HC, Pellis SM, Kolb B. Juvenile peer play experience and the development of the orbitofrontal and medial prefrontal cortices. Behavioural brain research. 2010 Feb 11;207(1):7-13.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/19786051/
+  - DOI: https://doi.org/10.1016/j.bbr.2009.09.029
+- PMID 20417693. Cheng SY, Delville Y. Play fighting and corticotropin-releasing hormone in the lateral septum of golden hamsters. Neuroscience. 2010 Aug 11;169(1):236-45.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/20417693/
+  - DOI: https://doi.org/10.1016/j.neuroscience.2010.04.040
+- PMID 20684996. Trezza V, Baarendse PJ, Vanderschuren LJ. The pleasures of play: pharmacological insights into social reward mechanisms. Trends in pharmacological sciences. 2010 Oct;31(10):463-9.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/20684996/
+  - DOI: https://doi.org/10.1016/j.tips.2010.06.008
+  - PMC: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2946511/
+- PMID 21341911. Pellis SM, Pellis VC. To whom the play signal is directed: a study of headshaking in black-handed spider monkeys (Ateles geoffroyi). Journal of comparative psychology (Washington, D.C. : 1983). 2011 Feb;125(1):1-10.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/21341911/
+  - DOI: https://doi.org/10.1037/a0020547
+- PMID 21335036. Siviy SM, Crawford CA, Akopian G, Walsh JP. Dysfunctional play and dopamine physiology in the Fischer 344 rat. Behavioural brain research. 2011 Jul 7;220(2):294-304.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/21335036/
+  - DOI: https://doi.org/10.1016/j.bbr.2011.02.009
+  - PMC: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3081852/
+- PMID 21823787. Pellis SM, Pellis VC, Reinhart CJ, Thierry B. The use of the bared-teeth display during play fighting in Tonkean macaques (Macaca tonkeana): sometimes it is all about oneself. Journal of comparative psychology (Washington, D.C. : 1983). 2011 Nov;125(4):393-403.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/21823787/
+  - DOI: https://doi.org/10.1037/a0024514
+- PMID 22037669. Nahallage CA, Huffman MA. Stone handling behavior in rhesus macaques (Macaca mulatta), a behavioral propensity for solitary object play shared with Japanese macaques. Primates; journal of primatology. 2012 Jan;53(1):71-8.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/22037669/
+  - DOI: https://doi.org/10.1007/s10329-011-0279-x
+- PMID 21858585. Poon KK, Watson LR, Baranek GT, Poe MD. To what extent do joint attention, imitation, and object play behaviors in infancy predict later communication and intellectual functioning in ASD? Journal of autism and developmental disorders. 2012 Jun;42(6):1064-74.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/21858585/
+  - DOI: https://doi.org/10.1007/s10803-011-1349-z
+  - PMC: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3361550/
+- PMID 22210522. van Hasselt FN, Tieskens JM, Trezza V, Krugers HJ, Vanderschuren LJ, Joëls M. Within-litter variation in maternal care received by individual pups correlates with adolescent social play behavior in male rats. Physiology & behavior. 2012 Jul 16;106(5):701-6.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/22210522/
+  - DOI: https://doi.org/10.1016/j.physbeh.2011.12.007
+- PMID 23100412. Trezza V, Damsteegt R, Manduca A, Petrosino S, Van Kerkhof LW, Pasterkamp RJ, Zhou Y, Campolongo P, Cuomo V, Di Marzo V, Vanderschuren LJ. Endocannabinoids in amygdala and nucleus accumbens mediate social play reward in adolescent rats. The Journal of neuroscience : the official journal of the Society for Neuroscience. 2012 Oct 24;32(43):14899-908.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/23100412/
+  - DOI: https://doi.org/10.1523/JNEUROSCI.0114-12.2012
+  - PMC: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3496852/
+- PMID 22825035. Pullen AJ, Merrill RJ, Bradshaw JW. Habituation and dishabituation during object play in kennel-housed dogs. Animal cognition. 2012 Nov;15(6):1143-50.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/22825035/
+  - DOI: https://doi.org/10.1007/s10071-012-0538-2
+- PMID 22926316. Wang J, Tai F, Yan X, Yu P. Paternal deprivation alters play-fighting, serum corticosterone and the expression of hypothalamic vasopressin and oxytocin in juvenile male mandarin voles. Journal of comparative physiology. A, Neuroethology, sensory, neural, and behavioral physiology. 2012 Nov;198(11):787-96.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/22926316/
+  - DOI: https://doi.org/10.1007/s00359-012-0748-8
+- PMID 23353923. Himmler BT, Pellis VC, Pellis SM. Peering into the dynamics of social interactions: measuring play fighting in rats. Journal of visualized experiments : JoVE. 2013 Jan 18;(71):e4288.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/23353923/
+  - DOI: https://doi.org/10.3791/4288
+  - PMC: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3582623/
+- PMID 23568326. van Kerkhof LW, Damsteegt R, Trezza V, Voorn P, Vanderschuren LJ. Social play behavior in adolescent rats is mediated by functional activity in medial prefrontal cortex and striatum. Neuropsychopharmacology : official publication of the American College of Neuropsychopharmacology. 2013 Sep;38(10):1899-909.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/23568326/
+  - DOI: https://doi.org/10.1038/npp.2013.83
+  - PMC: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3746695/
+- PMID 23815592. Himmler BT, Stryjek R, Modlinska K, Derksen SM, Pisula W, Pellis SM. How domestication modulates play behavior: a comparative analysis between wild rats and a laboratory strain of Rattus norvegicus. Journal of comparative psychology (Washington, D.C. : 1983). 2013 Nov;127(4):453-64.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/23815592/
+  - DOI: https://doi.org/10.1037/a0032187
+- PMID 24103373. Himmler BT, Pellis SM, Kolb B. Juvenile play experience primes neurons in the medial prefrontal cortex to be more responsive to later experiences. Neuroscience letters. 2013 Nov 27;556:42-5.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/24103373/
+  - DOI: https://doi.org/10.1016/j.neulet.2013.09.061
+- PMID 24057815. Achterberg EJ, Trezza V, Siviy SM, Schrama L, Schoffelmeer AN, Vanderschuren LJ. Amphetamine and cocaine suppress social play behavior in rats through distinct mechanisms. Psychopharmacology. 2014 Apr;231(8):1503-15.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/24057815/
+  - DOI: https://doi.org/10.1007/s00213-013-3272-9
+  - PMC: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3962711/
+- PMID 23670540. van Kerkhof LW, Trezza V, Mulder T, Gao P, Voorn P, Vanderschuren LJ. Cellular activation in limbic brain systems during social play behaviour in rats. Brain structure & function. 2014 Jul;219(4):1181-211.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/23670540/
+  - DOI: https://doi.org/10.1007/s00429-013-0558-y
+  - PMC: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3770763/
+- PMID 24347393. Himmler BT, Nakahashi A, Snow E, McMickle A, Muhammad A, Biondolillo KD, Pellis SM, Kolb B. Juvenile play experience does not affect nicotine sensitization and voluntary consumption of nicotine in adult rats. Developmental psychobiology. 2014 Jul;56(5):1052-60.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/24347393/
+  - DOI: https://doi.org/10.1002/dev.21189
+- PMID 24811452. Himmler BT, Kisko TM, Euston DR, Kolb B, Pellis SM. Are 50-kHz calls used as play signals in the playful interactions of rats? I. Evidence from the timing and context of their use. Behavioural processes. 2014 Jul;106:60-6.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/24811452/
+  - DOI: https://doi.org/10.1016/j.beproc.2014.04.014
+- PMID 24749500. Himmler SM, Modlinska K, Stryjek R, Himmler BT, Pisula W, Pellis SM. Domestication and diversification: a comparative analysis of the play fighting of the Brown Norway, Sprague-Dawley, and Wistar laboratory strains of (Rattus norvegicus). Journal of comparative psychology (Washington, D.C. : 1983). 2014 Aug;128(3):318-27.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/24749500/
+  - DOI: https://doi.org/10.1037/a0036104
+- PMID 25437492. Auersperg AM, van Horik JO, Bugnyar T, Kacelnik A, Emery NJ, von Bayern AM. Combinatory actions during object play in psittaciformes (Diopsittaca nobilis, Pionites melanocephala, Cacatua goffini) and corvids (Corvus corax, C. monedula, C. moneduloides). Journal of comparative psychology (Washington, D.C. : 1983). 2015 Feb;129(1):62-71.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/25437492/
+  - DOI: https://doi.org/10.1037/a0038314
+- PMID 25447515. Kisko TM, Himmler BT, Himmler SM, Euston DR, Pellis SM. Are 50-kHz calls used as play signals in the playful interactions of rats? II. Evidence from the effects of devocalization. Behavioural processes. 2015 Feb;111:25-33.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/25447515/
+  - DOI: https://doi.org/10.1016/j.beproc.2014.11.011
+- PMID 25643949. Kisko TM, Euston DR, Pellis SM. Are 50-khz calls used as play signals in the playful interactions of rats? III. The effects of devocalization on play with unfamiliar partners as juveniles and as adults. Behavioural processes. 2015 Apr;113:113-21.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/25643949/
+  - DOI: https://doi.org/10.1016/j.beproc.2015.01.016
+- PMID 26357207. Zhen Bai, Blackwell AF, Coulouris G. Using Augmented Reality to Elicit Pretend Play for Children with Autism. IEEE transactions on visualization and computer graphics. 2015 May;21(5):598-610.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/26357207/
+  - DOI: https://doi.org/10.1109/TVCG.2014.2385092
+- PMID 26562942. Ban M, Uchiyama I. [Do adults' pretense signals promote pretend play behavior in children?]. Shinrigaku kenkyu : The Japanese journal of psychology. 2015 Oct;86(4):333-9.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/26562942/
+  - DOI: https://doi.org/10.4992/jjpsy.86.14309
+- PMID 26528217. Dore RA, Smith ED, Lillard AS. How is theory of mind useful? Perhaps to enable social pretend play. Frontiers in psychology. 2015;6:1559.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/26528217/
+  - DOI: https://doi.org/10.3389/fpsyg.2015.01559
+  - PMC: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4606048/
+- PMID 26230723. Raza S, Himmler BT, Himmler SM, Harker A, Kolb B, Pellis SM, Gibb R. Effects of prenatal exposure to valproic acid on the development of juvenile-typical social play in rats. Behavioural pharmacology. 2015 Dec;26(8 Spec No):707-19.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/26230723/
+  - DOI: https://doi.org/10.1097/FBP.0000000000000169
+- PMID 26397758. Siviy SM, McDowell LS, Eck SR, Turano A, Akopian G, Walsh JP. Effects of amphetamine on striatal dopamine release, open-field activity, and play in Fischer 344 and Sprague-Dawley rats. Behavioural pharmacology. 2015 Dec;26(8 Spec No):720-32.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/26397758/
+  - DOI: https://doi.org/10.1097/FBP.0000000000000191
+- PMID 29056751. Siviy SM. A Brain Motivated to Play: Insights into the Neurobiology of Playfulness. Behaviour. 2016;153(6-7):819-844.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/29056751/
+  - DOI: https://doi.org/10.1163/1568539X-00003349
+  - PMC: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5646690/
+- PMID 26994722. Russ SW. Pretend Play: Antecedent of Adult Creativity. New directions for child and adolescent development. 2016 Spring;2016(151):21-32.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/26994722/
+  - DOI: https://doi.org/10.1002/cad.20154
+- PMID 26835841. Thibodeau RB, Gilpin AT, Brown MM, Meyer BA. The effects of fantastical pretend-play on the development of executive functions: An intervention study. Journal of experimental child psychology. 2016 May;145:120-38.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/26835841/
+  - DOI: https://doi.org/10.1016/j.jecp.2016.01.001
+- PMID 26931334. Campbell SB, Leezenbaum NB, Mahoney AS, Moore EL, Brownell CA. Pretend Play and Social Engagement in Toddlers at High and Low Genetic Risk for Autism Spectrum Disorder. Journal of autism and developmental disorders. 2016 Jul;46(7):2305-16.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/26931334/
+  - DOI: https://doi.org/10.1007/s10803-016-2764-y
+  - PMC: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4903944/
+- PMID 27790175. Kang E, Klein EF, Lillard AS, Lerner MD. Predictors and Moderators of Spontaneous Pretend Play in Children with and without Autism Spectrum Disorder. Frontiers in psychology. 2016;7:1577.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/27790175/
+  - DOI: https://doi.org/10.3389/fpsyg.2016.01577
+  - PMC: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5061847/
+- PMID 30186066. Chan PC, Chen CT, Feng H, Lee YC, Chen KL. Theory of Mind Deficit is Associated with Pretend Play Performance, but not Playfulness, in Children with Autism Spectrum Disorder. Hong Kong journal of occupational therapy : HKJOT. 2016 Dec;28(1):43-52.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/30186066/
+  - DOI: https://doi.org/10.1016/j.hkjot.2016.09.002
+  - PMC: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6091989/
+- PMID 26728173. Kisko TM, Wöhr M, Pellis VC, Pellis SM. From Play to Aggression: High-Frequency 50-kHz Ultrasonic Vocalizations as Play and Appeasement Signals in Rats. Current topics in behavioral neurosciences. 2017;30:91-108.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/26728173/
+  - DOI: https://doi.org/10.1007/7854_2015_432
+- PMID 28890936. Wilson KP, Carter MW, Wiener HL, DeRamus ML, Bulluck JC, Watson LR, Crais ER, Baranek GT. Object play in infants with autism spectrum disorder: A longitudinal retrospective video analysis. Autism & developmental language impairments. 2017 Jan-Dec;2.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/28890936/
+  - DOI: https://doi.org/10.1177/2396941517713186
+  - PMC: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5584880/
+- PMID 27923716. Siviy SM, Eck SR, McDowell LS, Soroka J. Effects of cross-fostering on play and anxiety in juvenile Fischer 344 and Lewis rats. Physiology & behavior. 2017 Feb 1;169:147-154.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/27923716/
+  - DOI: https://doi.org/10.1016/j.physbeh.2016.11.035
+  - PMC: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5183544/
+- PMID 28467436. Burke CJ, Kisko TM, Swiftwolfe H, Pellis SM, Euston DR. Specific 50-kHz vocalizations are tightly linked to particular types of behavior in juvenile rats anticipating play. PloS one. 2017;12(5):e0175841.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/28467436/
+  - DOI: https://doi.org/10.1371/journal.pone.0175841
+  - PMC: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5414981/
+- PMID 28572778. Federici S, Meloni F, Catarinella A, Mazzeschi C. Models of Disability in Children's Pretend Play: Measurement of Cognitive Representations and Affective Expression Using the Affect in Play Scale. Frontiers in psychology. 2017;8:794.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/28572778/
+  - DOI: https://doi.org/10.3389/fpsyg.2017.00794
+  - PMC: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5435798/
+- PMID 28303423. Lin SK, Tsai CH, Li HJ, Huang CY, Chen KL. Theory of mind predominantly associated with the quality, not quantity, of pretend play in children with autism spectrum disorder. European child & adolescent psychiatry. 2017 Oct;26(10):1187-1196.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/28303423/
+  - DOI: https://doi.org/10.1007/s00787-017-0973-3
+- PMID 28864312. Lillard AS. Why Do the Children (Pretend) Play? Trends in cognitive sciences. 2017 Nov;21(11):826-834.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/28864312/
+  - DOI: https://doi.org/10.1016/j.tics.2017.08.001
+- PMID 28941795. Burke CJ, Kisko TM, Pellis SM, Euston DR. Avoiding escalation from play to aggression in adult male rats: The role of ultrasonic calls. Behavioural processes. 2017 Nov;144:72-81.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/28941795/
+  - DOI: https://doi.org/10.1016/j.beproc.2017.09.014
+- PMID 28707061. Ma L, Lillard AS. The evolutionary significance of pretend play: Two-year-olds' interpretation of behavioral cues. Learning & behavior. 2017 Dec;45(4):441-448.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/28707061/
+  - DOI: https://doi.org/10.3758/s13420-017-0285-y
+- PMID 29280719. Roberts T, Stagnitti K, Brown T, Bhopti A. Relationship Between Sensory Processing and Pretend Play in Typically Developing Children. The American journal of occupational therapy : official publication of the American Occupational Therapy Association. 2018 Jan/Feb;72(1):7201195050p1-7201195050p8.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/29280719/
+  - DOI: https://doi.org/10.5014/ajot.2018.027623
+- PMID 29446561. Riede F, Johannsen NN, Högberg A, Nowell A, Lombard M. The role of play objects and object play in human cognitive evolution and innovation. Evolutionary anthropology. 2018 Jan;27(1):46-59.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/29446561/
+  - DOI: https://doi.org/10.1002/evan.21555
+  - PMC: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5838546/
+- PMID 28685398. Campbell SB, Mahoney AS, Northrup J, Moore EL, Leezenbaum NB, Brownell CA. Developmental Changes in Pretend Play from 22- to 34-Months in Younger Siblings of Children with Autism Spectrum Disorder. Journal of abnormal child psychology. 2018 Apr;46(3):639-654.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/28685398/
+  - DOI: https://doi.org/10.1007/s10802-017-0324-3
+  - PMC: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5756697/
+- PMID 29521416. Siviy SM. Effects of neonatal handling on play and anxiety in F344 and Lewis rats. Developmental psychobiology. 2018 May;60(4):458-467.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/29521416/
+  - DOI: https://doi.org/10.1002/dev.21622
+  - PMC: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6595489/
+- PMID 29791479. Ikeda H, Komaba M, Komaba K, Matsuya A, Kawakubo A, Nakahara F. Social object play between captive bottlenose and Risso's dolphins. PloS one. 2018;13(5):e0196658.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/29791479/
+  - DOI: https://doi.org/10.1371/journal.pone.0196658
+  - PMC: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5965824/
+- PMID 28913920. Goldstein TR, Lerner MD. Dramatic pretend play games uniquely improve emotional control in young children. Developmental science. 2018 Jul;21(4):e12603.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/28913920/
+  - DOI: https://doi.org/10.1111/desc.12603
+- PMID 30005818. Cappiello BM, Hill HM, Bolton TT. Solitary, observer, parallel, and social object play in the bottlenose dolphin (Tursiops truncatus). Behavioural processes. 2018 Dec;157:453-458.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/30005818/
+  - DOI: https://doi.org/10.1016/j.beproc.2018.07.001
+- PMID 30503254. Witt S, Escherich G, Rutkowski S, Kappelhoff G, Frygner-Holm S, Russ S, Bullinger M, Quitmann J. Exploring the Potential of a Pretend Play Intervention in Young Patients With Leukemia. Journal of pediatric nursing. 2019 Jan-Feb;44:e98-e106.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/30503254/
+  - DOI: https://doi.org/10.1016/j.pedn.2018.11.010
+- PMID 30650340. Pellis SM, Pellis VC, Pelletier A, Leca JB. Is play a behavior system, and, if so, what kind? Behavioural processes. 2019 Mar;160:1-9.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/30650340/
+  - DOI: https://doi.org/10.1016/j.beproc.2018.12.011
+- PMID 30238695. Dos Santos DM, Lucisano RV, Pfeifer LI. An investigation of the quality of pretend play ability in children with cerebral palsy. Australian occupational therapy journal. 2019 Apr;66(2):210-218.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/30238695/
+  - DOI: https://doi.org/10.1111/1440-1630.12539
+- PMID 30414222. Chang LM, Deák GO. Maternal discourse continuity and infants' actions organize 12-month-olds' language exposure during object play. Developmental science. 2019 May;22(3):e12770.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/30414222/
+  - DOI: https://doi.org/10.1111/desc.12770
+- PMID 32677253. Chen CH, Castellanos I, Yu C, Houston DM. Parental Linguistic Input and Its Relation to Toddlers' Visual Attention in Joint Object Play: A Comparison Between Children with Normal Hearing and Children With Hearing Loss. Infancy : the official journal of the International Society on Infant Studies. 2019 Jul;24(4):589-612.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/32677253/
+  - DOI: https://doi.org/10.1111/infa.12291
+  - PMC: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11740604/
+- PMID 31555632. Delvecchio E, Salcuni S, Lis A, Germani A, Di Riso D. Hospitalized Children: Anxiety, Coping Strategies, and Pretend Play. Frontiers in public health. 2019;7:250.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/31555632/
+  - DOI: https://doi.org/10.3389/fpubh.2019.00250
+  - PMC: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6743064/
+- PMID 32009787. Chen KL, Chen CT, Lin CH, Huang CY, Lee YC. Prediction Of Playfulness By Pretend Play, Severity Of Autism Behaviors, And Verbal Comprehension In Children With Autism Spectrum Disorder. Neuropsychiatric disease and treatment. 2019;15:3177-3186.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/32009787/
+  - DOI: https://doi.org/10.2147/NDT.S223681
+  - PMC: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6859163/
+- PMID 31540566. Frygner-Holm S, Russ S, Quitmann J, Ring L, Zyga O, Hansson M, Ljungman G, Höglund AT. Pretend Play as an Intervention for Children With Cancer: A Feasibility Study. Journal of pediatric oncology nursing : official journal of the Association of Pediatric Oncology Nurses. 2020 Jan/Feb;37(1):65-75.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/31540566/
+  - DOI: https://doi.org/10.1177/1043454219874695
+- PMID 31877263. Barton EE, Murray R, O'Flaherty C, Sweeney EM, Gossett S. Teaching Object Play to Young Children With Disabilities: A Systematic Review of Methods and Rigor. American journal on intellectual and developmental disabilities. 2020 Jan;125(1):14-36.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/31877263/
+  - DOI: https://doi.org/10.1352/1944-7558-125.1.14
+- PMID 33717643. Siviy SM. How strain differences could help decipher the neurobiology of mammalian playfulness: What the less playful Fischer 344 rat can tell us about play. International journal of play. 2020;9(1):9-24.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/33717643/
+  - DOI: https://doi.org/10.1080/21594937.2020.1721024
+  - PMC: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7954129/
+- PMID 32114957. Petersen H, Holodynski M. Bewitched to Be Happy? The Impact of Pretend Play on Emotion Regulation of Expression in 3- to 6-Year-Olds. The Journal of genetic psychology. 2020 Mar-Apr;181(2-3):111-126.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/32114957/
+  - DOI: https://doi.org/10.1080/00221325.2020.1734909
+- PMID 32570747. Di Riso D, Cambrisi E, Bertini S, Miscioscia M. Associations between Pretend Play, Psychological Functioning and Coping Strategies in Pediatric Chronic Diseases: A Cross-Illness Study. International journal of environmental research and public health. 2020 Jun 18;17(12).
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/32570747/
+  - DOI: https://doi.org/10.3390/ijerph17124364
+  - PMC: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7345351/
+- PMID 32774319. Ishibashi M, Uehara I. The Relationship Between Children's Scale Error Production and Play Patterns Including Pretend Play. Frontiers in psychology. 2020;11:1776.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/32774319/
+  - DOI: https://doi.org/10.3389/fpsyg.2020.01776
+  - PMC: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7387718/
+- PMID 32417233. Cenni C, Casarrubea M, Gunst N, Vasey PL, Pellis SM, Wandia IN, Leca JB. Inferring functional patterns of tool use behavior from the temporal structure of object play sequences in a non-human primate species. Physiology & behavior. 2020 Aug 1;222:112938.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/32417233/
+  - DOI: https://doi.org/10.1016/j.physbeh.2020.112938
+- PMID 32682122. Orr E. Object play as a mediator of the role of exploration in communication skills development. Infant behavior & development. 2020 Aug;60:101467.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/32682122/
+  - DOI: https://doi.org/10.1016/j.infbeh.2020.101467
+- PMID 32971221. Cangiano M, Palagi E. First evidence of stone handling in geladas: From simple to more complex forms of object play. Behavioural processes. 2020 Nov;180:104253.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/32971221/
+  - DOI: https://doi.org/10.1016/j.beproc.2020.104253
+- PMID 32556834. Doernberg EA, Russ SW, Dimitropoulos A. Believing in Make-Believe: Efficacy of a Pretend Play Intervention for School-Aged Children with High-Functioning Autism Spectrum Disorder. Journal of autism and developmental disorders. 2021 Feb;51(2):576-588.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/32556834/
+  - DOI: https://doi.org/10.1007/s10803-020-04547-8
+- PMID 32949035. Lucisano RV, Pfeifer LI, Santos JLF, Stagnitti K. Construct validity of the Child-Initiated Pretend Play Assessment-For 3-year-old Brazilian children. Australian occupational therapy journal. 2021 Feb;68(1):43-53.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/32949035/
+  - DOI: https://doi.org/10.1111/1440-1630.12697
+- PMID 33141076. Burke CJ, Modlinska K, Mauro MH, Aleksandrova LR, Pellis SM, Phillips AG, Euston DR. A naturalistic method to test depression: Anticipation of play. Behavioural brain research. 2021 Feb 1;398:112975.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/33141076/
+  - DOI: https://doi.org/10.1016/j.bbr.2020.112975
+- PMID 37588535. Riede F, Walsh MJ, Nowell A, Langley MC, Johannsen NN. Children and innovation: play, play objects and object play in cultural evolution. Evolutionary human sciences. 2021;3:e11.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/37588535/
+  - DOI: https://doi.org/10.1017/ehs.2021.7
+  - PMC: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10427281/
+- PMID 33017077. Rao Z, Fink E, Gibson J. Dyadic association between aggressive pretend play and children's anger expression. The British journal of developmental psychology. 2021 Mar;39(1):153-168.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/33017077/
+  - DOI: https://doi.org/10.1111/bjdp.12352
+- PMID 33577746. Cecchetti M, Crowley SL, Goodwin CED, McDonald RA. Provision of High Meat Content Food and Object Play Reduce Predation of Wild Animals by Domestic Cats Felis catus. Current biology : CB. 2021 Mar 8;31(5):1107-1111.e5.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/33577746/
+  - DOI: https://doi.org/10.1016/j.cub.2020.12.044
+- PMID 33957981. Rao Z, Barker B, O'Farrelly C, Ramchandani P. Maternal anxiety and depression and their associations with mother-child pretend play: a longitudinal observational study. BMC psychology. 2021 May 7;9(1):70.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/33957981/
+  - DOI: https://doi.org/10.1186/s40359-021-00568-9
+  - PMC: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8103647/
+- PMID 34248764. Rao Z, Gibson JL. You Pretend, I Laugh: Associations Between Dyadic Pretend Play and Children's Display of Positive Emotions. Frontiers in psychology. 2021;12:669767.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/34248764/
+  - DOI: https://doi.org/10.3389/fpsyg.2021.669767
+  - PMC: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8262317/
+- PMID 33314057. Richard S, Baud-Bovy G, Clerc-Georgy A, Gentaz E. The effects of a 'pretend play-based training' designed to promote the development of emotion comprehension, emotion regulation, and prosocial behaviour in 5- to 6-year-old Swiss children. British journal of psychology (London, England : 1953). 2021 Aug;112(3):690-719.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/33314057/
+  - DOI: https://doi.org/10.1111/bjop.12484
+- PMID 34028024. Lee GT, Hu X, Liu Y, Yang Z. Improving pretend play for children with autism through experiencing the stimulus properties of real objects. Journal of applied behavior analysis. 2021 Sep;54(4):1369-1384.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/34028024/
+  - DOI: https://doi.org/10.1002/jaba.843
+- PMID 34463350. Chen CH, Houston DM, Yu C. Parent-Child Joint Behaviors in Novel Object Play Create High-Quality Data for Word Learning. Child development. 2021 Sep;92(5):1889-1905.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/34463350/
+  - DOI: https://doi.org/10.1111/cdev.13620
+  - PMC: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8478720/
+- PMID 34312891. Thorne A, Stagnitti K, Parson J. Pretend play ability in preschool-aged children with an acquired brain injury. Australian occupational therapy journal. 2021 Oct;68(5):407-418.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/34312891/
+  - DOI: https://doi.org/10.1111/1440-1630.12755
+- PMID 34515994. Herzberg O, Fletcher KK, Schatz JL, Adolph KE, Tamis-LeMonda CS. Infant exuberant object play at home: Immense amounts of time-distributed, variable practice. Child development. 2022 Jan;93(1):150-164.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/34515994/
+  - DOI: https://doi.org/10.1111/cdev.13669
+  - PMC: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8974536/
+- PMID 35016059. Adam N, Blaye A, Gulbinaite R, Chabé-Ferret S, Farrer C. A multidimensional evaluation of the benefits of an ecologically realistic training based on pretend play for preschoolers' cognitive control and self-regulation: From behavior to the underlying theta neuro-oscillatory activity. Journal of experimental child psychology. 2022 Apr;216:105348.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/35016059/
+  - DOI: https://doi.org/10.1016/j.jecp.2021.105348
+- PMID 35180585. Lifter K, Mason EJ, Minami T, Cannarella A, Tennant R. Emergent patterns in the development of young children's object play. Acta psychologica. 2022 Apr;224:103524.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/35180585/
+  - DOI: https://doi.org/10.1016/j.actpsy.2022.103524
+- PMID 34244915. Marwick H, Jarvie K, Cowie H, Johnston L, Hammond-Evans N, Cockayne R. Developing Pretend Play in Autistic Children Using the Playboxes Joint Play Approach as Part of Ongoing Practice. Journal of autism and developmental disorders. 2022 Jul;52(7):3050-3060.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/34244915/
+  - DOI: https://doi.org/10.1007/s10803-021-05156-9
+  - PMC: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9213294/
+- PMID 36312158. Ishibashi M, Uehara I. Corrigendum: The relationship between children's scale error production and play patterns including pretend play. Frontiers in psychology. 2022;13:1040479.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/36312158/
+  - DOI: https://doi.org/10.3389/fpsyg.2022.1040479
+  - PMC: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9597876/
+- PMID 36439906. Passmore AH, Tejero Hughes M. Using eCoaching to Support Mothers' Pretend Play Interactions at Home. Early childhood education journal. 2022 Nov 19:1-13.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/36439906/
+  - DOI: https://doi.org/10.1007/s10643-022-01420-4
+  - PMC: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9676839/
+- PMID 36314148. Wente A, Gopnik A, Fernández Flecha M, Garcia T, Buchsbaum D. Causal learning, counterfactual reasoning and pretend play: a cross-cultural comparison of Peruvian, mixed- and low-socioeconomic status U.S. children. Philosophical transactions of the Royal Society of London. Series B, Biological sciences. 2022 Dec 19;377(1866):20210345.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/36314148/
+  - DOI: https://doi.org/10.1098/rstb.2021.0345
+  - PMC: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9620747/
+- PMID 36315121. Höglund AT, Witt S, Quitmann JH, Frygner-Holm S. Parent Perceptions of a Pretend Play Intervention for Their Children With Cancer. The journal of nursing research : JNR. 2023 Feb 1;31(1):e253.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/36315121/
+  - DOI: https://doi.org/10.1097/jnr.0000000000000532
+- PMID 36787871. Gleason TR, White RE. Pretend play as abstraction: Implications for early development and beyond. Neuroscience and biobehavioral reviews. 2023 Apr;147:105090.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/36787871/
+  - DOI: https://doi.org/10.1016/j.neubiorev.2023.105090
+- PMID 36734043. Witt S, Quitmann J, Höglund AT, Russ S, Kaman A, Escherich G, Frygner-Holm S. Effects of a Pretend Play Intervention on Health-Related Quality of Life in Children With Cancer: A Swedish-German Study. Journal of pediatric hematology/oncology nursing. 2023 May-Jun;40(3):158-169.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/36734043/
+  - DOI: https://doi.org/10.1177/27527530221121726
+- PMID 37010119. Francis GA, Gibson JL. A plausible role of imagination in pretend play, counterfactual reasoning, and executive functions. British journal of psychology (London, England : 1953). 2023 Aug;114(3):749-770.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/37010119/
+  - DOI: https://doi.org/10.1111/bjop.12650
+  - PMC: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10952659/
+- PMID 37428218. Siviy SM, Martin MA, Campbell CM. Noradrenergic modulation of play in Sprague-Dawley and F344 rats. Psychopharmacology. 2025 May;242(5):955-964.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/37428218/
+  - DOI: https://doi.org/10.1007/s00213-023-06419-2
+- PMID 7432978. Matthews WS, Beebe S, Bopp M. Spatial perspective-taking and pretend play. Perceptual and motor skills. 1980 Aug;51(1):49-50.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/7432978/
+  - DOI: https://doi.org/10.2466/pms.1980.51.1.49
+- PMID 6454543. Hill PM, McCune-Nicolich L. Pretend play and patterns of cognition in Down's syndrome children. Child development. 1981 Jun;52(2):611-7.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/6454543/
+- PMID 7200620. Beatty WW, Dodge AM, Traylor KL, Donegan JC, Godding PR. Septal lesions increase play fighting in juvenile rats. Physiology & behavior. 1982 Apr;28(4):649-52.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/7200620/
+  - DOI: https://doi.org/10.1016/0031-9384(82)90046-4
+- PMID 6890691. Thor DH, Holloway WR Jr. Anosmia and play fighting behavior in prepubescent male and female rats. Physiology & behavior. 1982 Aug;29(2):281-5.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/6890691/
+  - DOI: https://doi.org/10.1016/0031-9384(82)90016-6
+- PMID 6294685. Beatty WW, Costello KB. Naloxone and play fighting in juvenile rats. Pharmacology, biochemistry, and behavior. 1982 Nov;17(5):905-7.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/6294685/
+  - DOI: https://doi.org/10.1016/0091-3057(82)90470-1
+- PMID 6891695. Meaney MJ, Stewart J, Beatty WW. The influence of glucocorticoids during the neonatal period on the development of play-fighting in Norway rat pups. Hormones and behavior. 1982 Dec;16(4):475-91.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/6891695/
+  - DOI: https://doi.org/10.1016/0018-506x(82)90054-x
+- PMID 6683843. Beatty WW, Costello KB. Olfactory bulbectomy and play fighting in juvenile rats. Physiology & behavior. 1983 Apr;30(4):525-8.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/6683843/
+  - DOI: https://doi.org/10.1016/0031-9384(83)90215-9
+- PMID 6683844. Thor DH, Holloway WR Jr. Scopolamine blocks play fighting behavior in juvenile rats. Physiology & behavior. 1983 Apr;30(4):545-9.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/6683844/
+  - DOI: https://doi.org/10.1016/0031-9384(83)90218-4
+- PMID 6884577. Pellis SM, Pellis VC. Locomotor-rotational movements in the ontogeny and play of the laboratory rat Rattus norvegicus. Developmental psychobiology. 1983 Jul;16(4):269-86.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/6884577/
+  - DOI: https://doi.org/10.1002/dev.420160403
+- PMID 6685322. Beatty WW, Costello KB. Medial hypothalamic lesions and play fighting in juvenile rats. Physiology & behavior. 1983 Aug;31(2):141-5.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/6685322/
+  - DOI: https://doi.org/10.1016/0031-9384(83)90110-5
+- PMID 6241318. Beatty WW. Hormonal organization of sex differences in play fighting and spatial behavior. Progress in brain research. 1984;61:315-30.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/6241318/
+  - DOI: https://doi.org/10.1016/S0079-6123(08)64444-1
+- PMID 6538939. Holloway WR Jr, Thor DH. Acute and chronic caffeine exposure effects on play fighting in the juvenile rat. Neurobehavioral toxicology and teratology. 1984 Jan-Feb;6(1):85-91.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/6538939/
+- PMID 6539920. Beatty WW, Costello KB, Berry SL. Suppression of play fighting by amphetamine: effects of catecholamine antagonists, agonists and synthesis inhibitors. Pharmacology, biochemistry, and behavior. 1984 May;20(5):747-55.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/6539920/
+  - DOI: https://doi.org/10.1016/0091-3057(84)90194-1
+- PMID 2986179. Holloway WR Jr, Thor DH. Interactive effects of caffeine, 2-chloroadenosine and haloperidol on activity, social investigation and play fighting of juvenile rats. Pharmacology, biochemistry, and behavior. 1985 Mar;22(3):421-6.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/2986179/
+  - DOI: https://doi.org/10.1016/0091-3057(85)90043-7
+- PMID 2410760. Li AK. Toward more elaborate pretend play. Mental retardation. 1985 Jun;23(3):131-6.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/2410760/
+- PMID 3960990. Bierley RA, Hughes SL, Beatty WW. Blindness and play fighting in juvenile rats. Physiology & behavior. 1986;36(2):199-201.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/3960990/
+  - DOI: https://doi.org/10.1016/0031-9384(86)90003-x
+- PMID 3725822. Wilson LI, Bierley RA, Beatty WW. Cholinergic agonists suppress play fighting in juvenile rats. Pharmacology, biochemistry, and behavior. 1986 May;24(5):1157-9.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/3725822/
+  - DOI: https://doi.org/10.1016/0091-3057(86)90164-4
+- PMID 3575492. Janus K. Early separation of young rats from the mother and the development of play fighting. Physiology & behavior. 1987;39(4):471-6.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/3575492/
+  - DOI: https://doi.org/10.1016/0031-9384(87)90375-1
+- PMID 3239644. Horan R. The semiotics of play fighting at a residential treatment center. Adolescent psychiatry. 1988;15:367-81.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/3239644/
+- PMID 3378678. Pellis SM, Pellis VC. Play-fighting in the Syrian golden hamster Mesocricetus auratus Waterhouse, and its relationship to serious fighting during postweaning development. Developmental psychobiology. 1988 May;21(4):323-37.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/3378678/
+  - DOI: https://doi.org/10.1002/dev.420210404
+- PMID 3196443. Pellis SM, O'Brien DP, Pellis VC, Teitelbaum P, Wolgin DL, Kennedy S. Escalation of feline predation along a gradient from avoidance through "play" to killing. Behavioral neuroscience. 1988 Oct;102(5):760-77.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/3196443/
+  - DOI: https://doi.org/10.1037//0735-7044.102.5.760
+- PMID 2479975. Lyytinen P. Effects of modelling on children's pretend play. Scandinavian journal of psychology. 1989;30(3):177-84.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/2479975/
+  - DOI: https://doi.org/10.1111/j.1467-9450.1989.tb01081.x
+- PMID 2793961. Dale N. Pretend play with mothers and siblings: relations between early performance and partners. Journal of child psychology and psychiatry, and allied disciplines. 1989 Sep;30(5):751-9.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/2793961/
+  - DOI: https://doi.org/10.1111/j.1469-7610.1989.tb00787.x
+- PMID 2628989. Guerra RF, Vieira ML, Gasparetto S, Takase E. Effects of blindness on play fighting in golden hamster infants. Physiology & behavior. 1989 Nov;46(5):775-7.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/2628989/
+  - DOI: https://doi.org/10.1016/0031-9384(89)90036-x
+- PMID 2022009. Lyytinen P. Developmental trends in children's pretend play. Child: care, health and development. 1991 Jan-Feb;17(1):9-25.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/2022009/
+  - DOI: https://doi.org/10.1111/j.1365-2214.1991.tb00675.x
+- PMID 7683392. Sigman M, Sena R. Pretend play in high-risk and developmentally delayed children. New directions for child development. 1993 Spring;(59):29-42.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/7683392/
+  - DOI: https://doi.org/10.1002/cd.23219935905
+- PMID 8477622. Lillard AS. Pretend play skills and the child's theory of mind. Child development. 1993 Apr;64(2):348-71.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/8477622/
+- PMID 8300779. Musatti T, Orsolini M. Uses of past forms in the social pretend play of Italian children. Journal of child language. 1993 Oct;20(3):619-39.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/8300779/
+  - DOI: https://doi.org/10.1017/s0305000900008515
+- PMID 7555225. Youngblade LM, Dunn J. Individual differences in young children's pretend play with mother and sibling: links to relationships and understanding of other people's feelings and beliefs. Child development. 1995 Oct;66(5):1472-92.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/7555225/
+- PMID 9256048. Haight W, Sachs K. The portrayal of negative emotions during mother-child pretend play. New directions for child development. 1995 Fall;(69):33-46.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/9256048/
+  - DOI: https://doi.org/10.1002/cd.23219956905
+- PMID 9089121. Charman T. The relationship between joint attention and pretend play in autism. Development and psychopathology. 1997 Winter;9(1):1-16.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/9089121/
+  - DOI: https://doi.org/10.1017/s095457949700103x
+- PMID 9229262. Charman T, Baron-Cohen S. Brief report: prompted pretend play in autism. Journal of autism and developmental disorders. 1997 Jun;27(3):325-32.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/9229262/
+  - DOI: https://doi.org/10.1023/a:1025806616149
+- PMID 9249965. Farver JA, Shin YL. Social pretend play in Korean- and Anglo-American preschoolers. Child development. 1997 Jun;68(3):544-56.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/9249965/
+- PMID 9261664. Libby S, Powell S, Messer D, Jordan R. Imitation of pretend play acts by children with autism and Down syndrome. Journal of autism and developmental disorders. 1997 Aug;27(4):365-83.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/9261664/
+  - DOI: https://doi.org/10.1023/a:1025801304279
+- PMID 9300211. Charman T, Swettenham J, Baron-Cohen S, Cox A, Baird G, Drew A. Infants with autism: an investigation of empathy, pretend play, joint attention, and imitation. Developmental psychology. 1997 Sep;33(5):781-9.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/9300211/
+  - DOI: https://doi.org/10.1037//0012-1649.33.5.781
+- PMID 15451860. Brown PM, Rickards FW, Bortoli A. Structures underpinning pretend play and word production in young hearing children and children with hearing loss. Journal of deaf studies and deaf education. 2001 Winter;6(1):15-31.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/15451860/
+  - DOI: https://doi.org/10.1093/deafed/6.1.15
+- PMID 12083283. Sherratt D. Developing pretend play in children with autism: a case study. Autism : the international journal of research and practice. 2002 Jun;6(2):169-79.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/12083283/
+  - DOI: https://doi.org/10.1177/1362361302006002004
+- PMID 12361312. Howe N, Rinaldi CM, Jennings M, Petrakos H. "No! The lambs can stay out because they got cozies": constructive and destructive sibling conflict, pretend play, and social understanding. Child development. 2002 Sep-Oct;73(5):1460-73.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/12361312/
+  - DOI: https://doi.org/10.1111/1467-8624.00483
+- PMID 27764499. DeKroon DM, Kyte CS, Johnson CJ. Partner Influences on the Social Pretend Play of Children With Language Impairments. Language, speech, and hearing services in schools. 2002 Oct 1;33(4):253-267.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/27764499/
+  - DOI: https://doi.org/10.1044/0161-1461(2002/021)
+- PMID 12908832. Rutherford MD, Rogers SJ. Cognitive underpinnings of pretend play in autism. Journal of autism and developmental disorders. 2003 Jun;33(3):289-302.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/12908832/
+  - DOI: https://doi.org/10.1023/a:1024406601334
+- PMID 14678677. Jarrold C. A review of research into pretend play in autism. Autism : the international journal of research and practice. 2003 Dec;7(4):379-90.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/14678677/
+  - DOI: https://doi.org/10.1177/1362361303007004004
+- PMID 14763640. Stagnitti K, Unsworth C. The test-retest reliability of the child-initiated pretend play assessment. The American journal of occupational therapy : official publication of the American Occupational Therapy Association. 2004 Jan-Feb;58(1):93-9.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/14763640/
+  - DOI: https://doi.org/10.5014/ajot.58.1.93
+- PMID 15566382. Lewis M, Ramsay D. Development of self-recognition, personal pronoun use, and pretend play during the 2nd year. Child development. 2004 Nov-Dec;75(6):1821-31.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/15566382/
+  - DOI: https://doi.org/10.1111/j.1467-8624.2004.00819.x
+- PMID 15937039. Blanc R, Adrien JL, Roux S, Barthélémy C. Dysregulation of pretend play and communication development in children with autism. Autism : the international journal of research and practice. 2005 Jul;9(3):229-45.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/15937039/
+  - DOI: https://doi.org/10.1177/1362361305053253
+- PMID 16026496. Howe N, Petrakos H, Rinaldi CM, LeFebvre R. "This is a bad dog, you know...": constructing shared meanings during sibling pretend play. Child development. 2005 Jul-Aug;76(4):783-94.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/16026496/
+  - DOI: https://doi.org/10.1111/j.1467-8624.2005.00877.x
+- PMID 17296003. Paz Míguez MJ, Sineiro García C. [Pretend play: an application of an intervention program in autism]. Psicothema. 2006 Feb;18(1):9-17.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/17296003/
+- PMID 16568355. Ingersoll B, Schreibman L. Teaching reciprocal imitation skills to young children with autism using a naturalistic behavioral approach: effects on language, pretend play, and joint attention. Journal of autism and developmental disorders. 2006 May;36(4):487-505.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/16568355/
+  - DOI: https://doi.org/10.1007/s10803-006-0089-y
+- PMID 16775523. Moore M, Russ SW. Pretend play as a resource for children: implications for pediatricians and health professionals. Journal of developmental and behavioral pediatrics : JDBP. 2006 Jun;27(3):237-48.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/16775523/
+  - DOI: https://doi.org/10.1097/00004703-200606000-00011
+- PMID 17381785. McEwen F, Happé F, Bolton P, Rijsdijk F, Ronald A, Dworzynski K, Plomin R. Origins of individual differences in imitation: links with language, pretend play, and socially insightful behavior in two-year-old twins. Child development. 2007 Mar-Apr;78(2):474-92.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/17381785/
+  - DOI: https://doi.org/10.1111/j.1467-8624.2007.01010.x
+- PMID 17146707. Rutherford MD, Young GS, Hepburn S, Rogers SJ. A longitudinal study of pretend play in autism. Journal of autism and developmental disorders. 2007 Jul;37(6):1024-39.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/17146707/
+  - DOI: https://doi.org/10.1007/s10803-006-0240-9
+- PMID 17576048. Vieillevoye S, Nader-Grosbois N. Self-regulation during pretend play in children with intellectual disability and in normally developing children. Research in developmental disabilities. 2008 May-Jun;29(3):256-72.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/17576048/
+  - DOI: https://doi.org/10.1016/j.ridd.2007.05.003
+- PMID 20854487. Uren N, Stagnitti K. Pretend play, social competence and involvement in children aged 5-7 years: the concurrent validity of the Child-Initiated Pretend Play Assessment. Australian occupational therapy journal. 2009 Feb;56(1):33-40.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/20854487/
+  - DOI: https://doi.org/10.1111/j.1440-1630.2008.00761.x
+- PMID 19721729. MacDonald R, Sacramone S, Mansfield R, Wiltz K, Ahearn WH. Using video modeling to teach reciprocal pretend play to children with autism. Journal of applied behavior analysis. 2009 Spring;42(1):43-55.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/19721729/
+  - DOI: https://doi.org/10.1901/jaba.2009.42-43
+  - PMC: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2649844/
+- PMID 19777173. Stich M, Ptok M. [Pretend play ability in pre-school children]. HNO. 2009 Nov;57(11):1163-6.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/19777173/
+  - DOI: https://doi.org/10.1007/s00106-009-1965-5
+- PMID 19535615. Whitehead C, Marchant JL, Craik D, Frith CD. Neural correlates of observing pretend play in which one object is represented as another. Social cognitive and affective neuroscience. 2009 Dec;4(4):369-78.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/19535615/
+  - DOI: https://doi.org/10.1093/scan/nsp021
+  - PMC: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2799949/
+- PMID 20481391. Frahsek S, Mack W, Mack C, Pfalz-Blezinger C, Knopf M. Assessing different aspects of pretend play within a play setting: towards a standardized assessment of pretend play in young children. The British journal of developmental psychology. 2010 Jun;28(Pt 2):331-45.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/20481391/
+  - DOI: https://doi.org/10.1348/026151009x413666
+- PMID 21255030. Dender A, Stagnitti K. Development of the Indigenous Child-Initiated Pretend Play Assessment: Selection of play materials and administration. Australian occupational therapy journal. 2011 Feb;58(1):34-42.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/21255030/
+  - DOI: https://doi.org/10.1111/j.1440-1630.2010.00905.x
+- PMID 21699013. Pfeifer LI, Queiroz MA, Santos JL, Stagnitti KE. Cross-cultural adaptation and reliability of child-initiated pretend play assessment (chlPPA). Canadian journal of occupational therapy. Revue canadienne d'ergotherapie. 2011 Jun;78(3):187-95.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/21699013/
+  - DOI: https://doi.org/10.2182/cjot.2011.78.3.7
+- PMID 20872061. Murdock LC, Hobbs JQ. Picture me playing: increasing pretend play dialogue of children with autism spectrum disorders. Journal of autism and developmental disorders. 2011 Jul;41(7):870-8.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/20872061/
+  - DOI: https://doi.org/10.1007/s10803-010-1108-6
+- PMID 21335568. de Leeuw RN, Verhagen M, de Wit C, Scholte RH, Engels RC. 'One cigarette for you and one for me': children of smoking and non-smoking parents during pretend play. Tobacco control. 2011 Sep;20(5):344-8.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/21335568/
+  - DOI: https://doi.org/10.1136/tc.2010.039909
+- PMID 21574911. Pfeifer LI, Pacciulio AM, Santos CA, Santos JL, Stagnitti KE. Pretend play of children with cerebral palsy. Physical & occupational therapy in pediatrics. 2011 Nov;31(4):390-402.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/21574911/
+  - DOI: https://doi.org/10.3109/01942638.2011.572149
+- PMID 22080503. Gilmore K. Pretend play and development in early childhood (with implications for the oedipal phase). Journal of the American Psychoanalytic Association. 2011 Dec;59(6):1157-82.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/22080503/
+  - DOI: https://doi.org/10.1177/0003065111427158
+- PMID 22519903. Pepin G, Stagnitti K. Come play with me: an argument to link autism spectrum disorders and anorexia nervosa through early childhood pretend play. Eating disorders. 2012;20(3):254-9.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/22519903/
+  - DOI: https://doi.org/10.1080/10640266.2012.668488
+- PMID 22716300. Fink N, Stagnitti K, Galvin J. Pretend play of children with acquired brain injury: an exploratory study. Developmental neurorehabilitation. 2012;15(5):336-42.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/22716300/
+  - DOI: https://doi.org/10.3109/17518423.2012.655798
+- PMID 21726322. Nader-Grosbois N, Vieillevoye S. Variability of self-regulatory strategies in children with intellectual disability and typically developing children in pretend play situations. Journal of intellectual disability research : JIDR. 2012 Feb;56(2):140-56.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/21726322/
+  - DOI: https://doi.org/10.1111/j.1365-2788.2011.01443.x
+- PMID 21859186. Nielsen M. Imitation, pretend play, and childhood: essential elements in the evolution of human culture? Journal of comparative psychology (Washington, D.C. : 1983). 2012 May;126(2):170-81.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/21859186/
+  - DOI: https://doi.org/10.1037/a0025168
+- PMID 22734063. Buchsbaum D, Bridgers S, Skolnick Weisberg D, Gopnik A. The power of possibility: causal learning, counterfactual reasoning, and pretend play. Philosophical transactions of the Royal Society of London. Series B, Biological sciences. 2012 Aug 5;367(1599):2202-12.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/22734063/
+  - DOI: https://doi.org/10.1098/rstb.2012.0122
+  - PMC: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3385687/
+- PMID 22728607. Hsieh HC. Effectiveness of adaptive pretend play on affective expression and imagination of children with cerebral palsy. Research in developmental disabilities. 2012 Nov-Dec;33(6):1975-83.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/22728607/
+  - DOI: https://doi.org/10.1016/j.ridd.2012.05.013
+- PMID 22905949. Lillard AS, Lerner MD, Hopkins EJ, Dore RA, Smith ED, Palmquist CM. The impact of pretend play on children's development: a review of the evidence. Psychological bulletin. 2013 Jan;139(1):1-34.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/22905949/
+  - DOI: https://doi.org/10.1037/a0029321
+- PMID 23294089. Walker CM, Gopnik A. Pretense and possibility--a theoretical proposal about the effects of pretend play on development: comment on Lillard et al. (2013). Psychological bulletin. 2013 Jan;139(1):40-4.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/23294089/
+  - DOI: https://doi.org/10.1037/a0030151
+- PMID 23294090. Bergen D. Does pretend play matter? Searching for evidence: comment on Lillard et al. (2013). Psychological bulletin. 2013 Jan;139(1):45-8.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/23294090/
+  - DOI: https://doi.org/10.1037/a0030246
+- PMID 23294091. Lillard AS, Hopkins EJ, Dore RA, Palmquist CM, Lerner MD, Smith ED. Concepts and theories, methods and reasons: Why do the children (pretend) play? Reply to Weisberg, Hirsh-Pasek, and Golinkoff (2013); Bergen (2013); and Walker and Gopnik (2013). Psychological bulletin. 2013 Jan;139(1):49-52.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/23294091/
+  - DOI: https://doi.org/10.1037/a0030521
+- PMID 23121545. Strid K, Heimann M, Tjus T. Pretend play, deferred imitation and parent-child interaction in speaking and non-speaking children with autism. Scandinavian journal of psychology. 2013 Feb;54(1):26-32.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/23121545/
+  - DOI: https://doi.org/10.1111/sjop.12003
+- PMID 23331110. Hobson JA, Hobson RP, Malik S, Bargiota K, Caló S. The relation between social engagement and pretend play in autism. The British journal of developmental psychology. 2013 Mar;31(Pt 1):114-27.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/23331110/
+  - DOI: https://doi.org/10.1111/j.2044-835X.2012.02083.x
+- PMID 23148938. Sutherland SL, Friedman O. Just pretending can be really learning: children use pretend play as a source for acquiring generic knowledge. Developmental psychology. 2013 Sep;49(9):1660-8.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/23148938/
+  - DOI: https://doi.org/10.1037/a0030788
+- PMID 24090344. Fehr KK, Russ SW. Assessment of pretend play in preschool-aged children: validation and factor analysis of the affect in play scale-preschool version. Journal of personality assessment. 2014;96(3):350-7.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/24090344/
+  - DOI: https://doi.org/10.1080/00223891.2013.838171
+- PMID 25784884. Rucinska Z, Reijmers E. Enactive account of pretend play and its application to therapy. Frontiers in psychology. 2015;6:175.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/25784884/
+  - DOI: https://doi.org/10.3389/fpsyg.2015.00175
+  - PMC: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4345805/
+- PMID 25158605. Stagnitti K, Lewis FM. Quality of pre-school children's pretend play and subsequent development of semantic organization and narrative re-telling skills. International journal of speech-language pathology. 2015 Apr;17(2):148-58.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/25158605/
+  - DOI: https://doi.org/10.3109/17549507.2014.941934
+- PMID 25241008. Zyga O, Russ S, Ievers-Landis CE, Dimitropoulos A. Assessment of pretend play in Prader-Willi syndrome: a direct comparison to autism spectrum disorder. Journal of autism and developmental disorders. 2015 Apr;45(4):975-87.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/25241008/
+  - DOI: https://doi.org/10.1007/s10803-014-2252-1
+- PMID 26263228. Weisberg DS. Pretend play. Wiley interdisciplinary reviews. Cognitive science. 2015 May-Jun;6(3):249-61.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/26263228/
+  - DOI: https://doi.org/10.1002/wcs.1341
+- PMID 16795193. Boer AP. Application of a simple recording system to the analysis of free-play behavior in autistic children. Journal of applied behavior analysis. 1968 Winter;1(4):335-40.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/16795193/
+  - DOI: https://doi.org/10.1901/jaba.1968.1-335
+  - PMC: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC1311022/
+- PMID 5374013. Clark AH, Wyon SM, Richards MP. Free-play in nursery school children. Journal of child psychology and psychiatry, and allied disciplines. 1969 Nov;10(3):205-16.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/5374013/
+  - DOI: https://doi.org/10.1111/j.1469-7610.1969.tb02081.x
+- PMID 5291437. Geeseman R, Wade MG. A heart rate telemetry system to study activity of children during free play. Research quarterly. 1971 Dec;42(4):450-3.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/5291437/
+- PMID 4714575. Wade MG, Ellis MJ, Bohrer RE. Biorhythms in the activity of children during free play. Journal of the experimental analysis of behavior. 1973 Jul;20(1):155-62.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/4714575/
+  - DOI: https://doi.org/10.1901/jeab.1973.20-155
+  - PMC: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC1334112/
+- PMID 4143881. Rosen CE. The effects of sociodramatic play on problem-solving behavior among culturally disadvantaged preschool children. Child development. 1974 Dec;45(4):920-7.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/4143881/
+- PMID 1271008. Turner CW, Goldsmith D. Effects of toy guns and airplanes on children's antisocial free play behavior. Journal of experimental child psychology. 1976 Apr;21(2):303-15.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/1271008/
+  - DOI: https://doi.org/10.1016/0022-0965(76)90044-8
+- PMID 141458. Wing L, Gould J, Yeates SR, Brierley LM. Symbolic play in severely mentally retarded and in autistic children. Journal of child psychology and psychiatry, and allied disciplines. 1977 Apr;18(2):167-78.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/141458/
+  - DOI: https://doi.org/10.1111/j.1469-7610.1977.tb00426.x
+- PMID 412172. Berman CM. Significance of animal play. Nursing mirror. 1977 Dec 29;145(26):10-3.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/412172/
+- PMID 629181. Wehman P, Marchant JA. Improving free play skills of severely retarded children. The American journal of occupational therapy : official publication of the American Occupational Therapy Association. 1978 Feb;32(2):100-4.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/629181/
+- PMID 95236. Gordon SA. Symbolic play in language-impaired and normal children. The South African journal of communication disorders = Die Suid-Afrikaanse tydskrif vir Kommunikasieafwykings. 1979;26:97-110.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/95236/
+- PMID 438114. Clune C, Paolella JM, Foley JM. Free-play behavior of atypical children: an approach to assessment. Journal of autism and developmental disorders. 1979 Mar;9(1):61-72.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/438114/
+  - DOI: https://doi.org/10.1007/BF01531293
+- PMID 446207. Cunningham CE, Barkley RA. The interactions of normal and hyperactive children with their mothers in free play and structured tasks. Child development. 1979 Mar;50(1):217-24.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/446207/
+- PMID 7280736. Segal D. Relationship between verbal language and symbolic play -- a case study. The South African journal of communication disorders = Die Suid-Afrikaanse tydskrif vir Kommunikasieafwykings. 1980;27:37-55.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/7280736/
+  - DOI: https://doi.org/10.4102/sajcd.v27i1.362
+- PMID 7358803. Dansky JL. Cognitive consequences of sociodramatic play and exploration training for economically disadvantaged preschoolers. Journal of child psychology and psychiatry, and allied disciplines. 1980 Jan;21(1):47-58.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/7358803/
+  - DOI: https://doi.org/10.1111/j.1469-7610.1980.tb00015.x
+- PMID 7357688. Hewson S, McConkey R, Jeffree D. The relationship between structured and free play in the development of a mentally handicapped child: a case study. Child: care, health and development. 1980 Mar-Apr;6(2):73-82.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/7357688/
+  - DOI: https://doi.org/10.1111/j.1365-2214.1980.tb00799.x
+- PMID 6159365. Whittaker CA. A note on developmental trends in the symbolic play of hospitalized profoundly retarded children. Journal of child psychology and psychiatry, and allied disciplines. 1980 Jul;21(3):253-61.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/6159365/
+  - DOI: https://doi.org/10.1111/j.1469-7610.1980.tb01800.x
+- PMID 6167603. Ungerer JA, Sigman M. Symbolic play and language comprehension in autistic children. Journal of the American Academy of Child Psychiatry. 1981 Spring;20(2):318-37.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/6167603/
+  - DOI: https://doi.org/10.1016/s0002-7138(09)60992-4
+- PMID 6458266. Schiller W. Play is for everyone: integration of the physically handicapped child and the normal child through physical play. The Australasian nurses journal. 1981 Aug;10(8):4-8.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/6458266/
+- PMID 6189816. Riguet CB, Taylor ND, Benaroya S, Klein LS. Symbolic play in autistic, Down's, and normal children of equivalent mental age. Journal of autism and developmental disorders. 1981 Dec;11(4):439-48.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/6189816/
+  - DOI: https://doi.org/10.1007/BF01531618
+- PMID 7320821. Greenwood CR, Walker HM, Todd NM, Hops H. Normative and descriptive analysis of preschool free play social interaction rates. Journal of pediatric psychology. 1981 Dec;6(4):343-67.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/7320821/
+  - DOI: https://doi.org/10.1093/jpepsy/6.4.343
+- PMID 7144773. Cole RE, Baldwin AL, Baldwin CP, Fisher L. Family interaction in free play and children's social competence. Monographs of the Society for Research in Child Development. 1982;47(5):60-71.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/7144773/
+- PMID 6188550. Udwin O, Yule W. Validational data on Lowe and Costello's Symbolic Play Test. Child: care, health and development. 1982 Nov-Dec;8(6):361-6.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/6188550/
+  - DOI: https://doi.org/10.1111/j.1365-2214.1982.tb00296.x
+- PMID 6206573. Segal DE. Communication, symbolic play, and play-extension in pre-school, hearing-impaired children. The South African journal of communication disorders = Die Suid-Afrikaanse tydskrif vir Kommunikasieafwykings. 1983;30:41-8.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/6206573/
+- PMID 6829730. McHale SM. Social interactions of autistic and nonhandicapped children during free play. The American journal of orthopsychiatry. 1983 Jan;53(1):81-91.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/6829730/
+  - DOI: https://doi.org/10.1111/j.1939-0025.1983.tb03352.x
+- PMID 6888685. Voyat G. [Autism, psychotherapy, education and symbolic play]. Neuropsychiatrie de l'enfance et de l'adolescence. 1983 May-Jun;31(5-6):278-84.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/6888685/
+- PMID 6881299. Vandell DL, Powers CP. Day care quality and children's free play activities. The American journal of orthopsychiatry. 1983 Jul;53(3):493-500.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/6881299/
+  - DOI: https://doi.org/10.1111/j.1939-0025.1983.tb03393.x
+- PMID 6196545. Casby MW, Ruder KF. Symbolic play and early language development in normal and mentally retarded children. Journal of speech and hearing research. 1983 Sep;26(3):404-11.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/6196545/
+  - DOI: https://doi.org/10.1044/jshr.2603.404
+- PMID 6194942. Motti F, Cicchetti D, Sroufe LA. From infant affect expression to symbolic play: the coherence of development in Down syndrome children. Child development. 1983 Oct;54(5):1168-75.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/6194942/
+- PMID 6203685. Watson MW, Jackowitz ER. Agents and recipient objects in the development of early symbolic play. Child development. 1984 Jun;55(3):1091-7.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/6203685/
+- PMID 6207384. Terrell BY, Schwartz RG, Prelock PA, Messick CK. Symbolic play in normal and language-impaired children. Journal of speech and hearing research. 1984 Sep;27(3):424-9.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/6207384/
+  - DOI: https://doi.org/10.1044/jshr.2703.424
+- PMID 3980761. Casby MW, McCormack SM. Symbolic play and early communication development in hearing-impaired children. Journal of communication disorders. 1985 Feb;18(1):67-78.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/3980761/
+  - DOI: https://doi.org/10.1016/0021-9924(85)90016-4
+- PMID 2579964. Cunningham CC, Glenn SM, Wilkinson P, Sloper P. Mental ability, symbolic play and receptive and expressive language of young children with Down's syndrome. Journal of child psychology and psychiatry, and allied disciplines. 1985 Mar;26(2):255-65.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/2579964/
+  - DOI: https://doi.org/10.1111/j.1469-7610.1985.tb02264.x
+- PMID 3159260. Thompson TJ, Berkson G. Stereotyped behavior of severely disabled children in classroom and free-play settings. American journal of mental deficiency. 1985 May;89(6):580-6.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/3159260/
+- PMID 2425999. Le Normand MT. A developmental exploration of language used to accompany symbolic play in young, normal children (2-4 years old). Child: care, health and development. 1986 Mar-Apr;12(2):121-34.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/2425999/
+  - DOI: https://doi.org/10.1111/j.1365-2214.1986.tb00492.x
+- PMID 2424888. Gould J. The Lowe and Costello Symbolic Play Test in socially impaired children. Journal of autism and developmental disorders. 1986 Jun;16(2):199-213.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/2424888/
+  - DOI: https://doi.org/10.1007/BF01531730
+- PMID 2431734. Slade A. Symbolic play and separation-individuation. A naturalistic study. Bulletin of the Menninger Clinic. 1986 Nov;50(6):541-63.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/2431734/
+- PMID 3807341. Roth FP, Clark DM. Symbolic play and social participation abilities of language-impaired and normally developing children. The Journal of speech and hearing disorders. 1987 Feb;52(1):17-29.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/3807341/
+  - DOI: https://doi.org/10.1044/jshd.5201.17
+- PMID 2435464. Slade A. A longitudinal study of maternal involvement and symbolic play during the toddler period. Child development. 1987 Apr;58(2):367-75.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/2435464/
+  - DOI: https://doi.org/10.1111/j.1467-8624.1987.tb01384.x
+- PMID 2754631. Wall SM, Pickert SM, Gibson WB. Fantasy play in 5- and 6-year-old children. The Journal of psychology. 1989 May;123(3):245-56.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/2754631/
+  - DOI: https://doi.org/10.1080/00223980.1989.10542979
+- PMID 2472544. Kim YT, Lombardino LJ, Rothman H, Vinson B. Effects of symbolic play intervention with children who have mental retardation. Mental retardation. 1989 Jun;27(3):159-65.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/2472544/
+- PMID 2348355. Russ SW, Grossman-McKee A. Affective expression in children's fantasy play, primary process thinking on the Rorschach, and divergent thinking. Journal of personality assessment. 1990 Summer;54(3-4):756-71.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/2348355/
+  - DOI: https://doi.org/10.1080/00223891.1990.9674036
+- PMID 1700947. Fiese BH. Playful relationships: a contextual analysis of mother-toddler interaction and symbolic play. Child development. 1990 Oct;61(5):1648-56.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/1700947/
+  - DOI: https://doi.org/10.1111/j.1467-8624.1990.tb02891.x
+- PMID 1716658. Dixon WE Jr, Shore C. Measuring symbolic play style in infancy: a methodological approach. The Journal of genetic psychology. 1991 Jun;152(2):191-205.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/1716658/
+  - DOI: https://doi.org/10.1080/00221325.1991.9914666
+- PMID 1951144. Plotnick AB, Payne PA, O'Grady DJ. Correlates of hypnotizability in children: absorption, vividness of imagery, fantasy play, and social desirability. The American journal of clinical hypnosis. 1991 Jul;34(1):51-8.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/1951144/
+  - DOI: https://doi.org/10.1080/00029157.1991.10402960
+- PMID 1306389. Lewis V, Boucher J, Astell A. The assessment of symbolic play in young children: a prototype test. European journal of disorders of communication : the journal of the College of Speech and Language Therapists, London. 1992;27(3):231-45.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/1306389/
+  - DOI: https://doi.org/10.3109/13682829209029423
+- PMID 1386068. Goldstein H, Cisar CL. Promoting interaction during sociodramatic play: teaching scripts to typical preschoolers and classmates with disabilities. Journal of applied behavior analysis. 1992 Summer;25(2):265-80.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/1386068/
+  - DOI: https://doi.org/10.1901/jaba.1992.25-265
+  - PMC: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC1279709/
+- PMID 1283611. Rescorla L, Goossens M. Symbolic play development in toddlers with expressive specific language impairment (SLI-E). Journal of speech and hearing research. 1992 Dec;35(6):1290-302.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/1283611/
+  - DOI: https://doi.org/10.1044/jshr.3506.1290
+- PMID 7687245. Jarrold C, Boucher J, Smith P. Symbolic play in autism: a review. Journal of autism and developmental disorders. 1993 Jun;23(2):281-307.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/7687245/
+  - DOI: https://doi.org/10.1007/BF01046221
+- PMID 8245914. Flannery KA, Watson MW. Are individual differences in fantasy play related to peer acceptance levels? The Journal of genetic psychology. 1993 Sep;154(3):407-16.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/8245914/
+  - DOI: https://doi.org/10.1080/00221325.1993.10532194
+- PMID 7532477. Doswell G, Lewis V, Sylva K, Boucher J. Validational data on the Warwick Symbolic Play Test. European journal of disorders of communication : the journal of the College of Speech and Language Therapists, London. 1994;29(3):289-98.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/7532477/
+  - DOI: https://doi.org/10.3109/13682829409111613
+- PMID 8040226. Kramer L, Schaefer-Hernan P. Patterns of fantasy play engagement across the transition to becoming a sibling. Journal of child psychology and psychiatry, and allied disciplines. 1994 May;35(4):749-67.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/8040226/
+  - DOI: https://doi.org/10.1111/j.1469-7610.1994.tb01219.x
+- PMID 7559281. Stahmer AC. Teaching symbolic play skills to children with autism using pivotal response training. Journal of autism and developmental disorders. 1995 Apr;25(2):123-41.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/7559281/
+  - DOI: https://doi.org/10.1007/BF02178500
+- PMID 7559292. Thorp DM, Stahmer AC, Schreibman L. Effects of sociodramatic play training on children with autism. Journal of autism and developmental disorders. 1995 Jun;25(3):265-82.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/7559292/
+  - DOI: https://doi.org/10.1007/BF02179288
+- PMID 8707916. Kramer L. What's real in children's fantasy play?: fantasy play across the transition to becoming a sibling. Journal of child psychology and psychiatry, and allied disciplines. 1996 Mar;37(3):329-37.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/8707916/
+  - DOI: https://doi.org/10.1111/j.1469-7610.1996.tb01410.x
+- PMID 8706531. Spencer PE. The association between language and symbolic play at two years: evidence from deaf toddlers. Child development. 1996 Jun;67(3):867-76.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/8706531/
+- PMID 9089122. McDonough L, Stahmer A, Schreibman L, Thompson SJ. Deficits, delays, and distractions: an evaluation of symbolic play and memory in children with autism. Development and psychopathology. 1997 Winter;9(1):17-41.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/9089122/
+  - DOI: https://doi.org/10.1017/s0954579497001041
+- PMID 9235878. Nadjem H, Bohnert M, Logemann E, Pollak S. [Suicide or fatal accident in fantasy play?]. Archiv fur Kriminologie. 1997 Mar-Apr;199(3-4):97-102.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/9235878/
+- PMID 9210107. Casby MW. Symbolic play of children with language impairment: a critical review. Journal of speech, language, and hearing research : JSLHR. 1997 Jun;40(3):468-79.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/9210107/
+  - DOI: https://doi.org/10.1044/jslhr.4003.468
+- PMID 9394141. Cross LA, Coster WJ. Symbolic play language during sensory integration treatment. The American journal of occupational therapy : official publication of the American Occupational Therapy Association. 1997 Nov-Dec;51(10):808-14.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/9394141/
+  - DOI: https://doi.org/10.5014/ajot.51.10.808
+- PMID 9431664. Seitz JA. Metaphor, symbolic play, and logical thought in early childhood. Genetic, social, and general psychology monographs. 1997 Nov;123(4):373-91.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/9431664/
+- PMID 9680673. Bjorklund DF, Brown RD. Physical play and cognitive development: integrating activity, cognition, and education. Child development. 1998 Jun;69(3):604-6.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/9680673/
+- PMID 10353085. Seja AL, Russ SW. Children's fantasy play and emotional understanding. Journal of clinical child psychology. 1999 Jun;28(2):269-77.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/10353085/
+  - DOI: https://doi.org/10.1207/s15374424jccp2802_13
+- PMID 10824228. Lewis V, Boucher J, Lupton L, Watson S. Relationships between symbolic play, functional play, verbal and non-verbal ability in young children. International journal of language & communication disorders. 2000 Jan-Mar;35(1):117-27.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/10824228/
+  - DOI: https://doi.org/10.1080/136828200247287
+- PMID 10996473. Sánchez-Martín JR, Fano E, Ahedo L, Cardas J, Brain PF, Azpíroz A. Relating testosterone levels and free play social behavior in male and female preschool children. Psychoneuroendocrinology. 2000 Nov;25(8):773-83.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/10996473/
+  - DOI: https://doi.org/10.1016/s0306-4530(00)00025-1
+- PMID 11521780. Lyytinen P, Poikkeus AM, Laakso ML, Eklund K, Lyytinen H. Language development and symbolic play in children with and without familial risk for dyslexia. Journal of speech, language, and hearing research : JSLHR. 2001 Aug;44(4):873-85.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/11521780/
+  - DOI: https://doi.org/10.1044/1092-4388(2001/070)
+- PMID 12214439. Niec LN, Russ SW. Children's internal representations, empathy, and fantasy play: a validity study of the SCORS-Q. Psychological assessment. 2002 Sep;14(3):331-8.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/12214439/
+  - DOI: https://doi.org/10.1037//1040-3590.14.3.331
+- PMID 18792159. Brinton J. Symbolic play as a predictor of language development following cochlear implantation: preliminary results. Cochlear implants international. 2003 Dec;4 Suppl 1:11-2.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/18792159/
+  - DOI: https://doi.org/10.1179/cim.2003.4.Supplement-1.11
+- PMID 15101815. Snyder LE, Scherer N. The development of symbolic play and language in toddlers with cleft palate. American journal of speech-language pathology. 2004 Feb;13(1):66-80.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/15101815/
+  - DOI: https://doi.org/10.1044/1058-0360(2004/008)
+- PMID 15556957. Anderson A, Moore DW, Godfrey R, Fletcher-Flinn CM. Social skills assessment of children with autism in free-play situations. Autism : the international journal of research and practice. 2004 Dec;8(4):369-85.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/15556957/
+  - DOI: https://doi.org/10.1177/1362361304045216
+- PMID 15630057. Burdette HL, Whitaker RC. Resurrecting free play in young children: looking beyond fitness and fatness to attention, affiliation, and affect. Archives of pediatrics & adolescent medicine. 2005 Jan;159(1):46-50.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/15630057/
+  - DOI: https://doi.org/10.1001/archpedi.159.1.46
+- PMID 16761553. Bishop M, Hobson RP, Lee A. Symbolic play in congenitally blind children. Development and psychopathology. 2005 Spring;17(2):447-65.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/16761553/
+  - DOI: https://doi.org/10.1017/s0954579405050212
+- PMID 16323189. Palagi E. Social play in bonobos (Pan paniscus) and chimpanzees (Pan troglodytes): Implications for natural social systems and interindividual relationships. American journal of physical anthropology. 2006 Mar;129(3):418-26.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/16323189/
+  - DOI: https://doi.org/10.1002/ajpa.20289
+- PMID 16712638. Kasari C, Freeman S, Paparella T. Joint attention and symbolic play in young children with autism: a randomized controlled intervention study. Journal of child psychology and psychiatry, and allied disciplines. 2006 Jun;47(6):611-20.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/16712638/
+  - DOI: https://doi.org/10.1111/j.1469-7610.2005.01567.x
+- PMID 16814197. Veitch J, Bagley S, Ball K, Salmon J. Where do children usually play? A qualitative study of parents' perceptions of influences on children's active free-play. Health & place. 2006 Dec;12(4):383-93.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/16814197/
+  - DOI: https://doi.org/10.1016/j.healthplace.2005.02.009
+- PMID 17168967. Chu MM, Lee WC, Leung JL, Wong V. Modified symbolic play test for Oriental children. Pediatrics international : official journal of the Japan Pediatric Society. 2006 Dec;48(6):519-24.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/17168967/
+  - DOI: https://doi.org/10.1111/j.1442-200X.2006.02285.x
+- PMID 17645229. Love A, Burns MS. "It's a hurricane! it's a hurricane!": can music facilitate social constructive and sociodramatic play in a preschool classroom? The Journal of genetic psychology. 2006 Dec;167(4):383-91.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/17645229/
+  - DOI: https://doi.org/10.3200/GNTP.167.4.383-392
+- PMID 17175574. Keen D, Rodger S, Doussin K, Braithwaite M. A pilot study of the effects of a social-pragmatic intervention on the communication and symbolic play of children with autism. Autism : the international journal of research and practice. 2007 Jan;11(1):63-71.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/17175574/
+  - DOI: https://doi.org/10.1177/1362361307070901
+- PMID 17255390. Charman T, Hudry K. Interventions targeting joint attention and symbolic play can improve aspects of these skills in young children with autism. Evidence-based mental health. 2007 Feb;10(1):21.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/17255390/
+  - DOI: https://doi.org/10.1136/ebmh.10.1.21
+- PMID 17455241. Palagi E, Antonacci D, Cordoni G. Fine-tuning of social play in juvenile lowland gorillas (gorilla gorilla gorilla). Developmental psychobiology. 2007 May;49(4):433-45.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/17455241/
+  - DOI: https://doi.org/10.1002/dev.20219
+- PMID 17679490. Parish LE, Rudisill ME, St Onge PM. Mastery motivational climate: influence on physical play and heart rate in African American toddlers. Research quarterly for exercise and sport. 2007 Jun;78(3):171-8.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/17679490/
+  - DOI: https://doi.org/10.1080/02701367.2007.10599414
+- PMID 17082977. Stanley GC, Konstantareas MM. Symbolic play in children with autism spectrum disorder. Journal of autism and developmental disorders. 2007 Aug;37(7):1215-23.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/17082977/
+  - DOI: https://doi.org/10.1007/s10803-006-0263-2
+- PMID 17596855. Palagi E, Paoli T. Play in adult bonobos (Pan paniscus): modality and potential meaning. American journal of physical anthropology. 2007 Oct;134(2):219-25.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/17596855/
+  - DOI: https://doi.org/10.1002/ajpa.20657
+- PMID 17947289. Gulsrud AC, Kasari C, Freeman S, Paparella T. Children with autism's response to novel stimuli while participating in interventions targeting joint attention or symbolic play skills. Autism : the international journal of research and practice. 2007 Nov;11(6):535-46.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/17947289/
+  - DOI: https://doi.org/10.1177/1362361307083255
+- PMID 18223452. Johnson KC, DesJardin JL, Barker DH, Quittner AL, Winter ME. Assessing joint attention and symbolic play in children with cochlear implants and multiple disabilities: two case studies. Otology & neurotology : official publication of the American Otological Society, American Neurotology Society [and] European Academy of Otology and Neurotology. 2008 Feb;29(2):246-50.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/18223452/
+  - DOI: https://doi.org/10.1097/mao.0b013e318162f1f3
+- PMID 18308764. Herrera G, Alcantud F, Jordan R, Blanquer A, Labajo G, De Pablo C. Development of symbolic play through the use of virtual reality tools in children with autistic spectrum disorders: two case studies. Autism : the international journal of research and practice. 2008 Mar;12(2):143-57.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/18308764/
+  - DOI: https://doi.org/10.1177/1362361307086657
+- PMID 18382040. Farley TA, Meriwether RA, Baker ET, Rice JC, Webber LS. Where do the children play? The influence of playground equipment on physical activity of children in free play. Journal of physical activity & health. 2008 Mar;5(2):319-31.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/18382040/
+  - DOI: https://doi.org/10.1123/jpah.5.2.319
+- PMID 17855151. Harten N, Olds T, Dollman J. The effects of gender, motor skills and play area on the free play activities of 8-11 year old school children. Health & place. 2008 Sep;14(3):386-93.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/17855151/
+  - DOI: https://doi.org/10.1016/j.healthplace.2007.08.005
+- PMID 18039726. Veitch J, Salmon J, Ball K. Children's active free play in local neighborhoods: a behavioral mapping study. Health education research. 2008 Oct;23(5):870-9.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/18039726/
+  - DOI: https://doi.org/10.1093/her/cym074
+- PMID 18509752. Hobson RP, Lee A, Hobson JA. Qualities of symbolic play among children with autism: a social-developmental perspective. Journal of autism and developmental disorders. 2009 Jan;39(1):12-22.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/18509752/
+  - DOI: https://doi.org/10.1007/s10803-008-0589-z
+- PMID 18996604. Chen Y, Kimelman MD, Micco K. Investigation of habitual pitch during free play activities for preschool-aged children. International journal of pediatric otorhinolaryngology. 2009 Jan;73(1):73-80.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/18996604/
+  - DOI: https://doi.org/10.1016/j.ijporl.2008.09.016
+- PMID 19085311. Marrone S, Plume JW, Kerr P, Pignol A, Vogeltanz-Holm N, Holm J, Larsen MA. The role of free-play physical activity in healthy blood glucose maintenance in children with type 1 diabetes mellitus. Psychology, health & medicine. 2009 Jan;14(1):48-52.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/19085311/
+  - DOI: https://doi.org/10.1080/13548500801983066
+- PMID 20578435. Gould K. The use of fantasy play in the treatment of a six-year-old adopted girl. The Psychoanalytic study of the child. 2009;64:92-111.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/20578435/
+  - DOI: https://doi.org/10.1080/00797308.2009.11800816
+- PMID 19421849. Marcu I, Oppenheim D, Koren-Karie N, Dolev S, Yirmiya N. Attachment and symbolic play in preschoolers with autism spectrum disorders. Journal of autism and developmental disorders. 2009 Sep;39(9):1321-8.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/19421849/
+  - DOI: https://doi.org/10.1007/s10803-009-0747-y
+- PMID 20098948. Quintas Td, Curti LM, Goulart BN, Chiari BM. Characterization of symbolic play in deaf children: case and control studies. Pro-fono : revista de atualizacao cientifica. 2009 Oct-Dec;21(4):303-8.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/20098948/
+  - DOI: https://doi.org/10.1590/s0104-56872009000400007
+- PMID 19635533. Mancini G, Palagi E. Play and social dynamics in a captive herd of gelada baboons (Theropithecus gelada). Behavioural processes. 2009 Nov;82(3):286-92.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/19635533/
+  - DOI: https://doi.org/10.1016/j.beproc.2009.07.007
+- PMID 20181061. Veitch J, Salmon J, Ball K. Individual, social and physical environmental correlates of children's active free-play: a cross-sectional study. The international journal of behavioral nutrition and physical activity. 2010 Feb 2;7:11.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/20181061/
+  - DOI: https://doi.org/10.1186/1479-5868-7-11
+  - PMC: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2841089/
+- PMID 20708746. Howe CA, Freedson PS, Feldman HA, Osganian SK. Energy expenditure and enjoyment of common children's games in a simulated free-play environment. The Journal of pediatrics. 2010 Dec;157(6):936-942.e1-2.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/20708746/
+  - DOI: https://doi.org/10.1016/j.jpeds.2010.06.041
+- PMID 20953338. Molteno CD, Jacobson JL, Carter RC, Jacobson SW. Infant Symbolic Play as an Early Indicator of Fetal Alcohol-Related Deficit. Infancy : the official journal of the International Society on Infant Studies. 2010 Dec 1;15(6):586-607.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/20953338/
+  - DOI: https://doi.org/10.1111/j.1532-7078.2010.00031.x
+  - PMC: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2953266/
+- PMID 22110630. Cordoni G, Palagi E. Ontogenetic trajectories of chimpanzee social play: similarities with humans. PloS one. 2011;6(11):e27344.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/22110630/
+  - DOI: https://doi.org/10.1371/journal.pone.0027344
+  - PMC: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3217932/
+- PMID 19696036. McGall SE, McGuigan MR, Nottle C. Contribution of free play towards physical activity guidelines for New Zealand primary school children aged 7-9 years. British journal of sports medicine. 2011 Feb;45(2):120-4.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/19696036/
+  - DOI: https://doi.org/10.1136/bjsm.2009.065318
+- PMID 21107884. Norscia I, Palagi E. When play is a family business: adult play, hierarchy, and possible stress reduction in common marmosets. Primates; journal of primatology. 2011 Apr;52(2):101-4.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/21107884/
+  - DOI: https://doi.org/10.1007/s10329-010-0228-0
+- PMID 21884329. Smith LB, Jones SS. Symbolic play connects to language through visual object recognition. Developmental science. 2011 Sep;14(5):1142-9.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/21884329/
+  - DOI: https://doi.org/10.1111/j.1467-7687.2011.01065.x
+  - PMC: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3482824/
+- PMID 22061203. Kolehmainen N, Francis JJ, Ramsay CR, Owen C, McKee L, Ketelaar M, Rosenbaum P. Participation in physical play and leisure: developing a theory- and evidence-based intervention for children with motor impairments. BMC pediatrics. 2011 Nov 7;11:100.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/22061203/
+  - DOI: https://doi.org/10.1186/1471-2431-11-100
+  - PMC: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3219724/
+- PMID 23300765. Palagi E, Cordoni G. The right time to happen: play developmental divergence in the two Pan species. PloS one. 2012;7(12):e52767.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/23300765/
+  - DOI: https://doi.org/10.1371/journal.pone.0052767
+  - PMC: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3530486/
+- PMID 22474849. Pernsteiner J. [Eliminating free play hurts children. Psychologists warn about full schedules and excessive caution]. Kinderkrankenschwester : Organ der Sektion Kinderkrankenpflege. 2012 Mar;31(3):121.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/22474849/
+- PMID 21720725. Thiemann-Bourque KS, Brady NC, Fleming KK. Symbolic play of preschoolers with severe communication impairments with autism and other developmental delays: more similarities than differences. Journal of autism and developmental disorders. 2012 May;42(5):863-73.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/21720725/
+  - DOI: https://doi.org/10.1007/s10803-011-1317-7
+  - PMC: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3268009/
+- PMID 22982271. Osório A, Meins E, Martins C, Martins EC, Soares I. Child and mother mental-state talk in shared pretense as predictors of children's social symbolic play abilities at age 3. Infant behavior & development. 2012 Dec;35(4):719-26.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/22982271/
+  - DOI: https://doi.org/10.1016/j.infbeh.2012.07.012
+- PMID 23785501. Mancini G, Ferrari PF, Palagi E. In play we trust. Rapid facial mimicry predicts the duration of playful interactions in geladas. PloS one. 2013;8(6):e66481.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/23785501/
+  - DOI: https://doi.org/10.1371/journal.pone.0066481
+  - PMC: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3681958/
+- PMID 23432622. Meins E, Fernyhough C, Arnott B, Leekam SR, de Rosnay M. Mind-mindedness and theory of mind: mediating roles of language and perspectival symbolic play. Child development. 2013 Sep-Oct;84(5):1777-90.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/23432622/
+  - DOI: https://doi.org/10.1111/cdev.12061
+- PMID 23796458. Kennedy-Behr A, Rodger S, Mickan S. Aggressive interactions during free-play at preschool of children with and without developmental coordination disorder. Research in developmental disabilities. 2013 Sep;34(9):2831-7.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/23796458/
+  - DOI: https://doi.org/10.1016/j.ridd.2013.05.033
+- PMID 26785694. Palagi E, Stanyon R, Demuru E. Play to learn, teach by play. The Behavioral and brain sciences. 2015;38:e53.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/26785694/
+  - DOI: https://doi.org/10.1017/S0140525X14000557
+- PMID 25616690. Lee H, Tamminen KA, Clark AM, Slater L, Spence JC, Holt NL. A meta-study of qualitative research examining determinants of children's independent active free play. The international journal of behavioral nutrition and physical activity. 2015 Jan 24;12:5.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/25616690/
+  - DOI: https://doi.org/10.1186/s12966-015-0165-9
+  - PMC: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4318368/
+- PMID 25658200. Orr E, Geva R. Symbolic play and language development. Infant behavior & development. 2015 Feb;38:147-61.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/25658200/
+  - DOI: https://doi.org/10.1016/j.infbeh.2015.01.002
+- PMID 25231289. Wolfberg P, DeWitt M, Young GS, Nguyen T. Integrated play groups: promoting symbolic play and social engagement with typical peers in children with ASD across settings. Journal of autism and developmental disorders. 2015 Mar;45(3):830-45.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/25231289/
+  - DOI: https://doi.org/10.1007/s10803-014-2245-0
+- PMID 25672990. Miguel-Pacheco GG, Vaughan A, de Passillé AM, Rushen J. Relationship between locomotor play of dairy calves and their weight gains and energy intakes around weaning. Animal : an international journal of animal bioscience. 2015 Jun;9(6):1038-44.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/25672990/
+  - DOI: https://doi.org/10.1017/S1751731115000063
+- PMID 26196471. Español S, Bordoni M, Martínez M, Camarasa R, Carretero S. Forms of vitality play and symbolic play during the third year of life. Infant behavior & development. 2015 Aug;40:242-51.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/26196471/
+  - DOI: https://doi.org/10.1016/j.infbeh.2015.05.008
+- PMID 26601237. Berghänel A, Schülke O, Ostner J. Locomotor play drives motor skill acquisition at the expense of growth: A life history trade-off. Science advances. 2015 Aug;1(7):e1500451.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/26601237/
+  - DOI: https://doi.org/10.1126/sciadv.1500451
+  - PMC: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4643810/
+- PMID 24486818. Lee Y, Takenaka K, Kanosue K. An understanding of Japanese children's perceptions of fun, barriers, and facilitators of active free play. Journal of child health care : for professionals working with children in the hospital and community. 2015 Sep;19(3):334-44.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/24486818/
+  - DOI: https://doi.org/10.1177/1367493513519294
+- PMID 25997950. Kolehmainen N, Ramsay C, McKee L, Missiuna C, Owen C, Francis J. Participation in Physical Play and Leisure in Children With Motor Impairments: Mixed-Methods Study to Generate Evidence for Developing an Intervention. Physical therapy. 2015 Oct;95(10):1374-86.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/25997950/
+  - DOI: https://doi.org/10.2522/ptj.20140404
+  - PMC: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4595811/
+- PMID 27228032. Quittner AL, Cejas I, Wang NY, Niparko JK, Barker DH. Symbolic Play and Novel Noun Learning in Deaf and Hearing Children: Longitudinal Effects of Access to Sound on Early Precursors of Language. PloS one. 2016;11(5):e0155964.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/27228032/
+  - DOI: https://doi.org/10.1371/journal.pone.0155964
+  - PMC: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4882020/
+- PMID 27392384. Mackintosh KA, Ridley K, Stratton G, Ridgers ND. Energy Cost of Free-Play Activities in 10- to 11-Year-Old Children. Journal of physical activity & health. 2016 Jun;13(6 Suppl 1):S71-4.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/27392384/
+  - DOI: https://doi.org/10.1123/jpah.2015-0709
+- PMID 27124401. Cordoni G, Nicotra V, Palagi E. Unveiling the "secret" of play in dogs (Canis lupus familiaris): Asymmetry and signals. Journal of comparative psychology (Washington, D.C. : 1983). 2016 Aug;130(3):278-87.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/27124401/
+  - DOI: https://doi.org/10.1037/com0000035
+- PMID 27590788. Wolfenden L, Wiggers J, Morgan P, Razak LA, Jones J, Finch M, Sutherland R, Lecathelinais C, Gillham K, Yoong SL. A randomised controlled trial of multiple periods of outdoor free-play to increase moderate-to-vigorous physical activity among 3 to 6 year old children attending childcare: study protocol. BMC public health. 2016 Sep 2;16(1):926.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/27590788/
+  - DOI: https://doi.org/10.1186/s12889-016-3604-x
+  - PMC: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5010687/
+- PMID 26860698. Carsley S, Liang LY, Chen Y, Parkin P, Maguire J, Birken CS, TARGet Kids! Collaboration. The impact of daycare attendance on outdoor free play in young children. Journal of public health (Oxford, England). 2017 Mar 1;39(1):145-152.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/26860698/
+  - DOI: https://doi.org/10.1093/pubmed/fdw006
+- PMID 28333526. Sim ZL, Xu F. Learning higher-order generalizations through free play: Evidence from 2- and 3-year-old children. Developmental psychology. 2017 Apr;53(4):642-651.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/28333526/
+  - DOI: https://doi.org/10.1037/dev0000278
+- PMID 28895904. Jones MA. Effect of Sex and Body Mass Index on Children's Physical Activity Intensity during Free Play at an Indoor Soft Play Center: An Exploratory Study. International journal of environmental research and public health. 2017 Sep 12;14(9).
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/28895904/
+  - DOI: https://doi.org/10.3390/ijerph14091052
+  - PMC: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5615589/
+- PMID 30169163. Whitebread D. Free play and children's mental health. The Lancet. Child & adolescent health. 2017 Nov;1(3):167-169.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/30169163/
+  - DOI: https://doi.org/10.1016/S2352-4642(17)30092-5
+- PMID 28638991. Palagi E, Scopa C. Integrating Tinbergen's inquiries: Mimicry and play in humans and other social mammals. Learning & behavior. 2017 Dec;45(4):378-389.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/28638991/
+  - DOI: https://doi.org/10.3758/s13420-017-0278-x
+- PMID 29513696. Cordoni G, Norscia I, Bobbio M, Palagi E. Differences in play can illuminate differences in affiliation: A comparative study on chimpanzees and gorillas. PloS one. 2018;13(3):e0193096.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/29513696/
+  - DOI: https://doi.org/10.1371/journal.pone.0193096
+  - PMC: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5841745/
+- PMID 30662491. Frank ML, Flynn A, Farnell GS, Barkley JE. The differences in physical activity levels in preschool children during free play recess and structured play recess. Journal of exercise science and fitness. 2018 Apr;16(1):37-42.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/30662491/
+  - DOI: https://doi.org/10.1016/j.jesf.2018.03.001
+  - PMC: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6323159/
+- PMID 29615061. Razak LA, Yoong SL, Wiggers J, Morgan PJ, Jones J, Finch M, Sutherland R, Lecathelnais C, Gillham K, Clinton-McHarg T, Wolfenden L. Impact of scheduling multiple outdoor free-play periods in childcare on child moderate-to-vigorous physical activity: a cluster randomised trial. The international journal of behavioral nutrition and physical activity. 2018 Apr 4;15(1):34.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/29615061/
+  - DOI: https://doi.org/10.1186/s12966-018-0665-5
+  - PMC: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5883422/
+- PMID 28842293. Sharp JR, Maguire JL, Carsley S, Abdullah K, Chen Y, Perrin EM, Parkin PC, Birken CS, TARGet Kids! Collaboration. Temperament Is Associated With Outdoor Free Play in Young Children: A TARGet Kids! Study. Academic pediatrics. 2018 May-Jun;18(4):445-451.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/28842293/
+  - DOI: https://doi.org/10.1016/j.acap.2017.08.006
+- PMID 29170936. Chang YC, Shih W, Landa R, Kaiser A, Kasari C. Symbolic Play in School-Aged Minimally Verbal Children with Autism Spectrum Disorder. Journal of autism and developmental disorders. 2018 May;48(5):1436-1445.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/29170936/
+  - DOI: https://doi.org/10.1007/s10803-017-3388-6
+- PMID 29090595. Lee GT, Feng H, Xu S, Jin SJ. Increasing "Object-Substitution" Symbolic Play in Young Children With Autism Spectrum Disorders. Behavior modification. 2019 Jan;43(1):82-114.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/29090595/
+  - DOI: https://doi.org/10.1177/0145445517739276
+- PMID 30715926. Thiemann-Bourque K, Johnson LK, Brady NC. Similarities in Functional Play and Differences in Symbolic Play of Children With Autism Spectrum Disorder. American journal on intellectual and developmental disabilities. 2019 Jan;124(1):77-91.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/30715926/
+  - DOI: https://doi.org/10.1352/1944-7558-124.1.77
+  - PMC: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6748042/
+- PMID 31192736. Kusumawardani LH, Mulyono S, Fitriyani P. Parental Knowledge Influenced the Effectiveness of Therapeutic Sociodramatic Play on Diarrheal Preventive Behavior in School-Age Children. Comprehensive child and adolescent nursing. 2019;42(sup1):122-134.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/31192736/
+  - DOI: https://doi.org/10.1080/24694193.2019.1578433
+- PMID 29696434. Normand S, Soucisse MM, Melançon MPV, Schneider BH, Lee MD, Maisonneuve MF. Observed Free-Play Patterns of Children with ADHD and Their Real-Life Friends. Journal of abnormal child psychology. 2019 Feb;47(2):259-271.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/29696434/
+  - DOI: https://doi.org/10.1007/s10802-018-0437-3
+- PMID 29806712. Quinn S, Kidd E. Symbolic play promotes non-verbal communicative exchange in infant-caregiver dyads. The British journal of developmental psychology. 2019 Mar;37(1):33-50.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/29806712/
+  - DOI: https://doi.org/10.1111/bjdp.12251
+- PMID 29999385. Palagi E, Norscia I, Pressi S, Cordoni G. Facial mimicry and play: A comparative study in chimpanzees and gorillas. Emotion (Washington, D.C.). 2019 Jun;19(4):665-681.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/29999385/
+  - DOI: https://doi.org/10.1037/emo0000476
+- PMID 29076396. Halfon S, Bulut P. Mentalization and the growth of symbolic play and affect regulation in psychodynamic therapy for children with behavioral problems. Psychotherapy research : journal of the Society for Psychotherapy Research. 2019 Jul;29(5):666-678.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/29076396/
+  - DOI: https://doi.org/10.1080/10503307.2017.1393577
+- PMID 29969924. Bhagat D, Fagnano M, Halterman JS, Reznik M. Asthma symptoms, interactive physical play and behavioral and academic outcomes in urban children with persistent asthma. The Journal of asthma : official journal of the Association for the Care of Asthma. 2019 Jul;56(7):711-718.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/29969924/
+  - DOI: https://doi.org/10.1080/02770903.2018.1488978
+  - PMC: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6438770/
+- PMID 31380337. Tortella P, Haga M, Ingebrigtsen JE, Fumagalli GF, Sigmundsson H. Comparing Free Play and Partly Structured Play in 4-5-Years-Old Children in an Outdoor Playground. Frontiers in public health. 2019;7:197.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/31380337/
+  - DOI: https://doi.org/10.3389/fpubh.2019.00197
+  - PMC: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6646727/
+- PMID 31267282. Lee GT, Xu S, Guo S, Gilic L, Pu Y, Xu J. Teaching "Imaginary Objects" Symbolic Play to Young Children with Autism. Journal of autism and developmental disorders. 2019 Oct;49(10):4109-4122.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/31267282/
+  - DOI: https://doi.org/10.1007/s10803-019-04123-9
+- PMID 30667247. Halfon S, Yılmaz M, Çavdar A. Mentalization, session-to-session negative emotion expression, symbolic play, and affect regulation in psychodynamic child psychotherapy. Psychotherapy (Chicago, Ill.). 2019 Dec;56(4):555-567.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/30667247/
+  - DOI: https://doi.org/10.1037/pst0000201
+- PMID 32749041. Giovanelli C, Di Dio C, Lombardi E, Tagini A, Meins E, Marchetti A, Carli L. Exploring the relation between maternal mind-mindedness and children's symbolic play: A longitudinal study from 6 to 18 months. Infancy : the official journal of the International Society on Infant Studies. 2020 Jan;25(1):67-83.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/32749041/
+  - DOI: https://doi.org/10.1111/infa.12317
+- PMID 31759611. Größbacher V, Bučková K, Lawrence AB, Špinka M, Winckler C. Discriminating spontaneous locomotor play of dairy calves using accelerometers. Journal of dairy science. 2020 Feb;103(2):1866-1873.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/31759611/
+  - DOI: https://doi.org/10.3168/jds.2019-17005
+- PMID 31469346. Tsuda E, Goodway JD, Famelia R, Brian A. Relationship Between Fundamental Motor Skill Competence, Perceived Physical Competence and Free-Play Physical Activity in Children. Research quarterly for exercise and sport. 2020 Mar;91(1):55-63.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/31469346/
+  - DOI: https://doi.org/10.1080/02701367.2019.1646851
+- PMID 32156560. Maglieri V, Bigozzi F, Riccobono MG, Palagi E. Levelling playing field: synchronization and rapid facial mimicry in dog-horse play. Behavioural processes. 2020 May;174:104104.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/32156560/
+  - DOI: https://doi.org/10.1016/j.beproc.2020.104104
+- PMID 32793064. Sagastui J, Herrán E, Anguera MT. A Systematic Observation of Early Childhood Educators Accompanying Young Children's Free Play at Emmi Pikler Nursery School: Instrumental Behaviors and Their Relational Value. Frontiers in psychology. 2020;11:1731.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/32793064/
+  - DOI: https://doi.org/10.3389/fpsyg.2020.01731
+  - PMC: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7394217/
+- PMID 32643385. Shire SY, Shih W, Bracaglia S, Kodjoe M, Kasari C. Peer engagement in toddlers with autism: Community implementation of dyadic and individual Joint Attention, Symbolic Play, Engagement, and Regulation intervention. Autism : the international journal of research and practice. 2020 Nov;24(8):2142-2152.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/32643385/
+  - DOI: https://doi.org/10.1177/1362361320935689
+  - PMC: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9467434/
+- PMID 33027107. Joginder Singh S, Gan B, Chu SY. Association Between Symbolic Play and Language: A Comparison Between Typically Developing Children and Children with Down Syndrome. Journal of developmental and behavioral pediatrics : JDBP. 2021 Feb-Mar 01;42(2):146-151.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/33027107/
+  - DOI: https://doi.org/10.1097/DBP.0000000000000873
+- PMID 33659762. Ladwig MA, Sciamanna CN, Rovniak LS, Conroy DE, Gottschall JS, Silvis ML, Smyth JM, Wang M, Auer BJ. Comparative effectiveness of an adult social physical play versus traditional group exercise program for adherence and fitness: Protocol for a randomized-controlled trial. Contemporary clinical trials communications. 2021 Mar;21:100736.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/33659762/
+  - DOI: https://doi.org/10.1016/j.conctc.2021.100736
+  - PMC: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7896146/
+- PMID 33513433. Gallo A, Caselli M, Norscia I, Palagi E. Let's unite in play! Play modality and group membership in wild geladas. Behavioural processes. 2021 Mar;184:104338.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/33513433/
+  - DOI: https://doi.org/10.1016/j.beproc.2021.104338
+- PMID 33538095. Kalarchian MA, Hammer J, Kapuścińska A. Fostering Innovation in Prevention and Treatment of Obesity in Youth: Digitally Mediated Physical Play as an Exemplar. Obesity (Silver Spring, Md.). 2021 Mar;29(3):475-477.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/33538095/
+  - DOI: https://doi.org/10.1002/oby.23113
+- PMID 34072856. Hasanen E, Koivukoski H, Kortelainen L, Vehmas H, Sääkslahti A. Sociodemographic Correlates of Parental Co-Participation in Digital Media Use and Physical Play of Preschool-Age Children. International journal of environmental research and public health. 2021 May 31;18(11).
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/34072856/
+  - DOI: https://doi.org/10.3390/ijerph18115903
+  - PMC: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8198474/
+- PMID 34196394. Gleason TR, Tarsha MS, Kurth AM, Narvaez D. Opportunities for free play and young children's autonomic regulation. Developmental psychobiology. 2021 Sep;63(6):e22134.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/34196394/
+  - DOI: https://doi.org/10.1002/dev.22134
+- PMID 34572233. González-Sala F, Gómez-Marí I, Tárraga-Mínguez R, Vicente-Carvajal A, Pastor-Cerezuela G. Symbolic Play among Children with Autism Spectrum Disorder: A Scoping Review. Children (Basel, Switzerland). 2021 Sep 12;8(9).
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/34572233/
+  - DOI: https://doi.org/10.3390/children8090801
+  - PMC: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8470741/
+- PMID 36090136. Nolfo AP, Casetta G, Palagi E. Visual communication in social play of a hierarchical carnivore species: the case of wild spotted hyenas. Current zoology. 2022 Aug;68(4):411-422.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/36090136/
+  - DOI: https://doi.org/10.1093/cz/zoab076
+  - PMC: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9450175/
+- PMID 33686689. Malloy C. Does peer group membership relate to sociodramatic play engagement? A social ethological approach. International journal of psychology : Journal international de psychologie. 2021 Oct;56(5):716-720.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/33686689/
+  - DOI: https://doi.org/10.1002/ijop.12752
+- PMID 32126179. Lee GT, Qu K, Hu X, Jin N, Huang J. Arranging play activities with missing items to increase object-substitution symbolic play in children with autism spectrum disorder. Disability and rehabilitation. 2021 Nov;43(22):3199-3211.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/32126179/
+  - DOI: https://doi.org/10.1080/09638288.2020.1734107
+- PMID 34120410. Sidera F, Lillard AS, Amadó A, Caparrós B, Rostan C, Serrat E. Pretending emotions in the early years: The role of language and symbolic play. Infancy : the official journal of the International Society on Infant Studies. 2021 Nov;26(6):920-931.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/34120410/
+  - DOI: https://doi.org/10.1111/infa.12414
+- PMID 34297890. Creaghe N, Quinn S, Kidd E. Symbolic play provides a fertile context for language development. Infancy : the official journal of the International Society on Infant Studies. 2021 Nov;26(6):980-1010.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/34297890/
+  - DOI: https://doi.org/10.1111/infa.12422
+- PMID 34881295. Raja Vora J, Helmi A, Zhan C, Olivares E, Vu T, Wilkey M, Noregaard S, Fitter NT, Logan SW. Influence of a Socially Assistive Robot on Physical Activity, Social Play Behavior, and Toy-Use Behaviors of Children in a Free Play Environment: A Within-Subjects Study. Frontiers in robotics and AI. 2021;8:768642.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/34881295/
+  - DOI: https://doi.org/10.3389/frobt.2021.768642
+  - PMC: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8645936/
+- PMID 34912279. Lin X, Liao Y, Xue M, Colliver Y. Most Chinese Preschool Teachers Value Guided Play Over Free Play: Latent Profiles and Associated Predictors. Frontiers in psychology. 2021;12:780367.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/34912279/
+  - DOI: https://doi.org/10.3389/fpsyg.2021.780367
+  - PMC: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8666544/
+- PMID 33978958. Lira P, Moretti C, Guimarães D, Resende B. Group cohesiveness in children free-play activity: A social network analysis. International journal of psychology : Journal international de psychologie. 2021 Dec;56(6):941-950.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/33978958/
+  - DOI: https://doi.org/10.1002/ijop.12777
+- PMID 34938243. Veresov N, Veraksa A, Gavrilova M, Sukhikh V. Do Children Need Adult Support During Sociodramatic Play to Develop Executive Functions? Experimental Evidence. Frontiers in psychology. 2021;12:779023.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/34938243/
+  - DOI: https://doi.org/10.3389/fpsyg.2021.779023
+  - PMC: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8685249/
+- PMID 36458151. Zhao YV, Gibson JL. Solitary symbolic play, object substitution and peer role play skills at age 3 predict different aspects of age 7 structural language abilities in a matched sample of autistic and non-autistic children. Autism & developmental language impairments. 2022 Jan-Dec;7:23969415211063822.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/36458151/
+  - DOI: https://doi.org/10.1177/23969415211063822
+  - PMC: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9706065/
+- PMID 36974148. Maglieri V, Zanoli A, Mastrandrea F, Palagi E. Don't stop me now, I'm having such a good time! Czechoslovakian wolfdogs renovate the motivation to play with a bow. Current zoology. 2023 Feb;69(1):50-58.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/36974148/
+  - DOI: https://doi.org/10.1093/cz/zoac013
+  - PMC: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10039175/
+- PMID 35529563. Köhler-Dauner F, Roder E, Gulde M, Mayer I, Fegert JM, Ziegenhain U, Waller C. Maternal Sensitivity Modulates Child's Parasympathetic Mode and Buffers Sympathetic Activity in a Free Play Situation. Frontiers in psychology. 2022;13:868848.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/35529563/
+  - DOI: https://doi.org/10.3389/fpsyg.2022.868848
+  - PMC: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9068013/
+- PMID 34978932. Palmer KK, Farquhar JM, Chinn KM, Robinson LE. Are Gross Motor Skill Interventions an Equitable Replacement for Outdoor Free Play Regarding Children's Physical Activity? American journal of health promotion : AJHP. 2022 May;36(4):643-650.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/34978932/
+  - DOI: https://doi.org/10.1177/08901171211063261
+  - PMC: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10428667/
+- PMID 35805311. Tortella P, Haga M, Lorås H, Fumagalli GF, Sigmundsson H. Effects of Free Play and Partly Structured Playground Activity on Motor Competence in Preschool Children: A Pragmatic Comparison Trial. International journal of environmental research and public health. 2022 Jun 22;19(13).
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/35805311/
+  - DOI: https://doi.org/10.3390/ijerph19137652
+  - PMC: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9265359/
+- PMID 35780673. Longobardi E, Spataro P, Calabrò M. Maternal mind-mindedness and communicative functions in free-play and mealtime contexts: Stability, continuity and relations with child language at 16 months. Journal of child language. 2022 Jul;49(4):635-660.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/35780673/
+  - DOI: https://doi.org/10.1017/S0305000920000835
+- PMID 36382076. Binns AV, Casenhiser DM, Shanker SG, Cardy JO. Autistic preschoolers' engagement and language use in gross motor versus symbolic play settings. Autism & developmental language impairments. 2022 Jan-Dec;7:23969415221115045.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/36382076/
+  - DOI: https://doi.org/10.1177/23969415221115045
+  - PMC: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9620676/
+- PMID 36126662. Davila-Ross M, Palagi E. Laughter, play faces and mimicry in animals: evolution and social functions. Philosophical transactions of the Royal Society of London. Series B, Biological sciences. 2022 Nov 7;377(1863):20210177.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/36126662/
+  - DOI: https://doi.org/10.1098/rstb.2021.0177
+  - PMC: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9489294/
+- PMID 36612676. Li S, Jiang Q, Deng C. The Development and Validation of an Outdoor Free Play Scale for Preschool Children. International journal of environmental research and public health. 2022 Dec 26;20(1).
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/36612676/
+  - DOI: https://doi.org/10.3390/ijerph20010350
+  - PMC: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9819024/
+- PMID 36534228. Gemmell E, Ramsden R, Brussoni M, Brauer M. Influence of Neighborhood Built Environments on the Outdoor Free Play of Young Children: a Systematic, Mixed-Studies Review and Thematic Synthesis. Journal of urban health : bulletin of the New York Academy of Medicine. 2023 Feb;100(1):118-150.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/36534228/
+  - DOI: https://doi.org/10.1007/s11524-022-00696-6
+  - PMC: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9762660/
+- PMID 36879230. Chang X, Sun L, Li R. Application of symbolic play test in identification of autism spectrum disorder without global developmental delay and developmental language disorder. BMC psychiatry. 2023 Mar 6;23(1):138.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/36879230/
+  - DOI: https://doi.org/10.1186/s12888-023-04647-6
+  - PMC: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9990336/
+- PMID 37521069. Bailly-Caumette E, Bertelsen M, Jensen MB. Social and locomotor play behavior of dairy calves kept with the dam either full time or half time in straw-bedded pens. JDS communications. 2023 Jul;4(4):278-283.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/37521069/
+  - DOI: https://doi.org/10.3168/jdsc.2022-0337
+  - PMC: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10382811/
+- PMID 36931414. Palagi E. Adult play and the evolution of tolerant and cooperative societies. Neuroscience and biobehavioral reviews. 2023 May;148:105124.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/36931414/
+  - DOI: https://doi.org/10.1016/j.neubiorev.2023.105124
+- PMID 39816871. Krijnen LJG, Verhoeven M, van Baar AL. Observing mother-child interaction in a free-play vs. a structured task context and its relationship with preterm and term born toddlers' psychosocial outcomes. Frontiers in child and adolescent psychiatry. 2023;2:1176560.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/39816871/
+  - DOI: https://doi.org/10.3389/frcha.2023.1176560
+  - PMC: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11731966/
+- PMID 37151032. Yuan A, Sabatos-DeVito M, Bey AL, Major S, Carpenter KL, Franz L, Howard J, Vermeer S, Simmons R, Troy J, Dawson G. Automated movement tracking of young autistic children during free play is correlated with clinical features associated with autism. Autism : the international journal of research and practice. 2023 Nov;27(8):2530-2541.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/37151032/
+  - DOI: https://doi.org/10.1177/13623613231169546
+- PMID 38013137. Whitehead NN, Kelly SA, Demes JS, Schwartz NE, Garland T. Locomotor play behavior evolves by random genetic drift but not as a correlated response to selective breeding for high voluntary wheel-running behavior. Behavioural processes. 2023 Nov;213:104973.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/38013137/
+  - DOI: https://doi.org/10.1016/j.beproc.2023.104973
+- PMID 38352241. Aliyas Z, Collins PA, Sylvestre MP, Frohlich KL. Investigating social inequalities in children's independent mobility, active transportation and outdoor free play in two Canadian cities. Preventive medicine reports. 2024 Mar;39:102642.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/38352241/
+  - DOI: https://doi.org/10.1016/j.pmedr.2024.102642
+  - PMC: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10861842/
+- PMID 38738347. Samuelsson R. Navigating proxy failures in education: Learning from human and animal play. The Behavioral and brain sciences. 2024 May 13;47:e84.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/38738347/
+  - DOI: https://doi.org/10.1017/S0140525X23002972
+- PMID 39047661. Engelstad AM, Joffe-Nelson L, Hurewitz SR, Pawlowski KG, Baumer NT. The JASPER (Joint Attention, Symbolic Play, Engagement and Regulation) Intervention in Down Syndrome: A pilot study. Research in developmental disabilities. 2024 Sep;152:104796.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/39047661/
+  - DOI: https://doi.org/10.1016/j.ridd.2024.104796
+- PMID 39543492. Liu Q, Ma Z, Jin Y, He R, Su X, Chen J, Yin T, Cheng J, Guo Y, Li X, Liu J. Prediction for children with autism spectrum disorder based on digital behavioral features during free play. BMC psychiatry. 2024 Nov 14;24(1):799.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/39543492/
+  - DOI: https://doi.org/10.1186/s12888-024-06129-9
+  - PMC: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11566418/
+- PMID 39627349. Duan G, Wang Y, Hou H, Li T. Effect of cognitive-behavioral therapy-based physical play intervention on empathic ability of children with intellectual disabilities. Scientific reports. 2024 Dec 4;14(1):30171.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/39627349/
+  - DOI: https://doi.org/10.1038/s41598-024-80066-1
+  - PMC: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11615206/
+- PMID 39579444. Golmakani S, Kaplan BE, Adolph KE, Ossmy O. Children plan manual actions similarly in structured tasks and in free play. Journal of experimental child psychology. 2025 Feb;250:106124.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/39579444/
+  - DOI: https://doi.org/10.1016/j.jecp.2024.106124
+  - PMC: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13071298/
+- PMID 40426773. Biino V, Pesce C, Martins C. Motor Skill Development at Preschool Age in Girls and Boys: The Role of Outdoor Free Play. Children (Basel, Switzerland). 2025 May 2;12(5).
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/40426773/
+  - DOI: https://doi.org/10.3390/children12050594
+  - PMC: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12109917/
+- PMID 40299152. Francesconi M, Galotti A, Ludmann K, Palagi E. Late bloomers in play: social isolation and playful skills in an adult bonobo. Primates; journal of primatology. 2025 Jul;66(4):335-341.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/40299152/
+  - DOI: https://doi.org/10.1007/s10329-025-01190-8
+- PMID 41178153. Kramer-Kostecka EN, Grace SM, Wagner BE, Friend S, Beaudette J, Barr-Anderson DJ, Fulkerson JA. From Free Play to Farm Chores: Using the Youth Compendium to Characterize Physical Activity Behaviors Among Rural Children. Health promotion practice. 2025 Nov;26(6):1081-1092.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/41178153/
+  - DOI: https://doi.org/10.1177/15248399241302060
+  - PMC: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13231992/
+- PMID 41240869. Pirie W, Duncan S, Gibbons A, Jones R, Stewart T, Harris N. Feasibility and potential efficacy of Movement-Active-Physical-Play (M.A.P.P) physical activity program in New Zealand's early childhood education centres: A pilot cluster-randomised controlled trial. Australian and New Zealand journal of public health. 2025 Dec;49(6):100286.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/41240869/
+  - DOI: https://doi.org/10.1016/j.anzjph.2025.100286
+- PMID 41947810. Feng M, Zhou S, Hou Y, Song X. The impact of physical play-based games on executive functions and social behaviors in children with autism spectrum disorder: a systematic review and meta-analysis. Frontiers in psychiatry. 2026;17:1782760.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/41947810/
+  - DOI: https://doi.org/10.3389/fpsyt.2026.1782760
+  - PMC: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13051336/
+- PMID 42193618. Jeon HJ, Goh EK. Physiological Regulation in Young Children During Parent-Child Free Play: Attachment-Related Differences and RMSSD Synchrony. Behavioral sciences (Basel, Switzerland). 2026 May 9;16(5).
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/42193618/
+  - DOI: https://doi.org/10.3390/bs16050739
+  - PMC: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13203077/
+- PMID 42133377. Eisen S, Jirout JJ. Digital and physical play contexts influence mother-child spatial language and maternal questions. Developmental psychology. 2026 Aug;62(8):1541-1555.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/42133377/
+  - DOI: https://doi.org/10.1037/dev0002179
+- PMID 42712582. Sherman S, Havron N. Toddlers' symbolic play in dyadic mother-child and triadic mother-child-older-sibling interactions. Frontiers in psychology. 2026;17:1858906.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/42712582/
+  - DOI: https://doi.org/10.3389/fpsyg.2026.1858906
+  - PMC: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13549927/
+- PMID 42697872. Albino V, Lopes P. [Reflections on Free Play, Boredom, and Frustration in Child Development]. Acta medica portuguesa. 2026 Sep 1;39(9):578.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/42697872/
+  - DOI: https://doi.org/10.20344/amp.25122
+- PMID 43053581. Heng WX, Azhari A. Neural Signatures of Breastfeeding: Maternal Prefrontal Cortex Activation Differentiates Breastfeeding from Mother-Child Free Play. Breastfeeding medicine : the official journal of the Academy of Breastfeeding Medicine. 2026 Nov 18:15568253261509787.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/43053581/
+  - DOI: https://doi.org/10.1177/15568253261509787
+- PMID 43122315. Nardozza O, Positano MT, Lucarelli D, D'Andrea A, Bovolon L, La Licata S, Perfetto M, Persico ME, Berchicci M, Fasolo M, Marzetti L, Spinelli M. Mother and Child Brain-To-Behavior Associations During Cooperative Problem Solving and Free Play Conditions: An Exploratory Hyperscanning Study. Psychophysiology. 2026 Dec;63(12).
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/43122315/
+  - DOI: https://doi.org/10.1111/psyp.70470
+- PMID 16795162. Hart BM, Reynolds NJ, Baer DM, Brawley ER, Harris FR. Effect of contingent and non-contingent social reinforcement on the cooperative play of a preschool child. Journal of applied behavior analysis. 1968 Spring;1(1):73-6.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/16795162/
+  - DOI: https://doi.org/10.1901/jaba.1968.1-73
+  - PMC: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC1310977/
+- PMID 16795174. Buell J. Collateral social development accompanying reinforcement of outdoor play in a preschool child. Journal of applied behavior analysis. 1968 Summer;1(2):167-73.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/16795174/
+  - DOI: https://doi.org/10.1901/jaba.1968.1-167
+  - PMC: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC1310994/
+- PMID 16795310. Nordquist VM. A method for recording verbal behavior in free-play settings. Journal of applied behavior analysis. 1971 Winter;4(4):327-31.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/16795310/
+  - DOI: https://doi.org/10.1901/jaba.1971.4-327
+  - PMC: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC1310711/
+- PMID 16795292. Salzberg BH, Wheeler AJ, Devar LT, Hopkins BL. The effect of intermittent feedback and intermittent contingent access to play on printing of kindergarten children. Journal of applied behavior analysis. 1971 Fall;4(3):163-71.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/16795292/
+  - DOI: https://doi.org/10.1901/jaba.1971.4-163
+  - PMC: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC1310688/
+- PMID 16795441. Quilitch HR, Risley TR. The effects of play materials on social play. Journal of applied behavior analysis. 1973 Winter;6(4):573-8.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/16795441/
+  - DOI: https://doi.org/10.1901/jaba.1973.6-573
+  - PMC: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC1310875/
+- PMID 4443320. Koegel RL, Firestone PB, Kramme KW, Dunlap G. Increasing spontaneous play by suppressing self-stimulation in autistic children. Journal of applied behavior analysis. 1974 Winter;7(4):521-8.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/4443320/
+  - DOI: https://doi.org/10.1901/jaba.1974.7-521
+  - PMC: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC1311666/
+- PMID 1254543. Rowbury TG, Baer AM, Baer DM. Interactions between teacher guidance and contingent access to play in developing preacademic skills of deviant preschool children. Journal of applied behavior analysis. 1976 Spring;9(1):85-104.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/1254543/
+  - DOI: https://doi.org/10.1901/jaba.1976.9-85
+  - PMC: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC1311899/
+- PMID 7364699. Wahler RG, Fox JJ. Solitary toy play and time out: a family treatment package for children with aggressive and oppositional behavior. Journal of applied behavior analysis. 1980 Spring;13(1):23-39.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/7364699/
+  - DOI: https://doi.org/10.1901/jaba.1980.13-23
+  - PMC: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC1308103/
+- PMID 6643326. Spangler PF, Marshall AM. The unit play manager as facilitator of purposeful activities among institutionalized profoundly and severely retarded boys. Journal of applied behavior analysis. 1983 Fall;16(3):345-9.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/6643326/
+  - DOI: https://doi.org/10.1901/jaba.1983.16-345
+  - PMC: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC1307892/
+- PMID 4019349. Haring TG. Teaching between-class generalization of toy play behavior to handicapped children. Journal of applied behavior analysis. 1985 Summer;18(2):127-39.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/4019349/
+  - DOI: https://doi.org/10.1901/jaba.1985.18-127
+  - PMC: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC1308000/
+- PMID 3801906. Meaney MJ, McEwen BS. Testosterone implants into the amygdala during the neonatal period masculinize the social play of juvenile female rats. Brain research. 1986 Nov 29;398(2):324-8.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/3801906/
+  - DOI: https://doi.org/10.1016/0006-8993(86)91492-7
+- PMID 3583963. Singh NN, Millichamp CJ. Independent and social play among profoundly mentally retarded adults: training, maintenance, generalization, and long-term follow-up. Journal of applied behavior analysis. 1987 Spring;20(1):23-34.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/3583963/
+  - DOI: https://doi.org/10.1901/jaba.1987.20-23
+  - PMC: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC1285949/
+- PMID 1634432. Stahmer AC, Schreibman L. Teaching children with autism appropriate play in unsupervised environments using a self-management treatment package. Journal of applied behavior analysis. 1992 Summer;25(2):447-59.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/1634432/
+  - DOI: https://doi.org/10.1901/jaba.1992.25-447
+  - PMC: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC1279723/
+- PMID 16795847. Lalli JS, Zanolli K, Wohn T. Using extinction to promote response variability in toy play. Journal of applied behavior analysis. 1994 Winter;27(4):735-6.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/16795847/
+  - DOI: https://doi.org/10.1901/jaba.1994.27-735
+  - PMC: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC1297859/
+- PMID 9891404. Kahng S, Iwata BA. Play versus alone conditions as controls during functional analyses of self-injurious escape behavior. Journal of applied behavior analysis. 1998 Winter;31(4):669-72.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/9891404/
+  - DOI: https://doi.org/10.1901/jaba.1998.31-669
+  - PMC: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC1284158/
+- PMID 10212052. Pletnikov MV, Rubin SA, Vasudevan K, Moran TH, Carbone KM. Developmental brain injury associated with abnormal play behavior in neonatally Borna disease virus-infected Lewis rats: a model of autism. Behavioural brain research. 1999 Apr;100(1-2):43-50.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/10212052/
+  - DOI: https://doi.org/10.1016/s0166-4328(98)00111-9
+- PMID 11421315. Ducharme JM, Rushford N. Proximal and distal effects of play on child compliance with a brain-injured parent. Journal of applied behavior analysis. 2001 Summer;34(2):221-4.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/11421315/
+  - DOI: https://doi.org/10.1901/jaba.2001.34-221
+  - PMC: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC1284315/
+- PMID 12102136. Hoch H, McComas JJ, Johnson L, Faranda N, Guenther SL. The effects of magnitude and quality of reinforcement on choice responding during play activities. Journal of applied behavior analysis. 2002 Summer;35(2):171-81.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/12102136/
+  - DOI: https://doi.org/10.1901/jaba.2002.35-171
+  - PMC: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC1284373/
+- PMID 14596578. Arntzen E, Halstadtrø AM, Halstadtrø M. Training play behavior in a 5-year-old boy with developmental disabilities. Journal of applied behavior analysis. 2003 Fall;36(3):367-70.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/14596578/
+  - DOI: https://doi.org/10.1901/jaba.2003.36-367
+  - PMC: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC1284451/
+- PMID 15669410. Miltenberger RG, Flessner C, Gatheridge B, Johnson B, Satterlund M, Egemo K. Evaluation of behavioral skills training to prevent gun play in children. Journal of applied behavior analysis. 2004 Winter;37(4):513-6.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/15669410/
+  - DOI: https://doi.org/10.1901/jaba.2004.37-513
+  - PMC: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC1284528/
+- PMID 15154211. Himle MB, Miltenberger RG, Flessner C, Gatheridge B. Teaching safety skills to children to prevent gun play. Journal of applied behavior analysis. 2004 Spring;37(1):1-9.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/15154211/
+  - DOI: https://doi.org/10.1901/jaba.2004.37-1
+  - PMC: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC1284473/
+- PMID 15293638. DiCarlo CE, Reid DH. Increasing pretend toy play of toddlers with disabilities in an inclusive setting. Journal of applied behavior analysis. 2004 Summer;37(2):197-206; quiz 207.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/15293638/
+  - DOI: https://doi.org/10.1901/jaba.2004.37-197
+  - PMC: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC1284494/
+- PMID 15592349. Schneider M, Koch M. Deficient social and play behavior in juvenile and adult rats after neonatal cortical lesion: effects of chronic pubertal cannabinoid treatment. Neuropsychopharmacology : official publication of the American College of Neuropsychopharmacology. 2005 May;30(5):944-57.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/15592349/
+  - DOI: https://doi.org/10.1038/sj.npp.1300634
+- PMID 15919740. Olesen KM, Jessen HM, Auger CJ, Auger AP. Dopaminergic activation of estrogen receptors in neonatal brain alters progestin receptor expression and juvenile social play behavior. Endocrinology. 2005 Sep;146(9):3705-12.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/15919740/
+  - DOI: https://doi.org/10.1210/en.2005-0498
+- PMID 16270848. Miltenberger RG, Gatheridge BJ, Satterlund M, Egemo-Helm KR, Johnson BM, Jostad C, Kelso P, Flessner CA. Teaching safety skills to children to prevent gun play: an evaluation of in situ training. Journal of applied behavior analysis. 2005 Fall;38(3):395-8.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/16270848/
+  - DOI: https://doi.org/10.1901/jaba.2005.130-04
+  - PMC: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC1226173/
+- PMID 16551162. Lewis KP, Barton RA. Amygdala size and hypothalamus size predict social play frequency in nonhuman primates: a comparative analysis using independent contrasts. Journal of comparative psychology (Washington, D.C. : 1983). 2006 Feb;120(1):31-7.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/16551162/
+  - DOI: https://doi.org/10.1037/0735-7036.120.1.31
+- PMID 16488454. Brunelli SA, Nie R, Whipple C, Winiger V, Hofer MA, Zimmerberg B. The effects of selective breeding for infant ultrasonic vocalizations on play behavior in juvenile rats. Physiology & behavior. 2006 Mar 30;87(3):527-36.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/16488454/
+  - DOI: https://doi.org/10.1016/j.physbeh.2005.11.020
+- PMID 18189101. Gross A, Miltenberger R, Knudson P, Bosch A, Breitwieser CB. Preliminary evaluation of a parent training program to prevent gun play. Journal of applied behavior analysis. 2007 Winter;40(4):691-5.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/18189101/
+  - DOI: https://doi.org/10.1901/jaba.2007.691-695
+  - PMC: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2078577/
+- PMID 17624073. Bruzek JL, Thompson RH. Antecedent effects of observing peer play. Journal of applied behavior analysis. 2007 Summer;40(2):327-31.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/17624073/
+  - DOI: https://doi.org/10.1901/jaba.2007.102-06
+  - PMC: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC1885417/
+- PMID 18468285. Jostad CM, Miltenberger RG, Kelso P, Knudson P. Peer tutoring to prevent firearm play acquisition, generalization, and long-term maintenance of safety skills. Journal of applied behavior analysis. 2008 Spring;41(1):117-23.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/18468285/
+  - DOI: https://doi.org/10.1901/jaba.2008.41-117
+  - PMC: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2410201/
+- PMID 18468289. Larue RH Jr, Northup J, Baumeister AA, Hawkins MF, Seale L, Williams T, Ridgway A. An evaluation of stimulant medication on the reinforcing effects of play. Journal of applied behavior analysis. 2008 Spring;41(1):143-7.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/18468289/
+  - DOI: https://doi.org/10.1901/jaba.2008.41-143
+  - PMC: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2410198/
+- PMID 20514199. Lang R, O'Reilly M, Sigafoos J, Lancioni GE, Machalicek W, Rispoli M, White P. Enhancing the effectiveness of a play intervention by abolishing the reinforcing value of stereotypy: a pilot study. Journal of applied behavior analysis. 2009 Winter;42(4):889-94.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/20514199/
+  - DOI: https://doi.org/10.1901/jaba.2009.42-889
+  - PMC: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2791687/
+- PMID 19721728. Hanley GP, Tiger JH, Ingvarsson ET, Cammilleri AP. Influencing preschoolers' free-play activity preferences: an evaluation of satiation and embedded reinforcement. Journal of applied behavior analysis. 2009 Spring;42(1):33-41.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/19721728/
+  - DOI: https://doi.org/10.1901/jaba.2009.42-33
+  - PMC: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2649843/
+- PMID 19500222. Auger AP, Olesen KM. Brain sex differences and the organisation of juvenile social play behaviour. Journal of neuroendocrinology. 2009 Jun;21(6):519-25.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/19500222/
+  - DOI: https://doi.org/10.1111/j.1365-2826.2009.01871.x
+  - PMC: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2739448/
+- PMID 20190915. Luczynski KC, Hanley GP. Do children prefer contingencies? An evaluation of the efficacy of and preference for contingent versus noncontingent social reinforcement during play. Journal of applied behavior analysis. 2009 Fall;42(3):511-25.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/20190915/
+  - DOI: https://doi.org/10.1901/jaba.2009.42-511
+  - PMC: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2741068/
+- PMID 20190925. Reagon KA, Higbee TS. Parent-implemented script fading to promote play-based verbal initiations in children with autism. Journal of applied behavior analysis. 2009 Fall;42(3):659-64.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/20190925/
+  - DOI: https://doi.org/10.1901/jaba.2009.42-659
+  - PMC: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2741063/
+- PMID 20051490. Jessen HM, Kolodkin MH, Bychowski ME, Auger CJ, Auger AP. The nuclear receptor corepressor has organizational effects within the developing amygdala on juvenile social play and anxiety-like behavior. Endocrinology. 2010 Mar;151(3):1212-20.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/20051490/
+  - DOI: https://doi.org/10.1210/en.2009-0594
+  - PMC: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2840691/
+- PMID 21142990. Han DH, Kim YS, Lee YS, Min KJ, Renshaw PF. Changes in cue-induced, prefrontal cortex activity with video-game play. Cyberpsychology, behavior and social networking. 2010 Dec;13(6):655-61.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/21142990/
+  - DOI: https://doi.org/10.1089/cyber.2009.0327
+- PMID 20619265. Auger AP, Jessen HM, Edelmann MN. Epigenetic organization of brain sex differences and juvenile social play behavior. Hormones and behavior. 2011 Mar;59(3):358-63.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/20619265/
+  - DOI: https://doi.org/10.1016/j.yhbeh.2010.06.017
+  - PMC: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3015020/
+- PMID 21328590. Graham KL. Coevolutionary relationship between striatum size and social play in nonhuman primates. American journal of primatology. 2011 Apr;73(4):314-22.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/21328590/
+  - DOI: https://doi.org/10.1002/ajp.20898
+- PMID 24114229. Dupere S, MacDonald RP, Ahearn WH. Using video modeling with substitutable loops to teach varied play to children with autism. Journal of applied behavior analysis. 2013 Fall;46(3):662-8.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/24114229/
+  - DOI: https://doi.org/10.1002/jaba.68
+- PMID 24231261. Mychasiuk R, Hehar H, Farran A, Esser MJ. Mean girls: sex differences in the effects of mild traumatic brain injury on the social dynamics of juvenile rat play behaviour. Behavioural brain research. 2014 Feb 1;259:284-91.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/24231261/
+  - DOI: https://doi.org/10.1016/j.bbr.2013.10.048
+- PMID 24905481. Brodhead MT, Higbee TS, Pollard JS, Akers JS, Gerencser KR. The use of linked activity schedules to teach children with autism to play hide-and-seek. Journal of applied behavior analysis. 2014 Fall;47(3):645-50.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/24905481/
+  - DOI: https://doi.org/10.1002/jaba.145
+- PMID 25800147. Lukas M, Wöhr M. Endogenous vasopressin, innate anxiety, and the emission of pro-social 50-kHz ultrasonic vocalizations during social play behavior in juvenile rats. Psychoneuroendocrinology. 2015 Jun;56:35-44.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/25800147/
+  - DOI: https://doi.org/10.1016/j.psyneuen.2015.03.005
+- PMID 25891090. Groskreutz MP, Peters A, Groskreutz NC, Higbee TS. Increasing play-based commenting in children with autism spectrum disorder using a novel script-frame procedure. Journal of applied behavior analysis. 2015 Summer;48(2):442-7.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/25891090/
+  - DOI: https://doi.org/10.1002/jaba.194
+- PMID 26967530. Hehar H, Ma I, Mychasiuk R. Effects of Metabolic Programming on Juvenile Play Behavior and Gene Expression in the Prefrontal Cortex of Rats. Developmental neuroscience. 2016;38(2):96-104.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/26967530/
+  - DOI: https://doi.org/10.1159/000444015
+- PMID 26990643. Shireman ML, Lerman DC, Hillman CB. Teaching social play skills to adults and children with autism as an approach to building rapport. Journal of applied behavior analysis. 2016 Sep;49(3):512-31.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/26990643/
+  - DOI: https://doi.org/10.1002/jaba.299
+- PMID 27690116. Waddell J, Yang T, Ho E, Wellmann KA, Mooney SM. Prenatal Ethanol Exposure and Whisker Clipping Disrupt Ultrasonic Vocalizations and Play Behavior in Adolescent Rats. Brain sciences. 2016 Sep 28;6(4).
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/27690116/
+  - DOI: https://doi.org/10.3390/brainsci6040043
+  - PMC: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5187557/
+- PMID 28144625. Argue KJ, VanRyzin JW, Falvo DJ, Whitaker AR, Yu SJ, McCarthy MM. Activation of Both CB1 and CB2 Endocannabinoid Receptors Is Critical for Masculinization of the Developing Medial Amygdala and Juvenile Social Play Behavior. eNeuro. 2017 Jan-Feb;4(1).
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/28144625/
+  - DOI: https://doi.org/10.1523/ENEURO.0344-16.2017
+  - PMC: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5272923/
+- PMID 28590943. Bertelsen F, Folloni D, Møller A, Landau AM, Scheel-Krüger J, Winterdahl M. Suppressed play behaviour and decreased oxytocin receptor binding in the amygdala after prenatal exposure to low-dose valproic acid. Behavioural pharmacology. 2017 Sep;28(6):450-457.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/28590943/
+  - DOI: https://doi.org/10.1097/FBP.0000000000000316
+- PMID 29424020. Reppucci CJ, Gergely CK, Veenema AH. Activation patterns of vasopressinergic and oxytocinergic brain regions following social play exposure in juvenile male and female rats. Journal of neuroendocrinology. 2018 Feb 9.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/29424020/
+  - DOI: https://doi.org/10.1111/jne.12582
+  - PMC: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6085164/
+- PMID 29761491. Akers JS, Higbee TS, Gerencser KR, Pellegrino AJ. An evaluation of group activity schedules to promote social play in children with autism. Journal of applied behavior analysis. 2018 Jul;51(3):553-570.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/29761491/
+  - DOI: https://doi.org/10.1002/jaba.474
+- PMID 30006926. Najdowski AC, St Clair M, Fullen JA, Child A, Persicke A, Tarbox J. Teaching children with autism to identify and respond appropriately to the preferences of others during play. Journal of applied behavior analysis. 2018 Oct;51(4):890-898.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/30006926/
+  - DOI: https://doi.org/10.1002/jaba.494
+- PMID 31493430. Alugubelly N, Mohammad AN, Edelmann MJ, Nanduri B, Sayed M, Park JW, Carr RL. Proteomic and transcriptional profiling of rat amygdala following social play. Behavioural brain research. 2019 Dec 30;376:112210.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/31493430/
+  - DOI: https://doi.org/10.1016/j.bbr.2019.112210
+  - PMC: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6783381/
+- PMID 31378940. Ezzeddine EW, DeBar RM, Reeve SA, Townsend DB. Using video modeling to teach play comments to dyads with ASD. Journal of applied behavior analysis. 2020 Apr;53(2):767-781.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/31378940/
+  - DOI: https://doi.org/10.1002/jaba.621
+- PMID 32406094. Pisman MD, Luczynski KC. Caregivers can implement play-based instruction without disrupting child preference. Journal of applied behavior analysis. 2020 Jul;53(3):1702-1725.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/32406094/
+  - DOI: https://doi.org/10.1002/jaba.705
+- PMID 32388931. Zhao C, Chang L, Auger AP, Gammie SC, Riters LV. Mu opioid receptors in the medial preoptic area govern social play behavior in adolescent male rats. Genes, brain, and behavior. 2020 Sep;19(7):e12662.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/32388931/
+  - DOI: https://doi.org/10.1111/gbb.12662
+  - PMC: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7643862/
+- PMID 32436294. Mendres-Smith AE, Borrero JC, Castillo MI, Davis BJ, Becraft JL, Hussey-Gardner B. Tummy time without the tears: The impact of parent positioning and play. Journal of applied behavior analysis. 2020 Sep;53(4):2090-2107.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/32436294/
+  - DOI: https://doi.org/10.1002/jaba.715
+- PMID 32657503. Concha-Miranda M, Hartmann K, Reinhold A, Brecht M, Sanguinetti-Scheck JI. Play, but not observing play, engages rat medial prefrontal cortex. The European journal of neuroscience. 2020 Nov;52(9):4127-4138.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/32657503/
+  - DOI: https://doi.org/10.1111/ejn.14908
+- PMID 33235248. Kaplan G. Play behaviour, not tool using, relates to brain mass in a sample of birds. Scientific reports. 2020 Nov 24;10(1):20437.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/33235248/
+  - DOI: https://doi.org/10.1038/s41598-020-76572-7
+  - PMC: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7687885/
+- PMID 32506508. Kisko TM, Schwarting RKW, Wöhr M. Sex differences in the acoustic features of social play-induced 50-kHz ultrasonic vocalizations: A detailed spectrographic analysis in wild-type Sprague-Dawley and Cacna1c haploinsufficient rats. Developmental psychobiology. 2021 Mar;63(2):262-276.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/32506508/
+  - DOI: https://doi.org/10.1002/dev.21998
+- PMID 33803154. Gzielo K, Potasiewicz A, Litwa E, Piotrowska D, Popik P, Nikiforuk A. The Effect of Maternal Immune Activation on Social Play-Induced Ultrasonic Vocalization in Rats. Brain sciences. 2021 Mar 9;11(3).
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/33803154/
+  - DOI: https://doi.org/10.3390/brainsci11030344
+  - PMC: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8001568/
+- PMID 34331970. Vitor-Vieira F, Vilela FC, Giusti-Paiva A. Hyperactivation of the amygdala correlates with impaired social play behavior of prepubertal male rats in a maternal immune activation model. Behavioural brain research. 2021 Sep 24;414:113503.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/34331970/
+  - DOI: https://doi.org/10.1016/j.bbr.2021.113503
+- PMID 34806181. Pane HM, Sidener TM, Reeve SA, Kisamore A, Nirgudkar A. A comparison of development-matched and age-matched targets on play skills of children with autism spectrum disorder. Journal of applied behavior analysis. 2022 Feb;55(1):195-213.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/34806181/
+  - DOI: https://doi.org/10.1002/jaba.891
+- PMID 36576051. Azhari A, Bizzego A, Esposito G. Parent-child dyads with greater parenting stress exhibit less synchrony in posterior areas and more synchrony in frontal areas of the prefrontal cortex during shared play. Social neuroscience. 2022 Dec;17(6):520-531.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/36576051/
+  - DOI: https://doi.org/10.1080/17470919.2022.2162118
+- PMID 37646600. Mattson SL, Higbee TS, Campbell VE, Lindgren NA, Osos JA, Nichols B. Using generic picture cues to promote verbal initiations during play. Journal of applied behavior analysis. 2023 Oct Autumn (Fall);56(4):816-830.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/37646600/
+  - DOI: https://doi.org/10.1002/jaba.1014
+- PMID 36945450. Harder HJ, Searles CT, Vogt ME, Murphy AZ. Perinatal Opioid Exposure Leads to Decreased Social Play in Adolescent Male and Female Rats: Potential Role of Oxytocin Signaling in Brain Regions Associated with Social Reward. bioRxiv : the preprint server for biology. 2023 Mar 10.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/36945450/
+  - DOI: https://doi.org/10.1101/2023.03.10.532122
+  - PMC: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10028981/
+- PMID 37295323. Harder HJ, Searles CT, Vogt ME, Murphy AZ. Perinatal opioid exposure leads to decreased social play in adolescent male and female rats: Potential role of oxytocin signaling in brain regions associated with social reward. Hormones and behavior. 2023 Jul;153:105384.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/37295323/
+  - DOI: https://doi.org/10.1016/j.yhbeh.2023.105384
+  - PMC: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10330883/
+- PMID 37600756. Bogdan R, Kayumova R, Schwarting RKW, Wöhr M, Kisko TM. Wildtype peers rescue social play and 50-kHz ultrasonic vocalization deficits in juvenile female Cacna1c heterozygous rats. Frontiers in behavioral neuroscience. 2023;17:1190272.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/37600756/
+  - DOI: https://doi.org/10.3389/fnbeh.2023.1190272
+  - PMC: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10435996/
+- PMID 37858915. Byun Y, Noh J. Social play exclusion model in adolescent rats: Monitoring locomotor and emotional behavior associated with social play and examining c-Fos expression in the brain. Physiology & behavior. 2024 Jan 1;273:114379.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/37858915/
+  - DOI: https://doi.org/10.1016/j.physbeh.2023.114379
+- PMID 39169617. Agana TRT, Sidener TM, Pane HM, Reeve SA. Comparing development-matched and age-matched play targets: A replication and extension. Journal of applied behavior analysis. 2024 Oct Autumn (Fall);57(4):1016-1030.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/39169617/
+  - DOI: https://doi.org/10.1002/jaba.2910
+- PMID 38625520. Della Vedova G, Proverbio AM. Neural signatures of imaginary motivational states: desire for music, movement and social play. Brain topography. 2024 Sep;37(5):806-825.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/38625520/
+  - DOI: https://doi.org/10.1007/s10548-024-01047-1
+  - PMC: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11393278/
+- PMID 39566573. Witt KM, Harper DN, Ellenbroek BA. The role of the dopamine D1 receptor in anticipatory pleasure and social play. Neuropharmacology. 2025 Feb 15;264:110225.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/39566573/
+  - DOI: https://doi.org/10.1016/j.neuropharm.2024.110225
+- PMID 40730251. Escribano-Cadena Y, Tendilla-Beltrán H, Flores G. Alterations in dendritic spine plasticity in the prefrontal cortex induced by social play restrictions in male rats. Neuroscience. 2025 Sep 13;583:23-32.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/40730251/
+  - DOI: https://doi.org/10.1016/j.neuroscience.2025.07.041
+- PMID 42754243. Campbell VE, Higbee TS, Nichols B, Lindgren NA, Wallace K, Osos JA, Reinert KS. Using linked digital activity schedules to promote cooperative thematic play. Journal of applied behavior analysis. 2026 (Fall);59(4):e70086.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/42754243/
+  - DOI: https://doi.org/10.1002/jaba.70086
+- PMID 41973241. Lee JDA, Anderson DN, Orsucci IC, Bowden SM, Veenema AH. The nucleus accumbens to ventral pallidum pathway regulates social play behavior via sex-specific mechanisms in juvenile rats. Brain structure & function. 2026 Apr 13;231(4).
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/41973241/
+  - DOI: https://doi.org/10.1007/s00429-026-03100-0
+  - PMC: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13076443/
+- PMID 42160788. Bowden SM, Becker KD, Luxhoj A, Grinevich V, Lee JDA, Veenema AH. Sex-specific regulation of social play in juvenile rats by oxytocin neurons in the hypothalamus and oxytocin signaling in the nucleus accumbens. Hormones and behavior. 2026 Jun;182:105949.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/42160788/
+  - DOI: https://doi.org/10.1016/j.yhbeh.2026.105949
+  - PMC: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13325120/
+- PMID 43020052. Chen X, Tao X, Zhong Z, Zhu F, Zhang Y, Wang Y, Wang M, Li Y, Sun L, Ouyang Y, Ding Z, An M, Zhao Y, Zhou J, Zhang R, Xiong W, Ji N, Li Y. Sub-second dopamine reinforcement shapes juvenile social play. Cell. 2026 Nov 12.
+  - 元資料: https://pubmed.ncbi.nlm.nih.gov/43020052/
+  - DOI: https://doi.org/10.1016/j.cell.2026.10.040
+
+## 論文以外
+
+- Huizinga, Johan. Homo ludens : a study of the play-element in culture. Boston: Beacon Press, 1955. 220 pages. ISBN 9780807046814. OCLC 183725.
+  - 根拠: https://search.worldcat.org/title/Homo-ludens-:-a-study-of-the-play-element-in-culture/oclc/183725
+- Suits, Bernard. The Grasshopper: Games, Life and Utopia. University of Toronto Press, 1978. DOI 10.3138/9781487574338.
+  - 根拠: https://www.degruyterbrill.com/document/doi/10.3138/9781487574338/html
+  - 根拠: https://doi.org/10.1080/00455091.1982.10715806
+- Sutton-Smith, Brian. The Ambiguity of Play. Harvard University Press. ISBN 9780674005815. 出版年は根拠ページの間で一致しない。Harvard University Press のページは 2001-05-15、JSTOR の著作権表示は 1997。
+  - 根拠: https://www.hup.harvard.edu/books/9780674005815
+  - 根拠: https://www.jstor.org/stable/j.ctv1q16s5b
+- Sicart, Miguel. Play Matters. The MIT Press, 2014. DOI 10.7551/mitpress/10042.001.0001. ISBN 9780262325950.
+  - 根拠: https://doi.org/10.7551/mitpress/10042.001.0001
+- Burghardt, Gordon M.. The Genesis of Animal Play: Testing the Limits. The MIT Press, 2005. DOI 10.7551/mitpress/3229.001.0001. ISBN electronic 9780262269551.
+  - 根拠: https://direct.mit.edu/books/oa-monograph/4951/The-Genesis-of-Animal-PlayTesting-the-Limits
+- Salen Tekinbaş, Katie; Zimmerman, Eric. Rules of Play: Game Design Fundamentals. The MIT Press, 2003-09-25. ISBN 9780262240451. 688 pages.
+  - 根拠: https://mitpress.mit.edu/9780262240451/rules-of-play/
+- Juul, Jesper. Half-Real: Video Games between Real Rules and Fictional Worlds. The MIT Press. Hardcover ISBN 9780262101103, published 2005-11-04, 244 pp. Paperback ISBN 9780262516518, published 2011-08-19, 244 pp. eBook ISBN 9780262284134, published 2011-08-19, 244 pp.
+  - 根拠: https://mitpress.mit.edu/9780262101103/half-real/
+- 荻野恕三郎. 古代日本の遊びの研究. 東京: 南窓社, 1982.2. 344p. 22cm. NCID BN03442168.
+  - 根拠: https://ci.nii.ac.jp/ncid/BN03442168
+- 増川宏一. 日本遊戯史 : 古代から現代までの遊びと社会. 平凡社, 2012/02. ISBN 9784582468144. 4-6判 350ページ. NDC 384.55.
+  - 根拠: https://www.heibonsha.co.jp/book/b158614.html
+- 増川宏一. 遊戯の起源 : 遊びと遊戯具はどのようにして生まれたか. 平凡社, 2017/03. ISBN 9784582468212. 4-6判 306ページ. NDC 384.55.
+  - 根拠: https://www.heibonsha.co.jp/book/b279913.html
+- 増川宏一. 日本遊戯思想史. 平凡社, 2014/09. ISBN 9784582468175. 4-6判 324ページ. Cコード 0039.
+  - 根拠: https://www.heibonsha.co.jp/book/b182400.html
+- Caillois, Roger. Man, Play and Games. University of Illinois Press. Translator: Meyer Barash. Paperback ISBN 978-0-252-07033-4, published 2001-08-31, 224 pages on the publisher page. Library catalog for ISBN 9780252070334: Urbana: University of Illinois Press, 2001, xi, 208 pages.
+  - 根拠: https://www.press.uillinois.edu/books?id=p070334
+  - 根拠: https://library.cca.edu/bib/69767
+- Pellegrini, Anthony D.. The Role of Play in Human Development. Oxford University Press. Print ISBN 9780195367324. Online ISBN 9780199894185. DOI 10.1093/acprof:oso/9780195367324.001.0001. Published 2009-10-15. The publisher product page gives 288 pages. Library catalogs give ix, 278 pages.
+  - 根拠: https://academic.oup.com/book/3397
+  - 根拠: https://global.oup.com/academic/product/the-role-of-play-in-human-development-9780195367324
+  - 根拠: https://catalog.princeton.edu/catalog/9959636683506421
+- Pellegrini, Anthony D., editor. The Oxford Handbook of the Development of Play. Oxford University Press. Hardback ISBN 9780195393002, January 2011, 416 pp. on the OUP Canada page. Paperback ISBN 9780190247041, published 2015-03-01, 400 pages on the OUP product page.
+  - 根拠: https://www.oupcanada.com/catalog/9780195393002.html
+  - 根拠: https://global.oup.com/academic/product/the-oxford-handbook-of-the-development-of-play-9780190247041
+
